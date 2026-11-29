@@ -104,11 +104,12 @@
   }
   /* bir alıştırma seti: o = {sev, tur:[...], n, kat?, rnd, dil, sadeceSeviye} */
   function alistirma(D, o) {
-    o = Object.assign({ n: 10, sev: 'A1', dil: 'tr' }, o || {}); o.rnd = o.rnd || Math.random;
+    o = Object.assign({ n: 10, sev: 'A1', dil: (g.FC && g.FC.i18n && g.FC.i18n.lang && g.FC.i18n.lang()) || 'tr' }, o || {}); o.rnd = o.rnd || Math.random;
     var filt = o.sadeceSeviye ? seviyede : seviyeyeKadar;
     var kel = filt(D.sozluk, o.sev).filter(function (x) { return !o.kat || x.kat === o.kat; });
     if (kel.length < 8) kel = seviyeyeKadar(D.sozluk, 'C2').filter(function (x) { return !o.kat || x.kat === o.kat; });
-    var cum = filt(D.cumle.concat(D.kalip), o.sev); if (cum.length < 8) cum = D.cumle.concat(D.kalip);
+    var kalipT = (D.kalip || []).filter(function (x) { return x.ar.indexOf('...') < 0; });
+    var cum = filt(D.cumle.concat(kalipT), o.sev); if (cum.length < 8) cum = D.cumle.concat(kalipT);
     var ata = D.atasozu.concat(D.deyim);
     var turler = o.tur || ['anlam', 'arapca', 'dinle', 'okunus', 'fusha', 'cumle', 'cumleDinle', 'sirala', 'bosluk', 'eslestir', 'dikte', 'atasozu'];
     var out = [], deneme = 0, kullan = {};

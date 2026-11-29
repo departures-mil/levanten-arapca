@@ -1,0 +1,101 @@
+# Okuma metinleri A1–C2 (her satır sesli; anlama soruları sonda)
+@blok kendim | Kendimi tanıtıyorum | Introducing myself | بعرّف عن حالي | A1
+اسْمِي سَمِير، وْعُمْرِي خَمْسَة وْعِشْرِين سَنِة. | Benim adım Semir, yirmi beş yaşındayım. | My name is Samir and I'm twenty-five.
+أَنا مِن إِدْلِب، بَسّ ساكِن هَلَّق بِغازِي عَنْتاب. | İdlibliyim ama şimdi Gaziantep'te oturuyorum. | I'm from Idlib, but I live in Gaziantep now.
+بِشْتِغِل بْوَرْشِة تَصْلِيح مُوبايْلات. | Bir telefon tamir atölyesinde çalışıyorum. | I work in a phone repair workshop.
+عِنْدِي خَيّ وْإِخْت، وْأَهْلِي لِسّا بِالضَّيْعَة. | Bir erkek, bir kız kardeşim var; ailem hâlâ köyde. | I have a brother and a sister; my family is still in the village.
+بْحِبّ كُرَة القَدَم وْبْحِبّ إِطْبُخ. | Futbolu ve yemek yapmayı severim. | I like football and I like cooking.
+كِلّ جِمْعَة بَحْكِي مَعْ إِمِّي عَ التِّلِفُون. | Her cuma annemle telefonda konuşurum. | Every Friday I talk to my mother on the phone.
+?Semir nerede çalışıyor? | Telefon tamir atölyesinde | Lokantada | Okulda | Hastanede
+?Ailesi nerede? | Köyde | Antep'te | Şam'da | Halep'te
+?Semir ne zaman annesiyle konuşur? | Her cuma | Her gün | Ayda bir | Bayramda
+
+@blok gunum | Günüm | My day | نهاري | A1
+بْقُوم الصُّبْح السّاعَة سِتِّة. | Sabah saat altıda kalkarım. | I get up at six in the morning.
+بْصَلِّي وْبَفْطُر خُبْز وْزَعْتَر وْشاي. | Namaz kılar, ekmek, zahter ve çayla kahvaltı yaparım. | I pray and have bread, za'atar and tea for breakfast.
+بْرُوح عَ الشُّغُل بِالسِّرْفِيس. | İşe dolmuşla giderim. | I go to work by minibus.
+بِالضُّهُر بَاكُل سَنْدْوِيشِة فَلافِل. | Öğlen falafel dürüm yerim. | At noon I eat a falafel sandwich.
+بِرْجَع عَ البَيْت السّاعَة خَمْسِة. | Saat beşte eve dönerim. | I come home at five.
+بِالمَسا بِقْعُد مَعْ عَيْلْتِي وْمْنِشْرَب مِتّة. | Akşam ailemle oturur, mate içeriz. | In the evening I sit with my family and we drink mate.
+?Kahvaltıda ne yer? | Ekmek, zahter, çay | Yumurta | Peynir | Hiçbir şey
+?İşe nasıl gider? | Dolmuşla | Yürüyerek | Arabayla | Bisikletle
+
+@blok idlib | İdlib | Idlib | إدلب | A2
+إِدْلِب مَدِينِة بِشْمال غَرْب سُورْيا، قَرِيبَة مِن حَلَب وْمِن الحُدُود التُّرْكِيِّة. | İdlib, Suriye'nin kuzeybatısında, Halep'e ve Türkiye sınırına yakın bir şehirdir. | Idlib is a city in north-western Syria, close to Aleppo and the Turkish border.
+مَشْهُورَة بِالزَّيْتُون وْزَيْت الزَّيْتُون، وْبِالتِّين وِالكَرَز. | Zeytini, zeytinyağı, inciri ve kirazıyla ünlüdür. | It's famous for olives and olive oil, figs and cherries.
+حَوالَيْن المَدِينِة فِي ضَيْعات كْتِير وْجَبَل اسْمُو جَبَل الزّاوْيِة. | Şehrin çevresinde çok köy ve Zaviye Dağı denen bir dağ vardır. | Around the city are many villages and a mountain called Jabal al-Zawiya.
+بِالمَنْطِقَة آثار قَدِيمَة، مِتِل المُدُن المَنْسِيِّة. | Bölgede "Unutulmuş Şehirler" gibi eski kalıntılar vardır. | The region has ancient ruins, like the Dead Cities.
+أَهِل إِدْلِب مَعْرُوفِين بِالكَرَم وِالضِّيافِة. | İdlibliler cömertlik ve misafirperverlikleriyle tanınır. | The people of Idlib are known for generosity and hospitality.
+لَهْجِة إِدْلِب قَرِيبَة مِن لَهْجِة حَلَب، بَسّ إِلا كِلْمات خاصّة فِيها. | İdlib ağzı Halep ağzına yakındır ama kendine özgü kelimeleri vardır. | The Idlib dialect is close to Aleppo's but has its own words.
++kelime آثار | kalıntılar, eserler | ruins, antiquities
++kelime حُدُود | sınır | border
+?İdlib neyle ünlüdür? | Zeytin ve zeytinyağıyla | Balıkla | Pamukla | Petrolle
+?İdlib ağzı hangi ağza yakındır? | Halep | Şam | Dera | Beyrut
+
+@blok zeytin | Zeytin hasadı | The olive harvest | موسم الزيتون | A2
+بِتِشْرِين الأَوَّل بْيِبْلَش مَوْسِم قِطاف الزَّيْتُون. | Ekimde zeytin toplama mevsimi başlar. | In October the olive-picking season starts.
+كِلّ العَيْلِة بِتْطْلَع عَ الكَرِم مِن الصُّبْح بَكِّير. | Bütün aile sabah erkenden zeytinliğe çıkar. | The whole family goes out to the grove early in the morning.
+الرِّجّال بْيِطْلَعُو عَ الشَّجَر، وِالنِّسْوان وِالوْلاد بْيِلِمُّو الحَبّ عَن الأَرْض. | Erkekler ağaca çıkar, kadınlar ve çocuklar taneleri yerden toplar. | The men climb the trees, the women and children gather the olives from the ground.
+بِالضُّهُر مْنِقْعُد تَحْت الشَّجَرَة وْمْناكُل خُبْز وْزَيْت وْزَيْتُون. | Öğlen ağacın altına oturur, ekmek, yağ ve zeytin yeriz. | At noon we sit under a tree and eat bread, oil and olives.
+بَعْدَيْن مْنِاخُد الزَّيْتُون عَ المَعْصَرَة. | Sonra zeytini mengeneye götürürüz. | Then we take the olives to the press.
+الزَّيْت الجْدِيد إِلُو طَعْمَة ما بْتِنْتِسَى. | Yeni yağın unutulmaz bir tadı vardır. | New oil has an unforgettable taste.
+?Hasat ne zaman başlar? | Ekimde | Mayısta | Ocakta | Temmuzda
+?Zeytinler sonra nereye götürülür? | Mengeneye | Pazara | Eve | Okula
+
+@blok gurbet | Gurbet mektubu | A letter from abroad | رسالة من الغربة | B1
+إِمِّي الحَبِيبَة، كِيفِك وْكِيف صِحْتِك؟ | Sevgili annem, nasılsın, sağlığın nasıl? | Dear mother, how are you and how's your health?
+أَنا الحَمْدِلله بْخَيْر، بَسّ مِشْتاقْلِك كْتِير. | Ben elhamdülillah iyiyim ama seni çok özledim. | I'm well, thank God, but I miss you a lot.
+الشُّغُل هَون مُتْعِب، بَسّ النّاس مْنَاح مَعِي. | Burada iş yorucu ama insanlar bana iyi davranıyor. | Work here is tiring, but people are kind to me.
+عَم إِتْعَلَّم اللُّغَة شْوَي شْوَي، وْصِرْت إِفْهَم أَكْتَر. | Dili yavaş yavaş öğreniyorum, daha çok anlamaya başladım. | I'm learning the language slowly and understand more now.
+كِلّ ما بَاكُل أَكْلِة طَيْبِة بِتْذَكَّر أَكْلِك. | Her lezzetli yemek yediğimde senin yemeklerini hatırlıyorum. | Every time I eat something good I remember your cooking.
+إِن شاءَ الله قَرِيباً بْرْجَع وْمْنِقْعُد سَوا تَحْت الدّالْيِة. | İnşallah yakında dönerim, asmanın altında beraber otururuz. | God willing I'll soon return and we'll sit together under the vine.
+سَلِّمِيلِي عَ بَيِّي وْعَ إِخْواتِي. | Babama ve kardeşlerime selam söyle. | Give my regards to father and my siblings.
++kelime دالْيِة | asma | grapevine
++kelime مُتْعِب | yorucu | tiring
+?Mektubu kim kime yazıyor? | Oğul annesine | Anne oğluna | Arkadaş arkadaşına | Öğrenci öğretmenine
+?Yazar neyi özlüyor? | Annesini ve yemeklerini | Okulunu | Arabasını | İşini
+
+@blok elektrik | Elektrik ve jeneratör | Electricity and generators | الكهربا والمولّدات | B1
+بِالسِّنِين الأَخِيرَة صارِت الكَهْرَبا تِنْقِطِع كْتِير بِسُورْيا. | Son yıllarda Suriye'de elektrik çok kesilir oldu. | In recent years electricity has been cut a lot in Syria.
+لِهَيْك صار فِي بِكِلّ حارَة مُوَلِّدِة كْبِيرَة. | Bu yüzden her mahallede büyük bir jeneratör var. | So every neighbourhood now has a big generator.
+النّاس بْيِشْتِرْكُو بِالأَمْبِير، يَعْنِي بْيِدْفَعُو حَسَب عَدَد الأَمْبِيرات. | İnsanlar amper aboneliği alır, yani amper sayısına göre öderler. | People subscribe by the amp, paying for the number of amps.
+كْتِير ناس رَكَّبُو أَلْواح طاقَة شَمْسِيِّة عَ السَّطِح. | Çok kişi dama güneş paneli taktı. | Many people installed solar panels on the roof.
+البَطّارِيّات وِاللِّيدّات صارُو مِن أَساسِيّات البَيْت. | Akü ve LED lambalar evin temel ihtiyaçlarından oldu. | Batteries and LED lights have become household basics.
+?Mahallelerde ne var? | Büyük jeneratörler | Hastaneler | Okullar | Fırınlar
+?İnsanlar dama ne taktı? | Güneş paneli | Anten | Su deposu | Çatı
+
+@blok kahve | Suriye'de kahve kültürü | Coffee culture in Syria | ثقافة القهوة | B2
+القَهْوِة بِسُورْيا مُو بَسّ مَشْرُوب، هِيِّي لُغَة كامْلِة. | Suriye'de kahve sadece bir içecek değil, başlı başına bir dildir. | In Syria coffee isn't just a drink; it's a whole language.
+لَمّا بْيِجِي ضَيْف، أَوَّل شِي بْيِنْعِمِل قَهْوِة. | Misafir gelince ilk yapılan şey kahvedir. | When a guest arrives, the first thing made is coffee.
+القَهْوِة المُرَّة إِلْها عادات: بْتِنْصَبّ شْوَي بِالفِنْجان، وِالضَّيْف بِهِزّ الفِنْجان لَمّا بِكْتَفِي. | Acı kahvenin âdetleri vardır: fincana az konur, misafir yeterli olunca fincanı sallar. | Bitter coffee has customs: a little is poured, and the guest shakes the cup when they've had enough.
+إِذا الضَّيْف ما شِرِب القَهْوِة، مُمْكِن يْكُون عِنْدُو طَلَب بِدُّو يِحْكِي فِيه. | Misafir kahveyi içmezse, söylemek istediği bir dileği olabilir. | If a guest doesn't drink the coffee, they may have a request to make.
+بِالعَزا بْيِشْرَبُو القَهْوِة المُرَّة بْلا سُكَّر، وْبِالأَفْراح بْيِقَدّْمُو الحِلْو. | Taziyede şekersiz acı kahve içilir, düğünlerde tatlı ikram edilir. | At funerals bitter coffee without sugar is drunk; at weddings sweets are served.
++kelime فِنْجان | fincan | cup
++kelime يِكْتَفِي | yetinmek | to have enough
+?Misafir kahveyi yeterli bulunca ne yapar? | Fincanı sallar | Fincanı ters çevirir | Kalkar | Teşekkür eder
+?Misafir kahveyi içmezse ne olabilir? | Bir dileği olabilir | Kızgındır | Hastadır | Gidecektir
+
+@blok yenidenimar | Yeniden imar ve umut | Rebuilding and hope | إعادة الإعمار والأمل | B2
+بَعِد سِنِين صَعْبِة، كْتِير عَيْلات رِجْعِت عَ ضَيْعاتا. | Zor yıllardan sonra çok aile köyüne döndü. | After hard years, many families returned to their villages.
+لَقُو بْيُوتُن مْهَدَّمِة، بَسّ الأَرْض لِسّاتا بْتِسْتَنَّاهُن. | Evlerini yıkık buldular ama toprak hâlâ onları bekliyordu. | They found their houses ruined, but the land was still waiting for them.
+بَلَّشُو يْصَلّْحُو حَجَر حَجَر، وْيِزْرَعُو مِن جْدِيد. | Taş taş onarmaya ve yeniden ekmeye başladılar. | They began repairing stone by stone and planting again.
+الجِّيران ساعَدُو بَعْض، وْكِلّ واحَد قَدَّم اللِّي بْيِقْدَر عَلَيْه. | Komşular birbirine yardım etti, herkes elinden geleni verdi. | Neighbours helped each other; everyone gave what they could.
+الطَّرِيق طْوِيل، بَسّ النّاس بْتْقُول: "اللِّي إِلُو أَرْض ما بْيِضِيع". | Yol uzun ama insanlar "Toprağı olan kaybolmaz" der. | The road is long, but people say: "Who has land is never lost."
+?Aileler döndüklerinde ne buldu? | Yıkık evler | Yeni evler | Boş araziler | Kimseyi
+?İnsanların sözü ne anlatıyor? | Toprağı olan kaybolmaz | Para her şeydir | Gurbet iyidir | Şehir köyden iyidir
+
+@blok dil | Dil ve kimlik | Language and identity | اللغة والهوية | C1
+اللَّهْجِة مُو بَسّ طَرِيقِة لْفِظ، هِيِّي ذاكْرَة جَماعِيِّة لْأَهِل المَنْطِقَة. | Lehçe sadece bir söyleyiş biçimi değil, bölge halkının ortak hafızasıdır. | A dialect isn't just pronunciation; it's the collective memory of a region.
+بِكِلّ كِلْمِة فِي أَثَر لَحَضارات مَرَقِت عَ البَلَد: آرامِي، تُرْكِي، فَرَنْساوِي. | Her kelimede ülkeden geçmiş uygarlıkların izi var: Aramice, Türkçe, Fransızca. | Every word bears traces of civilisations that passed through: Aramaic, Turkish, French.
+لَمّا الواحَد بْيِتْعَلَّم لَهْجِة، بْيِتْعَلَّم كَمان شُو بْيِضْحِك النّاس وْشُو بْيِزْعِّلُن. | İnsan bir lehçe öğrenince, insanları neyin güldürüp neyin üzdüğünü de öğrenir. | Learning a dialect, you also learn what makes people laugh and what upsets them.
+مِن هَون، الأَمْثال وِالنُّكَت وِالأَغانِي جُزْء أَساسِي مِن تَعَلُّم اللُّغَة. | Bu yüzden atasözleri, fıkralar ve şarkılar dil öğreniminin temel parçasıdır. | Hence proverbs, jokes and songs are a core part of learning the language.
+?Metne göre lehçe nedir? | Ortak hafıza | Sadece söyleyiş | Bir yazı türü | Resmi dil
+?Hangi dillerin izi var? | Aramice, Türkçe, Fransızca | İngilizce, Almanca | Farsça, Kürtçe | Yunanca, Latince
+
+@blok gocmen | Kuşaklar arası köprü | A bridge between generations | جسر بين الأجيال | C2
+وْلادْنا اللِّي كِبْرُو بَرّا، عَم يِحْكُو تُرْكِي أَحْسَن مِن العَرَبِي، وْهادا طَبِيعِي. | Dışarıda büyüyen çocuklarımız Türkçeyi Arapçadan iyi konuşuyor ve bu doğal. | Our children who grew up abroad speak Turkish better than Arabic, and that's natural.
+بَسّ الخُوف إِنُّو يِنْقِطِع الخَيْط بَيْنُن وْبَيْن جَدّاتُن اللِّي ما بْيِعْرْفُو غَيْر اللَّهْجِة. | Ama korku, onlarla sadece lehçeyi bilen nineleri arasındaki ipin kopması. | But the fear is that the thread between them and grandmothers who only know the dialect will break.
+الحَلّ مُو بِالمَنِع وَلا بِالفَرْض، الحَلّ بِإِنُّو نْخَلِّي اللُّغَة حَيِّة بِالبَيْت: بِالحْكايات، بِالأَكِل، بِالنُّكْتِة. | Çözüm yasakta ya da zorlamada değil, dili evde yaşatmakta: masallarla, yemekle, şakayla. | The solution isn't banning or forcing; it's keeping the language alive at home: in stories, food, jokes.
+اللُّغَة اللِّي بْتِنْحَكَى بِحُبّ ما بْتْمُوت. | Sevgiyle konuşulan dil ölmez. | A language spoken with love doesn't die.
+?Yazara göre çözüm nedir? | Dili evde sevgiyle yaşatmak | Türkçeyi yasaklamak | Okula göndermek | Hiçbir şey
+?"Ip kopması" neyi anlatır? | Kuşaklar arası bağın kopmasını | Elektrik kesintisini | Bir kazayı | Ekonomiyi

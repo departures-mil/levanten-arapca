@@ -1,0 +1,98 @@
+# Hikâye modu: "Murat İdlib'de" — bölüm bölüm, seviye yükseldikçe zorlaşır
+@blok murat-1 | Murat İdlib'de 1: Varış | Murat in Idlib 1: Arrival | مراد بإدلب ١: الوصول | A1
+مُراد شَبّ تُرْكِي، عُمْرُو سَبْعَة وْعِشْرِين سَنِة. | Murat yirmi yedi yaşında Türk bir genç. | Murat is a 27-year-old Turkish young man.
+اليُوم وِصِل عَ إِدْلِب لَأَوَّل مَرَّة. | Bugün İdlib'e ilk kez geldi. | Today he arrived in Idlib for the first time.
+رَفِيقُو عُمَر اسْتَنَّاه بِالكاراج. | Arkadaşı Ömer onu otogarda bekledi. | His friend Omar waited for him at the bus station.
+عُمَر قال: "أَهْلا وَسَهْلا يا مُراد! كِيفَك؟" | Ömer dedi: "Hoş geldin Murat! Nasılsın?" | Omar said: "Welcome, Murat! How are you?"
+مُراد قال: "مْنِيح، بَسّ تَعْبان شْوَي." | Murat dedi: "İyiyim ama biraz yorgunum." | Murat said: "Fine, but a bit tired."
+راحُو سَوا عَ بَيْت عُمَر. | Birlikte Ömer'in evine gittiler. | They went together to Omar's house.
+إِمّ عُمَر عِمْلِت أَكْلِة طَيْبِة كْتِير. | Ömer'in annesi çok lezzetli bir yemek yaptı. | Omar's mother made a delicious meal.
++kelime وِصِل | vardı | arrived
++kelime اسْتَنَّى | bekledi | waited
+?Murat'ı kim bekledi? | Ömer | Annesi | Bir taksici | Kimse
+?Murat nasıl hissediyor? | Biraz yorgun | Çok mutlu | Hasta | Aç
+
+@blok murat-2 | Murat İdlib'de 2: Çarşı | Murat in Idlib 2: The market | مراد بإدلب ٢: السوق | A1
+تاني يُوم الصُّبْح، مُراد وْعُمَر راحُو عَ السُّوق. | Ertesi sabah Murat ile Ömer çarşıya gittiler. | The next morning Murat and Omar went to the market.
+السُّوق كان مَلْيان ناس وْأَصْوات. | Çarşı insan ve sesle doluydu. | The market was full of people and noise.
+البَيّاع صاح: "بَنَدُورَة! خْيار! كِلّ شِي طازَة!" | Satıcı bağırdı: "Domates! Salatalık! Her şey taze!" | The seller shouted: "Tomatoes! Cucumbers! Everything's fresh!"
+مُراد سَأَل: "قَدَّيْش كِيلُو التِّين؟" | Murat sordu: "İncirin kilosu kaç?" | Murat asked: "How much is a kilo of figs?"
+البَيّاع ضِحِك وْقال: "إِنْتَ تُرْكِي؟ إِلَك بِسِعِر خاصّ!" | Satıcı güldü ve dedi: "Türk müsün? Sana özel fiyat!" | The seller laughed: "Are you Turkish? A special price for you!"
+مُراد اشْتَرَى تِين وْعِنَب، وْكان كْتِير مَبْسُوط. | Murat incir ve üzüm aldı, çok mutluydu. | Murat bought figs and grapes and was very happy.
++kelime طازَة | taze | fresh
++kelime صاح | bağırdı | shouted
+?Murat ne aldı? | İncir ve üzüm | Domates | Ekmek | Et
+?Satıcı Murat'a ne dedi? | Ona özel fiyat | Pahalı | Kapalıyız | Yarın gel
+
+@blok murat-3 | Murat İdlib'de 3: Kaybolmak | Murat in Idlib 3: Getting lost | مراد بإدلب ٣: ضاع | A2
+بَعِد الضُّهُر، مُراد طِلِع لَحالُو يِتْمَشَّى. | Öğleden sonra Murat tek başına yürüyüşe çıktı. | In the afternoon Murat went out for a walk on his own.
+مِشِي كْتِير بِالحارات الزْغِيرَة، وْفَجْأَة ما عاد عِرِف وَيْن هُوِّي. | Dar sokaklarda çok yürüdü ve birden nerede olduğunu bilemedi. | He walked a lot in the little lanes and suddenly didn't know where he was.
+المُوبايِل كان فاضِي، ما فِي شَحِن. | Telefon boştu, şarj yoktu. | His phone was dead, no charge.
+شاف خِتْيار قاعِد قِدّام دُكّان وْسَأَلُو: "يا حَجِّي، وَيْن الجّامِع الكْبِير؟" | Bir dükkânın önünde oturan yaşlı adamı gördü ve sordu: "Hacı amca, büyük cami nerede?" | He saw an old man sitting outside a shop and asked: "Hajji, where's the big mosque?"
+الخِتْيار قال: "امْشِي دُغْرِي، وْبَعِد الفُرِن لِفّ يَمِين." | Yaşlı adam dedi: "Dümdüz yürü, fırından sonra sağa dön." | The old man said: "Walk straight on, and after the bakery turn right."
+بَسّ بَعْدَيْن قام وْقال: "تَعا، بْوَصّْلَك أَحْسَن." | Ama sonra kalkıp dedi: "Gel, ben seni götüreyim, daha iyi." | But then he got up and said: "Come, I'll take you there, it's better."
+مُراد اسْتَغْرَب مِن كَرَم النّاس. | Murat insanların cömertliğine şaşırdı. | Murat was amazed at people's generosity.
++kelime فَجْأَة | birden | suddenly
++kelime اسْتَغْرَب | şaşırdı | was surprised
+?Murat neden yolu bulamadı? | Telefonunun şarjı bitti | Haritası yoktu | Uyudu | Yağmur yağdı
+?Yaşlı adam sonunda ne yaptı? | Onu götürdü | Taksi çağırdı | Telefon verdi | Gitti
+
+@blok murat-4 | Murat İdlib'de 4: Zeytinlikte | Murat in Idlib 4: In the olive grove | مراد بإدلب ٤: بالكرم | A2
+بِتِشْرِين، أَبُو عُمَر عَزَم مُراد عَ قِطاف الزَّيْتُون. | Ekimde Ömer'in babası Murat'ı zeytin toplamaya davet etti. | In October Omar's father invited Murat to the olive harvest.
+مُراد ما كان مِجَرِّب قَبِل، بَسّ كان مِتْحَمِّس. | Murat daha önce denememişti ama hevesliydi. | Murat had never tried it before, but he was keen.
+طِلِع عَ الشَّجَرَة، وْبَعِد شْوَي وِقِع عَ الأَرْض! | Ağaca çıktı ve biraz sonra yere düştü! | He climbed the tree and a little later fell to the ground!
+الكِلّ ضِحْكُو، وْأَبُو عُمَر قال: "سَلامْتَك! الشَّجَرَة بِدّا خِبْرَة." | Herkes güldü, Ömer'in babası dedi: "Geçmiş olsun! Ağaç tecrübe ister." | Everyone laughed and Abu Omar said: "Are you OK? Trees need experience."
+مُراد قال: "ما في شِي، بَسّ كَرامْتِي انْكَسْرِت!" | Murat dedi: "Bir şey yok, sadece gururum kırıldı!" | Murat said: "I'm fine, only my pride is broken!"
+بِآخِر النَّهار أَكَلُو كِلُّن سَوا تَحْت الشَّجَر. | Gün sonunda hepsi birlikte ağaçların altında yemek yedi. | At the end of the day they all ate together under the trees.
+?Murat'a ne oldu? | Ağaçtan düştü | Kayboldu | Hastalandı | Uyudu
+?Murat'ın espri ile ne kırıldı? | Gururu | Kolu | Telefonu | Sepeti
+
+@blok murat-5 | Murat İdlib'de 5: Düğün | Murat in Idlib 5: The wedding | مراد بإدلب ٥: العرس | B1
+إِجِت دَعْوِة عَلى عِرِس إِبْن عَمّ عُمَر. | Ömer'in amcaoğlunun düğününe davetiye geldi. | An invitation came to the wedding of Omar's cousin.
+العِرِس كان بْساحَة الضَّيْعَة، وْالطَّبِل وِالزَّمِر عَم يِرِنُّو. | Düğün köy meydanındaydı, davul zurna çalıyordu. | The wedding was in the village square, with drums and pipes playing.
+الشَّباب مِسْكُو إِيدَيْن بَعْض وْبَلَّشُو يِدْبْكُو. | Gençler el ele tutuşup halay (dabke) çekmeye başladı. | The young men held hands and began to dance dabke.
+عُمَر سَحَب مُراد وْقال: "يَلّا، فُوت مَعْنا!" | Ömer Murat'ı çekti: "Haydi, aramıza katıl!" | Omar pulled Murat: "Come on, join us!"
+مُراد قال: "بَسّ أَنا ما بَعْرِف الدَّبْكِة!" | Murat dedi: "Ama ben dabke bilmiyorum!" | Murat said: "But I don't know the dabke!"
+عُمَر جاوَب: "ما في مُشْكِلِة، هِيِّي مِتِل الهَلاي عِنْدْكُن." | Ömer cevap verdi: "Sorun değil, sizdeki halay gibi." | Omar replied: "No problem, it's like your halay."
+بَعِد شْوَي، مُراد صار عَم يِدْبِك أَحْسَن مِن الكِلّ. | Biraz sonra Murat herkesten iyi dabke yapıyordu. | Soon Murat was dancing better than everyone.
++kelime دَعْوِة | davetiye | invitation
++kelime يِدْبِك | dabke yapmak | to dance dabke
+?Düğün nerede? | Köy meydanında | Salonda | Camide | Evde
+?Ömer dabkeyi neye benzetiyor? | Halaya | Valse | Horona | Zeybeğe
+
+@blok murat-6 | Murat İdlib'de 6: Hastalık | Murat in Idlib 6: Falling ill | مراد بإدلب ٦: المرض | B1
+بَعِد العِرِس بِيُومَيْن، مُراد صِحِي وْعِنْدُو سُخُونِة عالْيِة. | Düğünden iki gün sonra Murat yüksek ateşle uyandı. | Two days after the wedding Murat woke up with a high fever.
+إِمّ عُمَر عِمْلِتْلُو شُورْبِة عَدَس وْزْهُورات. | Ömer'in annesi ona mercimek çorbası ve bitki çayı yaptı. | Omar's mother made him lentil soup and herbal tea.
+قالِتْلُو: "هَيْ أَحْسَن مِن كِلّ الدّْوا!" | Ona dedi: "Bu bütün ilaçlardan iyidir!" | She told him: "This is better than any medicine!"
+بَسّ عُمَر أَصَرّ ياخْدُو عَ الدَّكْتُور. | Ama Ömer onu doktora götürmekte ısrar etti. | But Omar insisted on taking him to the doctor.
+الدَّكْتُور قال إِنُّو التِهاب بَسِيط، وْكَتَبْلُو دْوا. | Doktor basit bir iltihap olduğunu söyledi ve ilaç yazdı. | The doctor said it was a mild infection and prescribed medicine.
+بَعِد تْلات تِيّام، مُراد رِجِع مِتِل الحْصان. | Üç gün sonra Murat at gibi oldu. | Three days later Murat was fit as a horse.
+مُراد قال: "ما بَعْرِف إِذا شَفانِي الدّْوا وَلّا شُورْبِة إِمّ عُمَر!" | Murat dedi: "Beni ilaç mı iyileştirdi Ömer'in annesinin çorbası mı bilmiyorum!" | Murat said: "I don't know if it was the medicine or Umm Omar's soup that cured me!"
++kelime زْهُورات | bitki çayı | herbal tea
++kelime أَصَرّ | ısrar etti | insisted
+?Ömer'in annesi ne yaptı? | Mercimek çorbası ve bitki çayı | İlaç aldı | Doktor çağırdı | Hiçbir şey
+?Doktor ne dedi? | Basit bir iltihap | Ciddi hastalık | Hiçbir şey yok | Ameliyat lazım
+
+@blok murat-7 | Murat İdlib'de 7: İş teklifi | Murat in Idlib 7: A job offer | مراد بإدلب ٧: عرض عمل | B2
+مُراد مُهَنْدِس صِيانِة، وْبِالصُّدْفِة سِمِع إِنُّو فِي وَرْشِة بِالمَدِينِة عَم تْدَوِّر عَلى حَدا مِتِلُو. | Murat bakım mühendisi; tesadüfen şehirde onun gibi birini arayan bir atölye olduğunu duydu. | Murat is a maintenance engineer, and by chance heard of a workshop in town looking for someone like him.
+راح عَ المُقابْلِة وْهُوِّي مِتْوَتِّر، لِأَنُّو المُقابْلِة كانِت بِالعَرَبِي. | Mülakat Arapça olduğu için gergin bir şekilde gitti. | He went to the interview nervous, because it was in Arabic.
+المُدِير سَأَلُو عَن خِبْرْتُو، وْمُراد شَرَح كِيف بْيِصَلِّح المُحَرِّكات وْبْيِعايِر الأَجْهِزَة. | Müdür tecrübesini sordu, Murat motorları nasıl tamir ettiğini, cihazları nasıl kalibre ettiğini anlattı. | The manager asked about his experience, and Murat explained how he repairs engines and calibrates equipment.
+بِنُصّ الحَكِي، نِسِي كِلْمِة "مِفَكّ"، فَأَشَّر بْإِيدُو، وِالكِلّ ضِحْكُو. | Konuşmanın ortasında "tornavida" kelimesini unuttu, eliyle gösterdi, herkes güldü. | Midway he forgot the word for "screwdriver", mimed it, and everyone laughed.
+المُدِير قال: "اللُّغَة بْتِجِي، المُهِمّ الإِيد تِكُون شاطْرَة." | Müdür dedi: "Dil gelir, önemli olan elin usta olması." | The manager said: "Language comes; what matters is a skilled hand."
+تاني يُوم إِجاه تِلِفُون: انْقِبِل بِالشُّغُل! | Ertesi gün bir telefon geldi: işe kabul edilmişti! | The next day he got a call: he'd been accepted for the job!
+?Murat neden gergindi? | Mülakat Arapçaydı | Geç kalmıştı | Hastaydı | Müdür kızgındı
+?Hangi kelimeyi unuttu? | Tornavida | Motor | Pervane | Kablo
+?Müdüre göre önemli olan ne? | Usta bir el | Mükemmel Arapça | Diploma | Yaş
+
+@blok murat-8 | Murat İdlib'de 8: Veda mı, kalmak mı? | Murat in Idlib 8: Leave or stay? | مراد بإدلب ٨: فراق ولّا بقاء؟ | C1
+مَرْقُو الشُّهُور، وْصار مُراد يِحْكِي بْلَهْجِة إِدْلِب لَدَرَجِة إِنُّو النّاس صارُو يِسْأَلُو: "إِنْتَ مِن أَيّ ضَيْعَة؟" | Aylar geçti; Murat İdlib ağzını öyle konuşur oldu ki insanlar "Hangi köydensin?" diye sormaya başladı. | Months passed, and Murat spoke the Idlib dialect so well that people asked: "Which village are you from?"
+بَسّ إِجاه خَبَر مِن تُرْكِيّا: إِمُّو مَرِيضَة وْمِحْتاجْتُو. | Ama Türkiye'den haber geldi: annesi hasta ve ona ihtiyacı var. | But news came from Turkey: his mother was ill and needed him.
+قِعِد لَيْلِة كامْلِة مِحْتار، بَيْن شُغْلُو وْرْفاقُو هَون، وْبَيْن واجْبُو تِجاه إِمُّو. | Bütün gece kararsız kaldı; burada işi ve arkadaşları ile annesine karşı görevi arasında. | He spent a whole night torn between his work and friends here and his duty to his mother.
+عُمَر قالُّو: "الإِمّ ما إِلْها بَدِيل، وْالشُّغُل بْيِسْتَنَّاك، وِنِحْنا مُو رايْحِين لَمَحَلّ." | Ömer ona dedi: "Annenin yerini kimse tutmaz; iş seni bekler, biz de bir yere gitmiyoruz." | Omar told him: "A mother has no substitute; the job will wait, and we're not going anywhere."
+مُراد سافَر، بَسّ تْرَك بِإِدْلِب نُصّ قَلْبُو، وْوَعَد يِرْجَع. | Murat yola çıktı ama İdlib'de yarım kalbini bıraktı ve dönmeye söz verdi. | Murat left, but left half his heart in Idlib and promised to return.
+وْعَ باب الكاراج، إِمّ عُمَر رَشَّت وَراه مَيّ، مِتِل ما بْيِعْمْلُو لَحَتّى يِرْجَع المُسافِر بِالسَّلامِة. | Otogarın kapısında Ömer'in annesi arkasından su döktü, yolcu sağ salim dönsün diye yapıldığı gibi. | At the station gate Umm Omar splashed water behind him, as is done so the traveller returns safely.
++kelime مِحْتار | kararsız, şaşkın | torn, undecided
++kelime بَدِيل | yedek, yerine geçen | substitute
+?Murat neden Türkiye'ye döndü? | Annesi hastalandı | İşini kaybetti | Vize bitti | Sıkıldı
+?Ömer'in annesi arkasından ne yaptı? | Su döktü | Ağladı | Dua okudu | Kapıyı kapattı
+?Bu âdet ne içindir? | Yolcu sağ salim dönsün | Uğursuzluk | Temizlik | Şaka

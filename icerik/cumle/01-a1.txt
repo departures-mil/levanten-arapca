@@ -1,0 +1,124 @@
+# Cümle arşivi A1 — ar | tr | en
+@kat selam
+@sev A1
+مَرْحَبا، كِيفَك؟ | Merhaba, nasılsın? | Hello, how are you?
+مْنِيح، الحَمْدِلله. وْإِنْتَ؟ | İyiyim, elhamdülillah. Ya sen? | Fine, thank God. And you?
+أَنا كْتِير مْنِيح، شُكْراً. | Ben çok iyiyim, teşekkürler. | I'm very well, thanks.
+صَباح الخَيْر يا أُسْتاذ. | Günaydın hocam. | Good morning, sir.
+مَسا الخَيْر، أَهْلا وَسَهْلا. | İyi akşamlar, hoş geldiniz. | Good evening, welcome.
+شُو اسْمَك؟ | Adın ne? | What's your name?
+اسْمِي أَحْمَد. | Benim adım Ahmed. | My name is Ahmad.
+اسْمِي فاطْمِة، وْإِنْتِي؟ | Benim adım Fatma, ya sen? | My name is Fatima, and you?
+تْشَرَّفْنا. | Memnun oldum. | Nice to meet you.
+مِنْ وَيْن إِنْتَ؟ | Nerelisin? | Where are you from?
+أَنا مِن تُرْكِيّا، مِن إِسْطَنْبُول. | Türkiye'denim, İstanbul'dan. | I'm from Turkey, from Istanbul.
+أَنا مِن إِدْلِب. | İdlib'denim. | I'm from Idlib.
+قَدَّيْش عُمْرَك؟ | Kaç yaşındasın? | How old are you?
+عُمْرِي تْلاتِين سَنِة. | Otuz yaşındayım. | I'm thirty years old.
+أَهْلا فِيك، تْفَضَّل اقْعُد. | Hoş geldin, buyur otur. | Welcome, please sit down.
+مَعَ السَّلامِة، نْشُوفَك بُكْرا. | Güle güle, yarın görüşürüz. | Goodbye, see you tomorrow.
+الله مْعَك، دِير بالَك عَلى حالَك. | Allah'a emanet, kendine iyi bak. | God be with you, take care of yourself.
+تِصْبَح عَلى خَيْر. | İyi geceler. | Good night.
+وْإِنْتَ مِن أَهْلُو. | Sana da (iyi geceler). | And you too.
+شُكْراً كْتِير. | Çok teşekkürler. | Thanks a lot.
+عَفْواً، ما في شِي. | Rica ederim, bir şey değil. | You're welcome, it's nothing.
+@kat soru
+@sev A1
+شُو هادا؟ | Bu ne? | What is this?
+هادا كْتاب. | Bu bir kitap. | This is a book.
+مِين هادا؟ | Bu kim? | Who is this?
+هادا خَيِّي. | Bu benim kardeşim. | This is my brother.
+هادِي إِخْتِي. | Bu benim kız kardeşim. | This is my sister.
+وَيْن الحَمّام؟ | Tuvalet nerede? | Where is the toilet?
+الحَمّام هُونِيك، عَ اليَمِين. | Tuvalet orada, sağda. | The toilet is over there, on the right.
+لَيْش زَعْلان؟ | Neden üzgünsün? | Why are you upset?
+أَيْمْتَى بِتِجِي؟ | Ne zaman geleceksin? | When will you come?
+كِيف بِتْرُوح عَ الشُّغُل؟ | İşe nasıl gidiyorsun? | How do you go to work?
+قَدَّيْش السّاعَة؟ | Saat kaç? | What time is it?
+السّاعَة عَشْرَة. | Saat on. | It's ten o'clock.
+شُو عَم تِعْمِل؟ | Ne yapıyorsun? | What are you doing?
+عَم إِقْرا كْتاب. | Kitap okuyorum. | I'm reading a book.
+شُو بِدَّك؟ | Ne istiyorsun? | What do you want?
+بِدِّي كاسِة مَيّ. | Bir bardak su istiyorum. | I want a glass of water.
+فِي خُبْز بِالبَيْت؟ | Evde ekmek var mı? | Is there bread at home?
+لَأ، ما في خُبْز. | Hayır, ekmek yok. | No, there's no bread.
+@kat aile
+@sev A1
+هادا بَيِّي وْهادِي إِمِّي. | Bu babam, bu da annem. | This is my father and this is my mother.
+عِنْدِي خَيّ وْإِخْتَين. | Bir erkek kardeşim ve iki kız kardeşim var. | I have a brother and two sisters.
+إِبْنِي عُمْرُو سَبِع سْنِين. | Oğlum yedi yaşında. | My son is seven years old.
+بِنْتِي بِالمَدْرَسِة. | Kızım okulda. | My daughter is at school.
+جَدِّي ساكِن بِالضَّيْعَة. | Dedem köyde oturuyor. | My grandfather lives in the village.
+عَيْلْتِي كْبِيرَة. | Ailem büyük. | My family is big.
+إِنْتَ مِتْجَوِّز؟ | Evli misin? | Are you married?
+إِي، أَنا مِتْجَوِّز وْعِنْدِي وَلَدَين. | Evet, evliyim ve iki çocuğum var. | Yes, I'm married and have two children.
+لَأ، لِسّا مُو مِتْجَوِّز. | Hayır, henüz evli değilim. | No, I'm not married yet.
+خالْتِي ساكْنِة بْحَلَب. | Teyzem Halep'te oturuyor. | My aunt lives in Aleppo.
+@kat ev
+@sev A1
+البَيْت كْبِير وْحِلُو. | Ev büyük ve güzel. | The house is big and nice.
+بَيْتْنا فِيه تْلَت أُوَض. | Evimizde üç oda var. | Our house has three rooms.
+المَطْبَخ زْغِير. | Mutfak küçük. | The kitchen is small.
+سَكِّر الباب مِن فَضْلَك. | Kapıyı kapat lütfen. | Close the door, please.
+افْتَح الشِّبّاك، الجَوّ شُوب. | Pencereyi aç, hava sıcak. | Open the window, it's hot.
+المِفْتاح عَ الطّاوْلِة. | Anahtar masanın üstünde. | The key is on the table.
+الكَهْرَبا مَقْطُوعَة. | Elektrik kesik. | The electricity is off.
+وَيْن الشَّحّان تَبَع المُوبايِل؟ | Telefonun şarj aleti nerede? | Where is the phone charger?
+@kat yemek
+@sev A1
+أَنا جُوعان. | Acıktım. | I'm hungry.
+أَنا عَطْشان، بِدِّي مَيّ. | Susadım, su istiyorum. | I'm thirsty, I want water.
+شُو فِي أَكِل اليُوم؟ | Bugün ne yemek var? | What's for food today?
+فِي مُجَدَّرَة وْسَلَطَة. | Mercimekli bulgur pilavı ve salata var. | There's mujaddara and salad.
+بْتِشْرَب شاي وَلّا قَهْوِة؟ | Çay mı içersin kahve mi? | Do you drink tea or coffee?
+قَهْوِة، بَسّ بْلا سُكَّر. | Kahve, ama şekersiz. | Coffee, but without sugar.
+الأَكِل طَيِّب كْتِير. | Yemek çok lezzetli. | The food is very tasty.
+صَحْتَين! | Afiyet olsun! | Bon appétit!
+بِدِّي كِيلُو بَنَدُورَة. | Bir kilo domates istiyorum. | I want a kilo of tomatoes.
+الخُبْز سْخُن. | Ekmek sıcak. | The bread is hot.
+@kat zaman
+@sev A1
+اليُوم الجِّمْعَة. | Bugün cuma. | Today is Friday.
+بُكْرا عُطْلِة. | Yarın tatil. | Tomorrow is a holiday.
+مْبارِح كان الجَوّ بارِد. | Dün hava soğuktu. | Yesterday the weather was cold.
+بْقُوم الصُّبْح بَكِّير. | Sabah erken kalkarım. | I get up early in the morning.
+بِنام السّاعَة إِحْدَعْش بِاللَّيْل. | Gece saat on birde uyurum. | I sleep at eleven at night.
+هَلَّق مَشْغُول، بَعْدَيْن بْحاكِيك. | Şimdi meşgulüm, sonra seninle konuşurum. | I'm busy now, I'll talk to you later.
+اسْتَنَّى شْوَي. | Biraz bekle. | Wait a little.
+لِسّا بَكِّير. | Daha erken. | It's still early.
+صار الوَقِت مِتْأَخِّر. | Vakit geç oldu. | It's got late.
+@kat duygu
+@sev A1
+أَنا تَعْبان اليُوم. | Bugün yorgunum. | I'm tired today.
+هِيِّي مَبْسُوطَة كْتِير. | O (kadın) çok mutlu. | She's very happy.
+لا تِزْعَل مِنِّي. | Bana kırılma. | Don't be upset with me.
+أَنا خايِف شْوَي. | Biraz korkuyorum. | I'm a bit scared.
+مِشْتاقْلَك كْتِير. | Seni çok özledim. | I miss you a lot.
+@kat sehir
+@sev A1
+وَيْن السُّوق؟ | Çarşı nerede? | Where is the market?
+السُّوق قَرِيب، امْشِي دُغْرِي. | Çarşı yakın, dümdüz yürü. | The market is close, walk straight on.
+المَدْرَسِة جَنْب الجامِع. | Okul caminin yanında. | The school is next to the mosque.
+البَنْك بْعِيد مِن هَون؟ | Banka buradan uzak mı? | Is the bank far from here?
+لَأ، قَرِيب. خَمِس دَقايِق مَشِي. | Hayır, yakın. Beş dakika yürüme. | No, it's close. Five minutes' walk.
+لِفّ عَ الشْمال بَعِد الدَّوّار. | Döner kavşaktan sonra sola dön. | Turn left after the roundabout.
+@kat sayi
+@sev A1
+عِنْدِي تْلات وْلاد. | Üç çocuğum var. | I have three children.
+بِقَدَّيْش هادا؟ | Bu kaça? | How much is this?
+بْخَمْسِين أَلْف. | Elli bine. | Fifty thousand.
+غالِي كْتِير! | Çok pahalı! | Very expensive!
+أَعْطِينِي تْنَيْن مِن فَضْلَك. | Bana iki tane ver lütfen. | Give me two, please.
+@kat fiil
+@sev A1
+أَنا بْحِبّ القَهْوِة. | Kahveyi severim. | I like coffee.
+بَحْكِي عَرَبِي شْوَي. | Biraz Arapça konuşurum. | I speak a little Arabic.
+ما بَفْهَم، عِيد مِن فَضْلَك. | Anlamıyorum, tekrar et lütfen. | I don't understand, repeat please.
+احْكِي شْوَي شْوَي. | Yavaş yavaş konuş. | Speak slowly.
+بِدِّي رُوح عَ البَيْت. | Eve gitmek istiyorum. | I want to go home.
+تَعا لَهَون. | Buraya gel. | Come here.
+رُوح جِيب الخُبْز. | Git ekmeği getir. | Go bring the bread.
+كُول، لا تِسْتِحِي. | Ye, utanma. | Eat, don't be shy.
+بْتِعْرِف تِقْرا عَرَبِي؟ | Arapça okuyabiliyor musun? | Can you read Arabic?
+عَم إِتْعَلَّم عَرَبِي. | Arapça öğreniyorum. | I'm learning Arabic.
+بِدِّي إِتْعَلَّم اللَّهْجِة الشّامِيِّة. | Şam lehçesini öğrenmek istiyorum. | I want to learn the Levantine dialect.

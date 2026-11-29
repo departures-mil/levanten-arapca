@@ -1,0 +1,79 @@
+@kat ifade
+@sev B1
+بِرَأْيِي لازِم نْفَكِّر مْنِيح قَبِل ما نْقَرِّر. | Bence karar vermeden önce iyice düşünmeliyiz. | In my opinion we should think carefully before deciding.
+أَنا مُو مُوافِق مَعَك بِهالنُّقْطَة. | Bu noktada sana katılmıyorum. | I don't agree with you on this point.
+مَعَك حَقّ، ما فَكَّرْت فِيها هَيْك. | Haklısın, böyle düşünmemiştim. | You're right, I hadn't thought of it like that.
+لَو كِنْت مَكانَك، كِنْت حْكِيت مَعُو. | Senin yerinde olsam onunla konuşurdum. | If I were you, I would have talked to him.
+إِذا بْتِتْأَخَّر، خَبِّرْنِي. | Gecikirsen bana haber ver. | If you're going to be late, let me know.
+صار لِي سَنْتَين عَم إِتْعَلَّم عَرَبِي. | İki yıldır Arapça öğreniyorum. | I've been learning Arabic for two years.
+كِلّ ما حْكِيت مَعُو بِيتْحَسَّن حالِي. | Onunla her konuştuğumda halim düzelir. | Every time I talk to him I feel better.
+ما بَعْرِف إِذا رَح يِقْدَر يِجِي. | Gelebilecek mi bilmiyorum. | I don't know whether he'll be able to come.
+قال إِنُّو رَح يِتْأَخَّر شْوَي. | Biraz gecikeceğini söyledi. | He said he'd be a little late.
+الحَمْدِلله إِنُّو ما صار شِي. | Elhamdülillah bir şey olmadı. | Thank God nothing happened.
+بِالعَكِس، أَنا مَبْسُوط إِنَّك إِجِيت. | Tam tersine, geldiğine sevindim. | On the contrary, I'm glad you came.
+يَعْنِي شُو قَصْدَك؟ | Yani ne demek istiyorsun? | So what do you mean?
+قَصْدِي إِنُّو لازِم نِسْتَنَّى شْوَي. | Demek istediğim biraz beklememiz gerektiği. | I mean we need to wait a bit.
+@kat resmi
+@sev B1
+بِدِّي طَلِّع إِخْراج قَيْد، شُو بِدِّي جِيب؟ | Nüfus kayıt örneği çıkarmak istiyorum, ne getirmeliyim? | I want to get a civil registry extract; what should I bring?
+جِيب الهَوِيِّة وْصُورْتَين شَخْصِيّات. | Kimliği ve iki vesikalık fotoğraf getir. | Bring your ID and two passport photos.
+لازِم تْعَبِّي هالطَّلَب وْتْوَقِّع عَلَيْه. | Bu dilekçeyi doldurup imzalaman lazım. | You must fill in and sign this form.
+المُعامَلِة بِتاخُد أُسْبُوع تَقْرِيباً. | İşlem yaklaşık bir hafta sürer. | The procedure takes about a week.
+ارْجَع بَعِد يُومَين لَتِسْتِلِم الوَرَقَة. | Belgeyi almak için iki gün sonra gel. | Come back in two days to collect the paper.
+الدُّور طْوِيل، صار لِي ساعَة عَم إِسْتَنَّى. | Sıra uzun, bir saattir bekliyorum. | The queue is long; I've been waiting for an hour.
+@kat is
+@sev B1
+القِطْعَة خِرْبانِة وْلازِم تِتْبَدَّل. | Parça bozuk ve değiştirilmesi lazım. | The part is faulty and must be replaced.
+المُحَرِّك عَم يِسَخِّن كْتِير. | Motor çok ısınıyor. | The engine is overheating.
+فَحَصْنا البَطّارِيِّة، شَغّالِة مْنِيح. | Bataryayı kontrol ettik, iyi çalışıyor. | We checked the battery; it works fine.
+المَرْوَحَة مْكَسَّرَة، فِي قِطْعَة غِيار؟ | Pervane kırık, yedek parça var mı? | The propeller is broken; is there a spare?
+سَجِّل كِلّ شِي بِسِجِلّ الصِّيانِة. | Her şeyi bakım kaydına yaz. | Record everything in the maintenance log.
+الطِّيّارَة جاهْزِة لَلاخْتِبار. | Uçak teste hazır. | The aircraft is ready for testing.
+لازِم نْعايِر الحَسّاسات قَبِل الطَّيَران. | Uçuştan önce sensörleri kalibre etmeliyiz. | We must calibrate the sensors before flight.
+@kat medya
+@sev B1
+سْمِعْت الأَخْبار اليُوم؟ | Bugün haberleri duydun mu? | Did you hear the news today?
+الأَسْعار طِلْعِت كْتِير هالشَّهِر. | Bu ay fiyatlar çok yükseldi. | Prices went up a lot this month.
+النّاس عَم تِرْجَع عَ بْيُوتْها شْوَي شْوَي. | İnsanlar yavaş yavaş evlerine dönüyor. | People are slowly returning to their homes.
+فِي جَمْعِيِّة عَم تْوَزِّع مُساعَدات بِالحارَة. | Mahallede yardım dağıtan bir dernek var. | There's a charity distributing aid in the neighbourhood.
+@kat din
+@sev B1
+رَمَضان كَرِيم! | Hayırlı Ramazanlar! | Blessed Ramadan!
+الله أَكْرَم. | Allah daha cömerttir (cevap). | God is more generous (reply).
+بِالعِيد بِنْزُور القَرايِب وْبِنْعايِد عَلَيْهُن. | Bayramda akrabaları ziyaret edip bayramlaşırız. | At Eid we visit relatives and greet them.
+الوْلاد بْياخْدُو عِيدِيِّة مِن الكْبار. | Çocuklar büyüklerden bayram harçlığı alır. | Children get Eid money from the elders.
+@kat duygu
+@sev B1
+حاسِس حالِي غَرِيب بِهالبَلَد. | Bu memlekette kendimi yabancı hissediyorum. | I feel like a stranger in this country.
+الغُرْبِة صَعْبِة، بَسّ الواحَد بْيِتْعَوَّد. | Gurbet zor ama insan alışıyor. | Being abroad is hard, but one gets used to it.
+اشْتَقْت لَرِيحِة الخُبْز بِضَيْعِتْنا. | Köyümüzdeki ekmek kokusunu özledim. | I miss the smell of bread in our village.
+@kat ifade
+@sev B2
+مَهْما صار، ما رَح إِتْخَلَّى عَنَّك. | Ne olursa olsun seni bırakmayacağım. | Whatever happens, I won't abandon you.
+لَو بَعْرِف هَيْك، ما كِنْت إِجِيت. | Böyle olduğunu bilsem gelmezdim. | Had I known, I wouldn't have come.
+عَلى ما يَبْدُو، المُشْكِلِة أَكْبَر مِمّا مِتْخَيِّلِين. | Görünüşe göre sorun sandığımızdan büyük. | Apparently the problem is bigger than we imagine.
+بِغَضّ النَّظَر عَن رَأْيُو، لازِم نْكَمِّل. | Onun görüşünden bağımsız olarak devam etmeliyiz. | Regardless of his opinion, we must continue.
+مِن جِهَة مَعُو حَقّ، وْمِن جِهَة تانْيِة بالَغ. | Bir yandan haklı, öbür yandan abarttı. | On one hand he's right, on the other he exaggerated.
+بَدَل ما تِشْكِي، اعْمِل شِي. | Şikâyet edeceğine bir şey yap. | Instead of complaining, do something.
+خَلِّينا نْحُطّ النِّقاط عَ الحُرُوف. | Hadi açık konuşalım (noktaları harflere koyalım). | Let's be clear (put the dots on the letters).
+الكَلام سَهِل، بَسّ العَمَل صَعِب. | Söz kolay, iş zor. | Talking is easy, but doing is hard.
+صار لازِم نِتْفاهَم بِشَكِل نِهائِي. | Artık kesin olarak anlaşmamız gerekiyor. | It's time we reached a final understanding.
+ما بْيِطْلَع مِنُّو غَيْر الحَكِي. | Ondan laftan başka bir şey çıkmaz. | All he does is talk.
+@kat medya
+@sev B2
+الوَضِع الاقْتِصادِي صَعِب، بَسّ في أَمَل. | Ekonomik durum zor ama umut var. | The economic situation is hard, but there's hope.
+إِعادِة الإِعْمار بِدّا وَقِت وْمَصارِي كْتِير. | Yeniden imar zaman ve çok para ister. | Reconstruction needs time and a lot of money.
+الشَّباب عَم يْدَوّْرُو عَلى شُغُل بَرّا البَلَد. | Gençler ülke dışında iş arıyor. | Young people are looking for work abroad.
+@kat soyut
+@sev C1
+المُشْكِلِة مُو بِالقَرار، المُشْكِلِة بِطَرِيقِة تَنْفِيذُو. | Sorun kararda değil, uygulanış biçiminde. | The problem isn't the decision but how it's carried out.
+لازِم نْمَيِّز بَيْن اللِّي بْيِنْقال وْاللِّي بْيِنْعِمِل. | Söylenenle yapılanı ayırt etmeliyiz. | We must distinguish between what's said and what's done.
+كِلّ واحَد بْيِشُوف الأُمُور مِن زاوْيْتُو. | Herkes meseleleri kendi açısından görür. | Everyone sees things from their own angle.
+مُو كِلّ شِي بْيِلْمَع دَهَب. | Her parlayan altın değildir. | Not everything that glitters is gold.
+حَكْيُو كِلُّو تَلْمِيح، ما بِيحْكِي دُغْرِي أَبَداً. | Sözleri hep ima, asla doğrudan konuşmaz. | His talk is all hints; he never speaks directly.
+عَم يْسايِر الكِلّ مِشان ما يِخْسَر حَدا. | Kimseyi kaybetmemek için herkese ayak uyduruyor. | He goes along with everyone so as not to lose anyone.
+@sev C2
+والله ما بْتِنْعاش مِن دُون شْوَيِّة مِسايَرَة. | Vallahi biraz idare etmeden yaşanmaz. | Honestly, you can't get by without a little going along with things.
+حاكِيه عَلى قَدّ عَقْلُو. | Onunla aklının yettiği kadar konuş. | Talk to him at his level.
+شُو هالحَكِي الفاضِي؟ خَلِّينا بِالمُفِيد. | Bu boş laf ne? Faydalısına bakalım. | What's this empty talk? Let's stick to what's useful.
+قال لِي "تِكْرَم"، يَعْنِي بِالعامِّيِّة: لَأ بِلُطِف. | Bana "baş üstüne" dedi; yani kibarca hayır. | He told me "with pleasure", which in practice means a polite no.

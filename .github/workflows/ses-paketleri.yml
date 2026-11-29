@@ -1,0 +1,63 @@
+# Levanten Arapça — çevrimdışı ses paketleri (bir kez kurulur; program güncellemelerinden bağımsız).
+# Kaynaklar: Piper (MIT) Windows ikilisi + ar_JO-kareem-medium Levanten sesi (rhasspy/piper-voices, MIT),
+#            whisper.cpp (MIT) Windows ikilisi + ggml-large-v3-turbo modeli (OpenAI Whisper, MIT).
+# Dosyalar indirilir, boyut ve SHA-256 hesaplanır, "ses-paketleri-v1" ön sürümüne (prerelease: program güncellemesini etkilemez)
+# yüklenir ve paketler.json yazılır. Program (ses.js) paketleri buradan indirir, SHA-256 ile doğrular.
+name: ses-paketleri
+on:
+  workflow_dispatch:
+  push:
+    branches: ['main']
+    paths: ['.github/workflows/ses-paketleri.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  paketle:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ses-paketleri-v1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dosyaları indir
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p paket && cd paket
+          curl -fsSL --retry 5 -o piper_windows_amd64.zip https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_windows_amd64.zip
+          curl -fsSL --retry 5 -o ar_JO-kareem-medium.onnx https://huggingface.co/rhasspy/piper-voices/resolve/main/ar/ar_JO/kareem/medium/ar_JO-kareem-medium.onnx
+          curl -fsSL --retry 5 -o ar_JO-kareem-medium.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/main/ar/ar_JO/kareem/medium/ar_JO-kareem-medium.onnx.json
+          WURL=$(gh api repos/ggml-org/whisper.cpp/releases/latest --jq '.assets[] | select(.name=="whisper-bin-x64.zip") | .browser_download_url')
+          echo "whisper: $WURL"
+          curl -fsSL --retry 5 -o whisper-bin-x64.zip "$WURL"
+          curl -fsSL --retry 5 -o ggml-large-v3-turbo.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin
+          unzip -l whisper-bin-x64.zip | grep -i -E "whisper-cli|main" | head
+          unzip -l piper_windows_amd64.zip | grep -i "piper.exe"
+          ls -la
+      - name: paketler.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd paket
+          node -e '
+            const fs=require("fs"),c=require("crypto");
+            const REL="https://github.com/'"$GITHUB_REPOSITORY"'/releases/download/'"$TAG"'/";
+            const f=(name,extract)=>{const b=fs.readFileSync(name);return {name,url:REL+name,size:b.length,sha256:c.createHash("sha256").update(b).digest("hex"),extract:!!extract};};
+            const m={version:1,packs:{
+              "piper":{version:1,files:[f("piper_windows_amd64.zip",true)]},
+              "ses-kareem":{version:1,files:[f("ar_JO-kareem-medium.onnx"),f("ar_JO-kareem-medium.onnx.json")]},
+              "whisper":{version:1,files:[f("whisper-bin-x64.zip",true)]},
+              "whisper-model":{version:1,files:[f("ggml-large-v3-turbo.bin")]}
+            }};
+            fs.writeFileSync("paketler.json",JSON.stringify(m,null,1));console.log(JSON.stringify(m,null,1));'
+      - name: Ön sürüme yükle
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd paket
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --prerelease --title "Ses paketleri (çevrimdışı ses ve konuşma tanıma)" --notes "Levanten Arapça çevrimdışı paketleri: Piper + ar_JO-kareem-medium (MIT), whisper.cpp + ggml-large-v3-turbo (MIT). Program bu dosyaları kendisi indirir; elle indirmeye gerek yok."
+          fi
+          gh release upload "$TAG" piper_windows_amd64.zip ar_JO-kareem-medium.onnx ar_JO-kareem-medium.onnx.json whisper-bin-x64.zip ggml-large-v3-turbo.bin paketler.json --clobber

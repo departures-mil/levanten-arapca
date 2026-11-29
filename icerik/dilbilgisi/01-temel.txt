@@ -1,0 +1,173 @@
+# Dilbilgisi — Türkçe mantığıyla. Her konu: açıklama (=tr/=en), tablo, örnekler, sorular
+@blok zamirler | Şahıs zamirleri | Personal pronouns | الضمائر الشخصية | A1
+=tr Arapçada "sen" erkeğe ve kadına farklıdır: إنتَ (erkek), إنتِي (kadın). Türkçede olduğu gibi zamir çoğu zaman düşer, çünkü fiil zaten kimin yaptığını söyler.
+=tr İsim cümlesinde "olmak" fiili kullanılmaz: أنا تعبان = ben yorgunum (kelimesi kelimesine: ben yorgun).
+=en "You" differs for men and women: inta (m), inti (f). Pronouns are often dropped because the verb shows the person. There is no verb "to be" in the present: ana taʿbān = I am tired.
+!tablo Türkçe | Arapça | Okunuş
+ben | أَنا | ana
+sen (erkek) | إِنْتَ | inta
+sen (kadın) | إِنْتِي | inti
+o (erkek) | هُوِّي | huwwe
+o (kadın) | هِيِّي | hiyye
+biz | نِحْنا | niḥna
+siz | إِنْتُو | intu
+onlar | هِنِّي | hinne
+
+أَنا تَعْبان. | Ben yorgunum. | I'm tired.
+إِنْتِي مَبْسُوطَة؟ | Sen (kadın) mutlu musun? | Are you (f) happy?
+هُوِّي مِن حَلَب. | O Halepli. | He's from Aleppo.
+نِحْنا جِيران. | Biz komşuyuz. | We're neighbours.
+?"Biz" Arapçada hangisi? | نحنا | إنتو | هنّي
+?Bir kadına "sen" derken hangisini kullanırız? | إنتي | إنتَ | هيّي
+
+@blok iyelik | İyelik ekleri (benim, senin…) | Possessive suffixes | ضمائر الملكية | A1
+=tr Türkçedeki -im, -in, -i gibi, Arapçada da ekler kelimenin sonuna gelir: بيت (ev) → بيتي (evim), بيتَك (evin), بيتو (evi). ة ile biten kelimelerde ة "t" olur: سيارة → سيارتي (arabam).
+=en Like Turkish, possessives are suffixes: bēt → bēti (my house), bētak (your house), bēto (his house). Words ending in -a/-e take a t: sayyāra → sayyārti.
+!tablo Kişi | Ek | Örnek (ev) | Örnek (araba)
+benim | ـي | بَيْتِي | سَيّارْتِي
+senin (e) | ـَك | بَيْتَك | سَيّارْتَك
+senin (k) | ـِك | بَيْتِك | سَيّارْتِك
+onun (e) | ـو | بَيْتُو | سَيّارْتُو
+onun (k) | ـا | بَيْتا | سَيّارْتا
+bizim | ـنا | بَيْتْنا | سَيّارِتْنا
+sizin | ـكُن | بَيْتْكُن | سَيّارِتْكُن
+onların | ـُن | بَيْتُن | سَيّارِتُن
+
+هادا كْتابِي. | Bu benim kitabım. | This is my book.
+وَيْن سَيّارْتَك؟ | Araban nerede? | Where's your car?
+بَيْتْنا قَرِيب. | Evimiz yakın. | Our house is close.
+?"Evimiz" nasıl söylenir? | بيتنا | بيتي | بيتكن
++kelime كْتاب | kitap | book
+
+@blok olumsuzluk | Olumsuzluk: ما ve مو | Negation: ma and mu | النفي: ما ومو | A1
+=tr Fiilleri ما ile olumsuz yaparız: بحكي (konuşurum) → ما بحكي (konuşmam). İsim ve sıfat cümlelerinde مو kullanılır: منيح (iyi) → مو منيح (iyi değil). "Yok" için ما في, "bende yok" için ما عندي.
+=en Verbs are negated with mā; nouns and adjectives with mū. "There isn't" = mā fī; "I don't have" = mā ʿindi.
+!tablo Olumlu | Olumsuz | Türkçe
+بَعْرِف | ما بَعْرِف | bilirim → bilmem
+فْهِمْت | ما فْهِمْت | anladım → anlamadım
+مْنِيح | مُو مْنِيح | iyi → iyi değil
+فِي | ما فِي | var → yok
+عِنْدِي | ما عِنْدِي | bende var → bende yok
+بِدِّي | ما بِدِّي | istiyorum → istemiyorum
+
+ما بَحْكِي إِنْجْلِيزِي. | İngilizce konuşmam. | I don't speak English.
+هادا مُو صَحّ. | Bu doğru değil. | That's not right.
+ما في مَيّ. | Su yok. | There's no water.
+?"İyi değil" hangisi? | مو منيح | ما منيح | لا منيح
+?"Anlamadım" hangisi? | ما فهمت | مو فهمت | لا فهمت
+
+@blok simdiki | Geniş ve şimdiki zaman: بـ ve عم | Present: b- and ʿam | المضارع: بـ وعم | A1
+=tr Türkçedeki -ir (geniş zaman) için fiilin başına بـ gelir: بكتب = yazarım. Şu anda olan iş (-yor) için عم gelir: عم إكتب = yazıyorum.
+=tr İdlib ve Halep'te "ben" için بَـ/أَ sık duyulur: بَكْتُب, أَشرب; Şam'da بِكْتُب. İkisi de anlaşılır.
+=en For habitual present add b-: baktub = I write. For the ongoing present add ʿam: ʿam iktub = I'm writing. In Idlib/Aleppo the 1st person often has a-/ba-.
+!tablo Kişi | Geniş zaman (yazmak) | Şimdiki (yazıyor)
+ben | بَكْتُب | عَم إِكْتُب
+sen (e) | بْتِكْتُب | عَم تِكْتُب
+sen (k) | بْتِكْتْبِي | عَم تِكْتْبِي
+o (e) | بْيِكْتُب | عَم يِكْتُب
+o (k) | بْتِكْتُب | عَم تِكْتُب
+biz | مْنِكْتُب | عَم نِكْتُب
+siz | بْتِكْتْبُو | عَم تِكْتْبُو
+onlar | بْيِكْتْبُو | عَم يِكْتْبُو
+
+كِلّ يُوم بَشْرَب قَهْوِة. | Her gün kahve içerim. | I drink coffee every day.
+هَلَّق عَم إِشْرَب شاي. | Şimdi çay içiyorum. | I'm drinking tea now.
+شُو عَم تِعْمِل؟ | Ne yapıyorsun? | What are you doing?
+?"Şimdi yazıyorum" nasıl? | عم إكتب | بكتب | رح إكتب
+?"Biz yazarız" hangisi? | منكتب | بيكتبو | بتكتب
+
+@blok gelecek | Gelecek zaman: رح | Future: raḥ | المستقبل: رح | A1
+=tr Fiilin önüne رح (ya da رَح) koyarız, fiil بـ almaz: رح إكتب = yazacağım. Halep ve İdlib'de بدّ ile de gelecek anlatılır: بدّي روح بكرة = yarın gideceğim.
+=en Put raḥ before the bare verb: raḥ iktub = I will write. In Aleppo/Idlib badd- also expresses the future.
+رَح سافِر بُكْرا. | Yarın yolculuğa çıkacağım. | I'll travel tomorrow.
+رَح يِجِي بَعِد شْوَي. | Birazdan gelecek. | He'll come in a bit.
+ما رَح نِتْأَخَّر. | Gecikmeyeceğiz. | We won't be late.
+?"Yarın gideceğim" hangisi? | رح روح بكرا | عم روح بكرا | رحت بكرا
+
+@blok gecmis | Geçmiş zaman | Past tense | الماضي | A2
+=tr Geçmiş zamanda ekler fiilin sonuna gelir, Türkçedeki -dım, -dın gibi. Kök: كَتَب (yazdı). Ben: كتبت (ktabt), sen: كتبت (katabt), o: كتب, biz: كتبنا, onlar: كتبو.
+=tr Kuzey Suriye'de (İdlib, Halep) "ktabt" gibi ilk ünlünün düşmesi yaygındır.
+=en Past endings are suffixes, like Turkish -dım. katab (he wrote) → katabt (I wrote), katabna (we wrote), katabu (they wrote).
+!tablo Kişi | yazdı | gitti | içti
+ben | كَتَبْت | رِحْت | شْرِبْت
+sen (e) | كَتَبْت | رِحْت | شْرِبْت
+sen (k) | كَتَبْتِي | رِحْتِي | شْرِبْتِي
+o (e) | كَتَب | راح | شِرِب
+o (k) | كَتْبِت | راحِت | شِرْبِت
+biz | كَتَبْنا | رِحْنا | شْرِبْنا
+siz | كَتَبْتُو | رِحْتُو | شْرِبْتُو
+onlar | كَتَبُو | راحُو | شِرْبُو
+
+مْبارِح رِحْت عَ السُّوق. | Dün çarşıya gittim. | Yesterday I went to the market.
+شُو أَكَلْتُو؟ | Ne yediniz? | What did you (pl) eat?
+ما شِفْتُو مِن زَمان. | Onu uzun zamandır görmedim. | I haven't seen him for ages.
+?"Gittik" hangisi? | رحنا | راحو | رحت
+?"O (kadın) gitti" hangisi? | راحت | راح | رحتي
+
+@blok emir | Emir kipi | Imperative | الأمر | A2
+=tr Emir erkek, kadın ve çoğula göre değişir: اكتب (yaz, erkek), اكتبي (kadın), اكتبو (çoğul). Olumsuz emir لا + şimdiki zaman: لا تكتب (yazma).
+=en The imperative changes by gender and number: iktob / iktbi / iktbu. Negative: lā + present: lā tiktob.
+!tablo Fiil | Erkek | Kadın | Çoğul | Olumsuz
+gel | تَعا | تَعِي | تَعُو | لا تِجِي
+git | رُوح | رُوحِي | رُوحُو | لا تْرُوح
+otur | اقْعُد | اقْعُدِي | اقْعُدُو | لا تُقْعُد
+bak | شُوف | شُوفِي | شُوفُو | لا تْشُوف
+ye | كُول | كُولِي | كُولُو | لا تاكُل
+
+لا تْخاف! | Korkma! | Don't be afraid!
+تَعِي لَهَون يا بِنْتِي. | Buraya gel kızım. | Come here, my daughter.
+?Bir kadına "gel" nasıl denir? | تعي | تعا | تعو
+
+@blok sayilar | Sayılar ve sayılan | Numbers and counting | الأعداد والمعدود | A1
+=tr 3-10 arasında sayıdan sonra çoğul gelir ve sayı kısalır: تلات ولاد (üç çocuk). 11'den sonra tekil gelir: عشرين سنة (yirmi yıl). İki için çoğunlukla ikil eki kullanılır: يومين (iki gün), ساعتين (iki saat).
+=en 3–10 take a plural and a short form: tlat wlād. From 11 the noun is singular: ʿišrīn sene. Two uses the dual: yōmēn, sāʿtēn.
+!tablo Sayı | Örnek | Türkçe
+2 | يُومَيْن | iki gün
+3 | تْلَت سْنِين | üç yıl
+5 | خَمِس دَقايِق | beş dakika
+10 | عَشِر لِيرات | on lira
+20 | عِشْرِين سَنِة | yirmi yıl
+100 | مِيِّة لِيرَة | yüz lira
+
+?"İki saat" nasıl söylenir? | ساعتين | تنين ساعة | ساعات تنين
+
+@blok sifat | Sıfatlar: eril, dişil, çoğul | Adjectives: gender & plural | الصفات: التذكير والتأنيث | A1
+=tr Sıfat isimden SONRA gelir ve cinsine uyar: بيت كبير (büyük ev), سيارة كبيرة (büyük araba). Dişil için çoğunlukla ة eklenir. Renklerde dişil farklıdır: أحمر → حمرا.
+=tr Belirli isimde sıfat da ال alır: البيت الكبير (büyük ev — o ev).
+=en Adjectives follow the noun and agree in gender: bēt kbīr, sayyāra kbīre. Colours have special feminine forms: aḥmar → ḥamra. With a definite noun the adjective also takes il-.
+!tablo Eril | Dişil | Çoğul | Türkçe
+كْبِير | كْبِيرَة | كْبار | büyük
+زْغِير | زْغِيرَة | زْغار | küçük
+حِلُو | حِلْوِة | حِلْوِين | güzel
+أَحْمَر | حَمْرا | حُمُر | kırmızı
+جْدِيد | جْدِيدَة | جْداد | yeni
+
+البِنْت الزْغِيرَة نايْمِة. | Küçük kız uyuyor. | The little girl is asleep.
+عِنْدِي سَيّارَة حَمْرا. | Kırmızı bir arabam var. | I have a red car.
+?"Büyük araba" hangisi? | سيارة كبيرة | كبيرة سيارة | سيارة كبير
+
+@blok badd-fi | İstemek, yapabilmek, gerekmek: بدّ، في، لازم | Want, can, must | بدّ وفي ولازم | A1
+=tr Bu üç yapı Levanten Arapçasının bel kemiğidir. Üçünden sonra da fiil "çıplak" gelir (بـ almaz): بدّي روح (gitmek istiyorum), فيني روح (gidebilirim), لازم روح (gitmeliyim).
+=en These three are the backbone of Levantine: baddi + bare verb (want), fīni + bare verb (can), lāzim + bare verb (must).
+!tablo Kişi | istemek | yapabilmek
+ben | بِدِّي | فِينِي
+sen (e) | بِدَّك | فِيك
+sen (k) | بِدِّك | فِيكِي
+o (e) | بِدُّو | فِيه
+o (k) | بِدّا | فِيها
+biz | بِدِّنا | فِينا
+siz | بِدْكُن | فِيكُن
+onlar | بِدُّن | فِيهُن
+
+بِدِّي إِتْعَلَّم عَرَبِي. | Arapça öğrenmek istiyorum. | I want to learn Arabic.
+فِيك تْساعِدْنِي؟ | Bana yardım edebilir misin? | Can you help me?
+لازِم نْرُوح هَلَّق. | Şimdi gitmeliyiz. | We must go now.
+?"Gidebilir misin?" hangisi? | فيك تروح؟ | بدك تروح؟ | لازم تروح؟
+
+@blok soru | Soru sormak | Asking questions | السؤال | A1
+=tr Evet-hayır sorularında kelime sırası değişmez, yalnız ses yükselir: إنت تعبان؟ (Yorgun musun?). Soru kelimeleri genellikle başta ya da sonda olur: وين ساكن؟ / ساكن وين؟ (Nerede oturuyorsun?).
+=en Yes/no questions keep word order and use rising intonation. Question words can come first or last: wēn sākin? / sākin wēn?
+وَيْن ساكِن؟ | Nerede oturuyorsun? | Where do you live?
+ساكِن وَيْن؟ | Nerede oturuyorsun? | You live where?
+إِنْتَ جُوعان؟ | Aç mısın? | Are you hungry?
+لَيْش ما إِجِيت؟ | Neden gelmedin? | Why didn't you come?

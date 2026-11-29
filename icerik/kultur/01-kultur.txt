@@ -1,0 +1,50 @@
+# Kültür notları
+@blok selamlasma | Selamlaşma ve öpüşme | Greetings and kisses | السلام والتقبيل | A1
+=tr Suriye'de selamlaşma uzundur: önce selam, sonra sağlık, aile, iş sorulur. Aynı cinsiyetten yakınlar yanaktan öpüşür (çoğunlukla üç kez). Karşı cinsle tokalaşmadan önce karşı tarafın elini uzatmasını beklemek kibarlıktır; el göğse konarak da selam verilir.
+=en Greetings are long: health, family and work are asked about. Close friends of the same sex kiss on the cheek; with the opposite sex wait for a hand to be offered, or place your hand on your heart.
+كِيفَك؟ كِيف الأَهِل؟ كِيف الشُّغُل؟ | Nasılsın? Aile nasıl? İş nasıl? | How are you? How's the family? How's work?
+الحَمْدِلله، كِلُّو تَمام. | Elhamdülillah, her şey yolunda. | Thank God, all good.
+
+@blok misafirlik | Misafirlik adabı | Hospitality etiquette | آداب الضيافة | A2
+=tr Misafire önce kahve ya da çay ikram edilir. İlk teklifi kibarca reddetmek, ev sahibinin ısrar etmesi âdettir; ikinci ya da üçüncü teklifte kabul edilir. Boş elle gitmemek (tatlı, meyve) iyi karşılanır. Ayakkabılar kapıda çıkarılır. Yemekte "صحتين" denir, cevap "على قلبك".
+=en Guests are offered coffee or tea first. Politely declining the first offer and accepting after insistence is customary. Bring sweets or fruit; remove shoes at the door.
+تْفَضَّل كُول، لا تِسْتِحِي! | Buyur ye, utanma! | Go on, eat, don't be shy!
+والله شْبِعْت، تِسْلَم إِيدَيْكِي. | Vallahi doydum, eline sağlık. | Honestly I'm full, bless your hands.
+
+@blok bayramlar | Bayramlar ve Ramazan | Feasts and Ramadan | الأعياد ورمضان | A2
+=tr Ramazan'da sahur ve iftar sofraları, misaharati (davulcu) ve kalabalık akşamlar vardır. Bayramda büyükler ziyaret edilir, çocuklar "عيدية" (bayram harçlığı) alır, mamul (معمول) yapılır. Tebrik: كل عام وإنتو بخير; cevap: وإنتو بالصحة والسلامة.
+=en Ramadan brings suhoor, iftar and the night drummer. At Eid elders are visited, children get Eid money and ma'moul is baked.
+رَمَضان كَرِيم. | Hayırlı Ramazanlar. | Blessed Ramadan.
+الله أَكْرَم. | Allah daha kerimdir (cevap). | God is more generous (reply).
+
+@blok taziye-kultur | Taziye ve başsağlığı | Mourning customs | العزاء | B1
+=tr Taziye (عزا) genellikle üç gün sürer, erkekler ve kadınlar ayrı oturabilir. Acı kahve ikram edilir. Söylenen: عظّم الله أجركم / البقية بحياتكم / الله يرحمه. Cevap: شكر الله سعيكم. Taziyede yüksek sesle gülmek ve neşeli konuşmak ayıp sayılır.
+=en Condolence gatherings last about three days; bitter coffee is served. Say "ʿaẓẓam allāh ajrkon"; the reply is "šakar allāh saʿyakon".
+
+@blok hitap | Hitap ve unvanlar | Forms of address | الألقاب والمخاطبة | A1
+=tr Yaşlı erkeğe حجّي, yaşlı kadına حجّة ya da خالتي denir. Öğretmen, memur ve tanımadığınız erkeğe أستاذ; kadına مدام / آنسة. Kişiler çoğu zaman büyük çocuklarının adıyla çağrılır: أبو خالد (Halid'in babası), أم عمر (Ömer'in annesi). Bu çok saygılı ve samimidir.
+=en Elders are called ḥajji / ḥajje or khālti; strangers ustāz / madām. Parents are often called after their eldest child: Abu Khalid, Umm Omar.
+أَبُو خالِد، كِيفَك؟ | Ebu Halid, nasılsın? | Abu Khalid, how are you?
+
+@blok mutfak-kultur | Suriye mutfağı | Syrian cuisine | المطبخ السوري | A2
+=tr Halep ve İdlib mutfağı baharatlı ve zengindir: içli köfte (كبة)'nin onlarca çeşidi, kebaplar, muhammara, dolmalar. Kahvaltıda labne, zahter (زعتر) ve zeytinyağı vazgeçilmezdir. Yazın kışlık erzak (مونة) hazırlanır: makdous, turşu, reçel, kurutulmuş sebze. Yemek paylaşılarak yenir; misafire en iyi parça verilir.
+=en Aleppine and Idlibi cuisine is rich: dozens of kibbeh types, kebabs, muhammara, stuffed vegetables. Breakfast means labneh, za'atar and olive oil. In summer winter provisions (mūne) are prepared.
+الكِبِّة الحَلَبِيِّة إِلْها أَكْتَر مِن عِشْرِين نُوع. | Halep içli köftesinin yirmiden fazla çeşidi var. | Aleppine kibbeh has more than twenty kinds.
+
+@blok zaman-kultur | Zaman anlayışı | Attitudes to time | مفهوم الوقت | B1
+=tr Randevular çoğu zaman esnektir; "هلّق" (şimdi) beş dakika da olabilir yarım saat de. "بكرة" (yarın) bazen "ileride" demektir. Önemli işlerde saati açıkça teyit etmek iyi olur: "بالضبط الساعة عشرة؟" (Tam saat onda mı?). Cuma hafta tatilidir.
+=en Time is flexible: "halla'" may mean five minutes or half an hour. Confirm exact times for important matters. Friday is the weekend.
+
+@blok jest | Jestler | Gestures | الإشارات | A2
+=tr Başı hafifçe yukarı kaldırıp dili şaklatmak ("تْسْ") "hayır" demektir, Türkçedeki "cık" gibi. Parmak uçlarını birleştirip eli sallamak "bekle, sabret" demektir. Eli göğse koymak teşekkür ya da kibar reddir. Ayak tabanını karşıdakine göstermek ayıptır.
+=en Tilting the head back with a click means "no"; bunched fingers mean "wait"; hand on heart means thanks or a polite no. Showing your sole is rude.
+
+@blok muzik | Müzik ve halk kültürü | Music and folk culture | الموسيقا والتراث | B2
+=tr Halep "kudûd" (قدود حلبية) ve muvaşşahlarıyla ünlüdür. Düğünlerde dabke (دبكة) oynanır, davul zurna çalınır. Kahvehanelerde hakawati (حكواتي) eski hikâyeler anlatırdı. Halk şiiri "zecel" (زجل) ve mevval doğaçlamaları yaygındır.
+=en Aleppo is famous for qudud and muwashshahat. Dabke is danced at weddings; the hakawati told stories in cafés; zajal folk poetry is improvised.
+
+@blok din-dil | Günlük dilde dini ifadeler | Religious expressions in daily speech | التعابير الدينية في الكلام اليومي | B1
+=tr Dindar olsun olmasın herkes konuşmada şu ifadeleri kullanır: إن شاء الله (gelecek için), ما شاء الله (övgü ve nazar için), الحمد لله (hal hatır cevabı), الله يرحمه (ölüler için), بسم الله (başlarken), الله يعطيك العافية (çalışana). Bu ifadeleri doğru yerde kullanmak sizi yerel konuşmacıya çok yaklaştırır.
+=en Everyone uses these in daily speech: inšallah, mašallah, ilḥamdilla, allah yirḥamo, bismillah, yaʿṭīk il-ʿāfye. Using them correctly makes you sound local.
+ما شاءَ الله، صار كْبِير! | Maşallah, büyümüş! | Mashallah, he's grown!
+بِسْمِ الله، يَلّا نِبْلَش. | Bismillah, haydi başlayalım. | In God's name, let's start.

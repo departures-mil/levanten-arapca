@@ -1,0 +1,132 @@
+@blok tarif | Harf-i tarif (ال) ve güneş harfleri | The article il- and sun letters | أل التعريف والحروف الشمسية | A1
+=tr ال Türkçedeki belirlilik gibidir ("o ev"). Konuşmada "il-" diye okunur. Güneş harflerinde (ت ث د ذ ر ز س ش ص ض ط ظ ل ن) "l" okunmaz, sonraki harf iki kez okunur: الشمس = iš-šams. Ay harflerinde "l" okunur: القمر = il-ʔamar.
+=en il- marks definiteness. Before sun letters the l assimilates: iš-šams; before moon letters it stays: il-ʔamar.
+!tablo Kelime | Okunuş | Tür
+الشَّمْس | iš-šams | güneş harfi
+السُّوق | is-sūʔ | güneş harfi
+النّاس | in-nās | güneş harfi
+القَمَر | il-ʔamar | ay harfi
+البَيْت | il-bēt | ay harfi
+الكْتاب | il-ktāb | ay harfi
+
+?"الشمس" nasıl okunur? | iš-šams | il-šams | al-šams
+
+@blok tamlama | İsim tamlaması (İzafet) | Possessive construction (idafa) | الإضافة | A2
+=tr Türkçedeki "okulun kapısı" Arapçada ters sırayla yapılır: باب المدرسة (bāb il-madrase). İlk kelime ال almaz; ة ile biten ilk kelime "t" olur: سيارة أبي → سيارة بيّي (sayyārit bayyi).
+=tr Konuşma dilinde تبع (tabaʿ = -in) ile de yapılır: السيارة تبع أحمد (Ahmed'in arabası).
+=en Possession is "door the-school": bāb il-madrase. The first noun has no il-; a final -a becomes -it. Colloquially tabaʿ also shows possession.
+باب البَيْت مَفْتُوح. | Evin kapısı açık. | The house door is open.
+سَيّارِة بَيِّي عَتِيقَة. | Babamın arabası eski. | My father's car is old.
+الكْتاب تَبَع مِين؟ | Kitap kimin? | Whose book is it?
+?"Evin kapısı" hangisi? | باب البيت | البيت باب | الباب بيت
+
+@blok edat-zamir | Edatlara zamir eki | Pronoun suffixes on prepositions | الضمائر المتصلة بحروف الجر | A2
+=tr مع (ile), ل (-e), من (-den), عند (yanında) gibi edatlar da iyelik eki alır: معي (benimle), إلي/لي (bana), منّو (ondan), عندك (sende).
+=en Prepositions take the same suffixes: maʿi (with me), ili/li (to me), minno (from him), ʿindak (at you).
+!tablo Edat | ben | sen (e) | o (e) | biz
+مَعْ | مَعِي | مَعَك | مَعُو | مَعْنا
+لِ | إِلِي | إِلَك | إِلُو | إِلْنا
+مِن | مِنِّي | مِنَّك | مِنُّو | مِنّا
+عِنْد | عِنْدِي | عِنْدَك | عِنْدُو | عِنْدْنا
+
+تَعا مَعِي. | Benimle gel. | Come with me.
+هادا إِلَك. | Bu senin (için). | This is for you.
+?"Benimle" hangisi? | معي | إلي | مني
+
+@blok fiil-zamir | Fiile nesne eki | Object suffixes on verbs | ضمير المفعول به | B1
+=tr Nesne de fiilin sonuna ek olarak gelir: شفتو (onu gördüm), بحبّك (seni severim), خبّرني (bana haber ver). Dolaylı nesne için ـلـ eki: قلّي (bana söyledi), جبلّك (sana getirdim).
+=en Object pronouns attach to the verb: šuftu (I saw him), bḥebbak (I love you). Indirect objects use -l-: ʔalli (he told me), jebtellak (I brought you).
+شِفْتُو مْبارِح. | Onu dün gördüm. | I saw him yesterday.
+خَبِّرْنِي إِذا بْتِجِي. | Gelirsen bana haber ver. | Let me know if you're coming.
+قُلِّي الحَقِيقَة. | Bana gerçeği söyle. | Tell me the truth.
+جِبْتِلَّك هَدِيِّة. | Sana bir hediye getirdim. | I brought you a gift.
+?"Seni severim" hangisi? | بحبّك | بحبّو | بحبّني
+
+@blok kok-kalip | Kök ve kalıplar (vezinler) | Roots and patterns | الجذر والأوزان | B1
+=tr Arapça kelimelerin çoğu üç harfli bir kökten kalıplarla türer. Kök ك-ت-ب (yazmak): كتب (yazdı), كاتب (yazar), مكتوب (yazılı, mektup), مكتب (büro, masa), كتاب (kitap), مكتبة (kütüphane).
+=tr Kalıbı tanırsanız bilmediğiniz kelimeyi tahmin edebilirsiniz: مَفْعَل = yer (مكتب, مطبخ, ملعب), فاعِل = yapan (كاتب, ساكن), مَفْعُول = yapılan (مكتوب, مشغول).
+=en Most words come from a three-letter root through patterns. Learn the patterns: mafʿal = place, fāʿil = doer, mafʿūl = done.
+!tablo Kalıp | Anlamı | Örnek
+فاعِل | yapan | كاتِب، ساكِن، طالِب
+مَفْعُول | yapılan | مَكْتُوب، مَشْغُول، مَعْرُوف
+مَفْعَل | yer | مَكْتَب، مَطْبَخ، مَلْعَب
+فَعّال | meslek | خَبّاز، نَجّار، حَلّاق
+مِفْعال | alet | مِفْتاح، مِنْشار
+
+?"مطبخ" kelimesi hangi kalıptır? | yer (mafʿal) | yapan (fāʿil) | meslek (faʿʿāl)
+
+@blok sart | Şart cümleleri: إذا ve لو | Conditionals: iza and law | الشرط: إذا ولو | B1
+=tr إذا gerçek ve olası şart içindir: إذا بتجي بنروح سوا (gelirsen birlikte gideriz). لو gerçek dışıdır: لو كنت غني كان اشتريت بيت (zengin olsaydım ev alırdım). لو'nun cevabında كان + geçmiş zaman gelir.
+=en iza for real conditions; law for unreal ones, answered with kān + past.
+إِذا بْتِتْأَخَّر، دِقِّلِّي. | Gecikirsen beni ara. | If you're late, call me.
+لَو بَعْرِف، كان قِلْتِلَّك. | Bilseydim sana söylerdim. | Had I known, I'd have told you.
+?"Zengin olsaydım…" için hangisi? | لو | إذا | لمّا
+
+@blok kan | كان ile zamanlar | Tenses with kān | الأزمنة مع كان | B1
+=tr كان geçmişte süren işleri anlatır: كان عم يكتب (yazıyordu), كان بيكتب (yazardı, alışkanlık), كان رح يكتب (yazacaktı).
+=en kān + ʿam = was doing; kān + b- = used to do; kān + raḥ = was going to.
+كِنْت عَم نام لَمّا دَقِّيت. | Aradığında uyuyordum. | I was sleeping when you called.
+كِنّا نْرُوح عَ البَحِر كِلّ صِيف. | Her yaz denize giderdik. | We used to go to the sea every summer.
+كان رَح يِجِي، بَسّ تْعِب. | Gelecekti ama yoruldu. | He was going to come but got tired.
+?"Yazıyordu" hangisi? | كان عم يكتب | كان رح يكتب | رح يكتب
+
+@blok ismi-mevsul | "ki" yapısı: اللي | Relative clauses: illi | الاسم الموصول اللي | B1
+=tr Türkçedeki "-en, -dığı" yapısı Arapçada اللي ile kurulur ve isimden sonra gelir: الرجّال اللي شفتو (gördüğüm adam), البنت اللي بتحكي (konuşan kız). Belirsiz isimde اللي kullanılmaz: رجّال شفتو مبارح (dün gördüğüm bir adam).
+=en illi introduces relative clauses after a definite noun: ir-rijjāl illi šuftu (the man I saw).
+هادا الكْتاب اللِّي حْكِيتْلَك عَنُّو. | Bu sana bahsettiğim kitap. | This is the book I told you about.
+اللِّي بْيِدْرُس بْيِنْجَح. | Çalışan kazanır. | Whoever studies succeeds.
+?"Gördüğüm adam" hangisi? | الرجّال اللي شفتو | اللي الرجّال شفتو | الرجّال شفتو اللي
+
+@blok sik-hatalar | Türklerin sık yaptığı hatalar | Common mistakes of Turkish speakers | أخطاء شائعة عند المتعلّم التركي | A2
+=tr 1) ح ve ه'yi aynı okumak: حمّام (banyo) ≠ همّام. 2) ع'yi atlamak: عين ≠ أين. 3) Sıfatı isimden önce koymak: "كبير بيت" yanlış, بيت كبير doğru. 4) "Olmak" fiilini eklemek: "أنا بكون تعبان" değil, أنا تعبان. 5) Fusha ile karıştırmak: ماذا yerine شو, الآن yerine هلّق. 6) Cinsiyet uyumunu unutmak: سيارة كبير değil سيارة كبيرة. 7) بدّي'den sonra بـ eklemek: "بدّي بروح" değil بدّي روح.
+=en Common errors: merging ḥ and h, dropping ʿ, adjective before noun, adding a verb "to be", mixing in MSA words, forgetting gender agreement, adding b- after baddi.
+بَيْت كْبِير | büyük ev (doğru) | big house (correct)
+أَنا تَعْبان | yorgunum (doğru) | I'm tired (correct)
+بِدِّي رُوح | gitmek istiyorum (doğru) | I want to go (correct)
+?Hangisi doğru? | بدّي روح | بدّي بروح | بدّي رحت
+
+@blok fusha-amiyye | Fasih ile konuşma dili | MSA vs dialect | الفصحى والعامية | B1
+=tr Gazete, haber ve resmi yazıda Fasih (MSA) kullanılır; sokakta, evde, işte konuşma dili. İkisini ayırmak çok önemlidir. Temel farklar: soru kelimeleri, olumsuzluk, şimdiki zaman ve ق'nin okunuşu.
+=en MSA is used in news and formal writing; dialect in everyday life. Key differences: question words, negation, present tense and the pronunciation of q.
+!tablo Fasih | İdlib ağzı | Türkçe
+ماذا | شُو | ne
+الآن | هَلَّق | şimdi
+أُرِيد | بِدِّي | istiyorum
+لَيْسَ | مُو | değil
+كَيْفَ حالُك | كِيفَك | nasılsın
+سَوْفَ أَذْهَب | رَح رُوح | gideceğim
+جَيِّد | مْنِيح | iyi
+كَثِير | كْتِير | çok
+هُنا | هَون | burada
+لِماذا | لَيْش | neden
+
+?"الآن" konuşma dilinde nedir? | هلّق | هون | هيك
+
+@blok kibarlik | Kibarlık ve hitap | Politeness and address | التهذيب وأساليب المخاطبة | B2
+=tr Suriyeliler çok kibar hitap eder. Yaşlıya حجّي / خالتي, tanımadığınıza أستاذ / مدام denir. İsteklerde الله يخلّيك (Allah seni bağışlasın) ve إذا بتريد yumuşatır. Teşekküre يسلمو, ikrama تسلم إيدك (eline sağlık) denir.
+=tr "تكرم" (baş üstüne) her zaman evet demek değildir; tonla kibar bir erteleme de olabilir.
+=en Syrians use warm forms of address and softeners like allah ykhallīk. "tikram" may also be a polite postponement.
+الله يْخَلِّيك، فِيك تْساعِدْنِي؟ | Allah aşkına, bana yardım edebilir misin? | Please, could you help me?
+تِسْلَم إِيدَيْكِي يا خالْتِي. | Eline sağlık teyzeciğim. | Bless your hands, auntie.
+?Yaşlı bir adama nasıl hitap edilir? | يا حجّي | يا شباب | يا بنت
+
+@blok soylem | Söylem bağlaçları | Discourse markers | أدوات الربط في الكلام | B2
+=tr Akıcı konuşmanın sırrı bağlaçlardır: يعني (yani), المهمّ (önemli olan), بالعكس (tam tersine), أصلاً (zaten), على كلّ حال (neyse), يعني شو؟ (yani ne?), بس (ama), خلص (tamam, bitti).
+=en Fluency comes from discourse markers: yaʿni, il-muhimm, bil-ʿaks, aṣlan, ʿala kull ḥāl.
+المُهِمّ، وْصِلْنا بِالسَّلامِة. | Önemli olan, sağ salim vardık. | Anyway, we arrived safely.
+أَصْلاً أَنا ما كِنْت بِدِّي رُوح. | Zaten ben gitmek istemiyordum. | I didn't even want to go anyway.
+عَلى كِلّ حال، خَلِّينا نِحْكِي بُكْرا. | Neyse, yarın konuşalım. | Anyway, let's talk tomorrow.
+
+@blok uslup | Üslup: resmi, günlük, samimi | Register: formal, neutral, intimate | مستويات الكلام | C1
+=tr Aynı fikir üç düzeyde söylenebilir. Resmi (toplantı, dairede): نرجو منكم الانتظار. Günlük: إذا بتريد استنّى شوي. Samimi: استنّى شوي يا زلمة! İleri seviyede doğru üslubu seçmek, kelime bilmekten daha önemlidir.
+=en The same idea at three levels. Choosing the right register matters more than vocabulary at advanced level.
+!tablo Resmi | Günlük | Samimi
+نَرْجُو الانْتِظار | إِذا بْتْرِيد اسْتَنَّى | اسْتَنَّى شْوَي يا زَلْمِة
+تَفَضَّلُوا بِالجُّلُوس | تْفَضَّلُو اقْعُدُو | اقْعُدُو يا شَباب
+نَعْتَذِر عَن التَّأْخِير | آسْفِين عَ التَّأْخِير | سامْحُونا اتْأَخَّرْنا
+
+@blok ima | İma, ironi ve mizah | Implicature, irony and humour | التلميح والسخرية والفكاهة | C2
+=tr Suriye konuşmasında çok şey doğrudan söylenmez. "الله يسهّل" bir dilenciye ya da teklife kibar "hayır"dır. "على راسي" çoğunlukla gerçekten "olur", ama abartılı tonla iğnelemedir. "يعطيك العافية" bazen "hadi artık bitir" anlamına gelir. Mizah çoğu zaman abartı (مبالغة) ve atasözü değiştirmeyle yapılır.
+=en Much is left unsaid. "allah ysahhil" is a polite no; tone turns courtesies into irony; humour relies on exaggeration and twisted proverbs.
+الله يْسَهِّل عَلَيْك. | Allah kolaylık versin (= kibar hayır). | May God make it easy (= polite no).
+يَعْطِيك العافْيِة، خَلَّصْنا؟ | Kolay gelsin, bitirdik mi? (= artık yeter) | Thanks — are we done? (= enough already)

@@ -1,0 +1,62 @@
+# Cümle kalıpları — ar | tr | en | açıklama(tr) | açıklama(en)
+@kat ifade
+@sev A1
+بِدِّي ... | ... istiyorum | I want ... | بدّ + iyelik eki: بدّي (ben), بدّك (sen), بدّو (o). Ardından fiil ya da isim gelir: بدّي قهوة، بدّي روح. | badd + possessive: baddi, baddak, baddo. Followed by a verb or noun.
+ما بِدِّي ... | ... istemiyorum | I don't want ... | Olumsuzluk ما ile yapılır. | Negated with ma.
+فِيني ...؟ | ... yapabilir miyim? | Can I ...? | في + iyelik eki = -ebilmek: فيني، فيك، فيه. Soru tonlamayla yapılır. | fi + possessive = can.
+ما فِيني ... | ... yapamam | I can't ... | |
+لازِم ... | ... -meli, gerek | I must ... | لازم değişmez; ardından çekimli fiil: لازم روح (gitmeliyim), لازم تروح (gitmelisin). | lazim doesn't change; followed by a conjugated verb.
+عِنْدِي ... | Benim ... var | I have ... | عند + iyelik = sahip olmak: عندي، عندك، عندو. | ʿind + possessive = to have.
+ما عِنْدِي ... | Benim ... yok | I don't have ... | |
+فِي ...؟ | ... var mı? | Is there ...? | في = var; ما في = yok. | fi = there is; ma fi = there isn't.
+وَيْن ...؟ | ... nerede? | Where is ...? | |
+قَدَّيْش ...؟ | ... ne kadar / kaç? | How much ...? | Fiyat, yaş, süre için: قدّيش حقّو، قدّيش عمرك. | For price, age, duration.
+شُو اسْم ...؟ | ...'nin adı ne? | What is the name of ...? | |
+أَنا مِن ... | Ben ...'denim | I'm from ... | |
+عَم + فِعِل | şu anda ...-iyor | (present continuous) | عم şimdiki zamanı yapar: عم إكتب (yazıyorum). Türkçedeki -yor eki gibi. | ʿam marks the ongoing present.
+رَح + فِعِل | ...-acak | will ... | رح gelecek zaman: رح روح (gideceğim). | raḥ marks the future.
+@sev A2
+كان بِدِّي ... | ... istiyordum / isterdim | I wanted / would like ... | Kibar istek için de kullanılır. | Also a polite request.
+صار لِي ... عَم ... | ...dır ...-iyorum | I've been ...ing for ... | صار لي سنة عم إتعلّم: bir yıldır öğreniyorum. | Duration of an ongoing action.
+لَسّا ما ... | henüz ...-medim | I haven't ... yet | لسّا ما أكلت: henüz yemedim. |
+خَلَّصْت ... | ...-meyi bitirdim | I've finished ... | |
+بْحِبّ ... | ... severim | I like ... | ب ön eki geniş zaman: بحبّ، بتحبّ، بيحبّ. | b- prefix = habitual present.
+ما بْحِبّ ... | ... sevmem | I don't like ... | |
+بَعْرِف ... | ... bilirim / -ebilirim | I know (how to) ... | بعرف إسوق: araba sürmeyi bilirim. |
+اسْمَحْلِي ... | izin ver ... | Allow me ... | |
+عَن إِذْنَك | izninle | excuse me (leaving / passing) | Kalkarken ya da önünden geçerken. | When leaving or passing by.
+شُو رَأْيَك ...؟ | ... ne dersin? | What do you think about ...? | Öneri yapmak için: شو رأيك نروح؟ | To make suggestions.
+يا رَيْت ... | keşke ... | I wish ... | |
+قَبِل ما ... | ...-meden önce | before ... | Ardından çekimli fiil: قبل ما تنام. | Followed by a conjugated verb.
+بَعِد ما ... | ...-dikten sonra | after ... | |
+لَمّا ... | ...-dığında | when ... | |
+إِذا ... | eğer ... | if ... | |
+@sev B1
+لَو كِنْت ... كان ... | ... olsaydım ...-irdim | If I were ... I would ... | Gerçek dışı şart: لو كنت غني كان اشتريت بيت. | Unreal conditional.
+مِشان ... | ... için / -mek için | in order to ... | مشان + fiil: مشان إفهم. |
+بِما إِنُّو ... | madem ki ... | since ... | |
+مَعْ إِنُّو ... | -e rağmen ... | although ... | |
+كِلّ ما ... | her ...-dığında | whenever ... | |
+ما في داعِي ... | ...-e gerek yok | there's no need to ... | |
+مِن الأَحْسَن ... | ... daha iyi olur | it's better to ... | |
+عَلى ما أَظُنّ ... | sanırım ... | I think ... | |
+بِالنِّسْبِة إِلِي ... | bana göre ... | as for me ... | |
+مِتْل ما بْتِعْرِف ... | bildiğin gibi ... | as you know ... | |
+لا ... وَلا ... | ne ... ne ... | neither ... nor ... | |
+يا إِمّا ... يا إِمّا ... | ya ... ya ... | either ... or ... | |
+@sev B2
+بَدَل ما ... | ...-eceğine | instead of ... | |
+بِغَضّ النَّظَر عَن ... | ...-den bağımsız olarak | regardless of ... | Resmi tona yakın. | Close to formal register.
+عَلى أَساس إِنُّو ... | sözde ..., ... diye | supposedly ... | Şüphe ya da ironi taşır. | Often implies doubt or irony.
+مُو بَسّ ... كَمان ... | sadece ... değil, ... de | not only ... but also ... | |
+مَهْما ... | ne kadar ... olursa olsun | no matter how ... | |
+لَحَتّى ... | ... sin diye | so that ... | |
+ما إِلُو حَقّ ... | ...-meye hakkı yok | he has no right to ... | |
+@sev C1
+مِنْ هالمُنْطَلَق ... | bu açıdan ... | from this standpoint ... | Toplantı ve resmi konuşmada. | In meetings and formal talk.
+لا يَخْفَى عَلَيْك إِنُّو ... | biliyorsun ki ... (sana gizli değil) | you're surely aware that ... | |
+خَلِّينا نْكُون صَرِيحِين ... | açık konuşalım ... | let's be frank ... | |
+@sev A1
+تْفَضَّل ... | buyur ... | please ... | Bir şey sunarken ya da içeri davet ederken. | When offering or inviting in.
+مُمْكِن ...؟ | ... mümkün mü? / -ebilir mi? | Could I ...? | Kibar istek: ممكن كاسة مي؟ | Polite request.
+بِقَدَّيْش ...؟ | ... kaça? | How much is ...? | |

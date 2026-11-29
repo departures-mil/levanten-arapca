@@ -1,0 +1,202 @@
+# Diyaloglar — A: karşı taraf, B: öğrenci (çevrimdışı sohbette B rolü sizdedir)
+@blok tanisma | Yeni komşuyla tanışma | Meeting a new neighbour | التعارف مع جار جديد | A1
+A: مَرْحَبا، أَهْلا وَسَهْلا. | Merhaba, hoş geldiniz. | Hello, welcome.
+B: أَهْلا فِيك. | Hoş bulduk. | Hello to you.
+A: إِنْتَ جارْنا الجْدِيد؟ | Yeni komşumuz sen misin? | Are you our new neighbour?
+B: إِي، أَنا ساكِن بِالطّابِق التّاني. | Evet, ikinci katta oturuyorum. | Yes, I live on the second floor.
+A: شُو اسْمَك؟ | Adın ne? | What's your name?
+B: اسْمِي مُراد، وْإِنْتَ؟ | Benim adım Murat, ya sen? | My name is Murat, and you?
+A: أَنا أَبُو خالِد. مِنْ وَيْن إِنْتَ؟ | Ben Ebu Halid. Nerelisin? | I'm Abu Khalid. Where are you from?
+B: أَنا مِن تُرْكِيّا، بَسّ بَحْكِي عَرَبِي شْوَي. | Türkiye'denim ama biraz Arapça konuşurum. | I'm from Turkey, but I speak a little Arabic.
+A: ما شالله! عَرَبِيَّك مْنِيح. | Maşallah! Arapçan iyi. | Wow! Your Arabic is good.
+B: شُكْراً، عَم إِتْعَلَّم. | Teşekkürler, öğreniyorum. | Thanks, I'm learning.
+A: إِذا احْتَجْت شِي، أَنا هَون. | Bir şeye ihtiyacın olursa ben buradayım. | If you need anything, I'm here.
+B: الله يْخَلِّيك، تْشَرَّفْنا. | Sağ ol, memnun oldum. | Thank you, nice to meet you.
++kelime جار | komşu | neighbour
++kelime طابِق | kat | floor
+?Murat nerede oturuyor? | İkinci katta | Birinci katta | Bahçede | Otelde
+?Ebu Halid ne teklif ediyor? | İhtiyacı olursa yardım | Kahve | Taksi | İş
+
+@blok pazar | Pazarda pazarlık | Bargaining at the market | المساومة في السوق | A2
+A: أَهْلِين، شُو بِدَّك؟ | Selam, ne istersin? | Hi, what would you like?
+B: قَدَّيْش كِيلُو البَنَدُورَة؟ | Domatesin kilosu kaç? | How much is a kilo of tomatoes?
+A: الكِيلُو بْخَمِسْطَعْش أَلْف. | Kilosu on beş bin. | Fifteen thousand a kilo.
+B: غالِي كْتِير! بِتْنَزِّل شْوَي؟ | Çok pahalı! Biraz indirir misin? | Too expensive! Can you lower it?
+A: والله هاد آخِر سِعِر، البَنَدُورَة بَلَدِيِّة. | Vallahi son fiyat, domatesler yerli. | Honestly that's the last price, they're local tomatoes.
+B: طَيِّب، بِآخُد تْلات كِيلُو بِأَرْبْعِين. | Peki, üç kiloyu kırka alırım. | OK, I'll take three kilos for forty.
+A: ماشِي، كِرْمال عْيُونَك. | Olur, senin hatırın için. | Fine, for your sake.
+B: وْبِدِّي كَمان كِيلُو خْيار. | Bir kilo da salatalık istiyorum. | And I want a kilo of cucumbers too.
+A: تْفَضَّل. شِي تاني؟ | Buyur. Başka bir şey? | Here you go. Anything else?
+B: لَأ، بَسّ هَيْك. قَدَّيْش صار؟ | Hayır, bu kadar. Ne tuttu? | No, that's all. How much is it?
+A: خَمْسِة وْخَمْسِين أَلْف. | Elli beş bin. | Fifty-five thousand.
+B: تْفَضَّل، الله يْعْطِيك العافْيِة. | Buyur, kolay gelsin. | Here you are, thanks.
++kelime آخِر سِعِر | son fiyat | final price
++kelime كِرْمال | hatırı için | for the sake of
+?Üç kilo domatesi kaça aldı? | Kırk bine | Elli bine | On beş bine | Yirmi bine
+?Başka ne aldı? | Salatalık | Elma | Ekmek | Patates
+
+@blok taksi | Taksi ve servis | Taxi and minibus | التكسي والسرفيس | A2
+A: لَوَيْن يا أُسْتاذ؟ | Nereye beyefendi? | Where to, sir?
+B: عَ المُسْتَشْفى الوَطَنِي، إِذا بْتْرِيد. | Devlet hastanesine, lütfen. | To the national hospital, please.
+A: تِكْرَم. فِي زَحْمِة شْوَي بِالسُّوق. | Baş üstüne. Çarşıda biraz kalabalık var. | Sure. There's some traffic at the market.
+B: قَدَّيْش الأُجْرَة؟ | Ücret ne kadar? | How much is the fare?
+A: عِشْرِين أَلْف. | Yirmi bin. | Twenty thousand.
+B: ماشِي. فِيك تْرُوح مِن الطَّرِيق التّاني؟ | Olur. Öbür yoldan gidebilir misin? | OK. Can you take the other road?
+A: أَكِيد، أَسْرَع. | Elbette, daha hızlı. | Sure, it's faster.
+B: نَزِّلْنِي هَون عَ الباب مِن فَضْلَك. | Beni burada kapıda indir lütfen. | Drop me here at the door, please.
+A: الحَمْدِلله عَ السَّلامِة. | Hayırlı yolculuklar (sağ salim vardın). | Thank God you arrived safely.
+B: الله يْسَلْمَك، يَعْطِيك العافْيِة. | Allah seni esirgesin, kolay gelsin. | God keep you, thanks.
+?Nereye gidiyor? | Hastaneye | Okula | Çarşıya | Havalimanına
+?Neden öbür yoldan gidiyorlar? | Çarşıda kalabalık var | Yol kapalı | Ucuz | Kısa
+
+@blok misafir | Köyde misafirlik | Visiting a village home | زيارة بيت في الضيعة | A2
+A: يا أَهْلا وَسَهْلا، نَوَّرْتُونا! | Hoş geldiniz, şeref verdiniz! | Welcome, you've brightened our home!
+B: الله يْخَلِّيكُن، البَيْت مْنَوَّر بْأَهْلُو. | Sağ olun, ev sahipleriyle aydınlık. | Thank you, the house is bright with its people.
+A: تْفَضَّلُو اقْعُدُو. شُو بْتِشْرَبُو، قَهْوِة وَلّا شاي؟ | Buyurun oturun. Ne içersiniz, kahve mi çay mı? | Please sit. What will you drink, coffee or tea?
+B: قَهْوِة، الله يْخَلِّيك. | Kahve, sağ olun. | Coffee, please.
+A: سادَة وَلّا وَسَط؟ | Sade mi orta mı? | Plain or medium sugar?
+B: وَسَط. كِيف صِحِّة الوالِد؟ | Orta. Babanızın sağlığı nasıl? | Medium. How is your father's health?
+A: الحَمْدِلله، مْنِيح. سَلامْتُو قاعِد بِالكَرِم. | Elhamdülillah iyi. Zeytinlikte oturuyor. | Thank God, he's well. He's out in the grove.
+B: الله يْخَلِّيلْكُن ياه. السَّنِة المَوْسِم مْنِيح؟ | Allah onu size bağışlasın. Bu yıl mevsim iyi mi? | May God keep him for you. Is the season good this year?
+A: الزَّيْتُون كْتِير هالسَّنِة، الحَمْدِلله. لازِم تِتْغَدُّو عِنّا. | Bu yıl zeytin bol, elhamdülillah. Öğle yemeğini bizde yemelisiniz. | Lots of olives this year, thank God. You must have lunch with us.
+B: والله ما بِدْنا نْغَلِّبْكُن. | Vallahi sizi zahmete sokmak istemeyiz. | Honestly, we don't want to trouble you.
+A: لا غَلَبِة وَلا شِي، البَيْت بَيْتْكُن. | Hiç zahmet değil, ev sizin eviniz. | No trouble at all, our home is yours.
+B: تِسْلَم، كْتَّر خَيْرَك. | Sağ ol, eksik olma. | Thank you, much obliged.
++kelime نَوَّرْتُونا | şeref verdiniz (ışık getirdiniz) | you've honoured us
++kelime سادَة | şekersiz (kahve) | plain (no sugar)
++kelime كْتَّر خَيْرَك | eksik olma | thank you kindly
+?Misafir kahveyi nasıl istiyor? | Orta | Sade | Şekerli | Sütlü
+?Babası nerede? | Zeytinlikte | Hastanede | Şamda | Evde uyuyor
+
+@blok lokanta | Lokantada | At a restaurant | في المطعم | A2
+A: أَهْلا وَسَهْلا، كَمّ واحَد؟ | Hoş geldiniz, kaç kişisiniz? | Welcome, how many?
+B: تْنَيْن. فِي طاوْلِة جَنْب الشِّبّاك؟ | İki. Pencere kenarında masa var mı? | Two. Is there a table by the window?
+A: أَكِيد، تْفَضَّلُو. هَيْ المِنْيُو. | Elbette, buyurun. İşte menü. | Of course, please. Here's the menu.
+B: شُو بْتِنْصَحْنا؟ | Ne tavsiye edersin? | What do you recommend?
+A: الكَباب الحَلَبِي عِنّا كْتِير طَيِّب، وْالكِبِّة المَشْوِيِّة. | Halep kebabımız çok lezzetli, bir de ızgara içli köfte. | Our Aleppine kebab is excellent, and the grilled kibbeh.
+B: طَيِّب، صَحْن كَباب وْصَحْن كِبِّة، وْتَبُّولِة. | Peki, bir tabak kebap, bir tabak içli köfte ve tabule. | OK, a plate of kebab, a plate of kibbeh and tabbouleh.
+A: وْشُو بْتِشْرَبُو؟ | Ne içersiniz? | And to drink?
+B: عَصِير لَيْمُون بِالنَّعْنَع، وْمَيّ. | Naneli limonata ve su. | Lemon juice with mint, and water.
+A: عَ راسِي. | Baş üstüne. | Right away.
+B: لَو سَمَحْت، الحْساب. | Pardon, hesap lütfen. | Excuse me, the bill please.
+A: صَحْتَين! الحْساب مِيِّة وْعِشْرِين أَلْف. | Afiyet olsun! Hesap yüz yirmi bin. | Enjoy! The bill is 120 thousand.
+?Ne içtiler? | Naneli limonata | Kahve | Çay | Ayran
+?Garson neyi övüyor? | Halep kebabını | Falafeli | Çorbayı | Balığı
+
+@blok doktor | Doktorda | At the doctor | عند الطبيب | B1
+A: تْفَضَّل، شُو بِيوجْعَك؟ | Buyurun, neyiniz ağrıyor? | Come in, what's hurting?
+B: صار لِي تْلات تِيّام عِنْدِي سُخُونِة وْكَحَّة. | Üç gündür ateşim ve öksürüğüm var. | I've had a fever and cough for three days.
+A: فِي وَجَع بِالرّاس أَو بِالحَلِق؟ | Baş ya da boğaz ağrısı var mı? | Any headache or sore throat?
+B: إِي، حَلْقِي ناشِف وْبْيُوجَعْنِي. | Evet, boğazım kuru ve ağrıyor. | Yes, my throat is dry and sore.
+A: خَلِّينِي إِفْحَصَك. فْتَح تِمَّك... إِيه، فِي التِهاب. | Bir muayene edeyim. Ağzını aç... evet, iltihap var. | Let me examine you. Open your mouth... yes, there's inflammation.
+B: لازِم آخُد مُضاد؟ | Antibiyotik almam gerekir mi? | Do I need antibiotics?
+A: رَح إِكْتُبْلَك وَصْفِة. حَبِّة كِلّ تْنَعْش ساعَة لَمُدِّة خَمِس تِيّام. | Sana reçete yazacağım. On iki saatte bir hap, beş gün. | I'll write you a prescription. One pill every twelve hours for five days.
+B: وْشُو لازِم إِعْمِل كَمان؟ | Başka ne yapmalıyım? | What else should I do?
+A: اشْرَب سَوائِل كْتِير وِارْتاح. إِذا ما تْحَسَّنْت، ارْجَع بَعِد تْلات تِيّام. | Bol sıvı iç ve dinlen. İyileşmezsen üç gün sonra gel. | Drink plenty of fluids and rest. If you don't improve, come back in three days.
+B: يِسْلَمُو يا دَكْتُور. | Sağ olun doktor. | Thank you, doctor.
++kelime التِهاب | iltihap | inflammation
++kelime مُضاد | antibiyotik | antibiotic
+?Hasta kaç gündür hasta? | Üç gün | Bir hafta | Bir gün | Beş gün
+?İlacı ne sıklıkla alacak? | On iki saatte bir | Günde bir | Saatte bir | Haftada bir
+
+@blok resmi | Nüfus müdürlüğünde | At the civil registry | في دائرة النفوس | B1
+A: الدُّور إِلَك، تْفَضَّل. شُو مُعامَلْتَك؟ | Sıra sizde, buyurun. İşleminiz ne? | Your turn, please. What's your request?
+B: بِدِّي إِطْلَع بَيان عائِلِي. | Aile nüfus kayıt örneği çıkarmak istiyorum. | I want a family civil-status statement.
+A: مَعَك هَوِيِّة وْدَفْتَر العَيْلِة؟ | Kimliğiniz ve aile cüzdanınız yanınızda mı? | Do you have your ID and family booklet?
+B: إِي، هَيْهُن. وْكَمان جِبْت صُورْتَين. | Evet, işte. İki fotoğraf da getirdim. | Yes, here they are. I brought two photos too.
+A: مْنِيح. عَبِّي هالطَّلَب وْوَقِّع تَحْت. | Güzel. Bu dilekçeyi doldurun ve altını imzalayın. | Good. Fill in this form and sign at the bottom.
+B: وْقَدَّيْش الرَّسِم؟ | Harç ne kadar? | How much is the fee?
+A: الرَّسِم عَشِر آلاف، بْتِدْفَعُن عَ الصُّنْدُوق. | Harç on bin, vezneye ödersiniz. | The fee is ten thousand, pay at the cashier.
+B: وْأَيْمْتَى بِيجْهَز؟ | Ne zaman hazır olur? | When will it be ready?
+A: بُكْرا بَعِد السّاعَة عَشْرَة. | Yarın saat ondan sonra. | Tomorrow after ten.
+B: مَشْكُور، الله يْعْطِيك العافْيِة. | Teşekkürler, kolay gelsin. | Thanks, God give you strength.
+?Belge ne zaman hazır olacak? | Yarın ondan sonra | Bugün | Bir hafta sonra | İki gün sonra
+?Harç nereye ödeniyor? | Vezneye | Memura | Bankaya | Postaneye
+
+@blok telefon | Telefonda buluşma ayarlamak | Arranging to meet by phone | ترتيب موعد بالهاتف | A2
+A: أَلُو، مَرْحَبا! كِيفَك يا رِجّال؟ | Alo, merhaba! Nasılsın adamım? | Hello! How are you, man?
+B: أَهْلِين! مْنِيح، الحَمْدِلله. وْإِنْتَ؟ | Selam! İyiyim elhamdülillah. Ya sen? | Hi! Good, thank God. And you?
+A: تَمام. شُو عِنْدَك بُكْرا؟ | İyi. Yarın ne işin var? | Fine. What are you doing tomorrow?
+B: الصُّبْح عِنْدِي شُغُل، بَسّ بَعِد الضُّهُر فاضِي. | Sabah işim var ama öğleden sonra boşum. | I work in the morning but I'm free in the afternoon.
+A: شُو رَأْيَك نِشْرَب قَهْوِة سَوا؟ | Birlikte kahve içmeye ne dersin? | How about having coffee together?
+B: فِكْرَة حِلْوِة. وَيْن مْنِلْتِقِي؟ | Güzel fikir. Nerede buluşalım? | Nice idea. Where shall we meet?
+A: بِالقَهْوِة اللِّي جَنْب السّاحَة، السّاعَة أَرْبْعَة. | Meydanın yanındaki kahvede, saat dörtte. | At the café by the square, at four.
+B: اتَّفَقْنا. إِذا تْأَخَّرْت بْدِقِّلَّك. | Anlaştık. Gecikirsem seni ararım. | Agreed. If I'm late I'll call you.
+A: خَلَص، مْنِشُوفَك بُكْرا. | Tamam, yarın görüşürüz. | Great, see you tomorrow.
+B: إِن شاءَ الله، مَعَ السَّلامِة. | İnşallah, hoşça kal. | God willing, bye.
+?Saat kaçta buluşacaklar? | Dörtte | Onda | İkide | Sekizde
+
+@blok is | Atölyede arıza | A fault at the workshop | عطل في الورشة | B1
+A: صَباح الخَيْر يا مُهَنْدِس. الطِّيّارَة رِجْعِت مِن الاخْتِبار. | Günaydın mühendis bey. Uçak testten döndü. | Morning, engineer. The aircraft is back from testing.
+B: صَباح النُّور. كِيف كان الطَّيَران؟ | Günaydın. Uçuş nasıldı? | Morning. How was the flight?
+A: المُحَرِّك اليَمِين كان عَم يِسَخِّن، وْالإِشارَة انْقَطْعِت مَرْتَين. | Sağ motor ısınıyordu, sinyal de iki kez kesildi. | The right engine was overheating and the signal dropped twice.
+B: طَيِّب، لازِم نِفْحَص المَرْوَحَة وْالكَبْلات. | Peki, pervaneyi ve kabloları kontrol etmeliyiz. | OK, we must check the propeller and the cables.
+A: المَرْوَحَة فِيها شَقّ زْغِير. | Pervanede küçük bir çatlak var. | There's a small crack in the propeller.
+B: ما بِيصِير نِطَيِّرْها هَيْك. بَدِّلْها بْقِطْعَة جْدِيدَة. | Böyle uçuramayız. Yeni parçayla değiştir. | We can't fly it like that. Replace it with a new part.
+A: وِالهَوائِي؟ | Ya anten? | And the antenna?
+B: شَدّ الوَصْلِة وِامْسَح الصَّدا، وْبَعْدَيْن نْعِيد المُعايَرَة. | Bağlantıyı sıkıştır, pası sil, sonra kalibrasyonu tekrarlarız. | Tighten the connector, clean the rust, then we'll recalibrate.
+A: وْبْسَجِّل كِلّ شِي بِالتَّقْرِير؟ | Her şeyi rapora yazayım mı? | Shall I record everything in the report?
+B: أَكِيد، مَعْ رَقِم القِطْعَة وْالوَقِت. | Elbette, parça numarası ve saatle birlikte. | Of course, with the part number and time.
++kelime شَقّ | çatlak | crack
++kelime صَدا | pas | rust
+?Pervanede ne var? | Küçük bir çatlak | Pas | Yanık | Hiçbir şey
+?Antende ne yapılacak? | Bağlantı sıkıştırılıp pas silinecek | Atılacak | Boyanacak | Hiçbir şey
+
+@blok serbest | Hafta sonu planları | Weekend plans | خطط نهاية الأسبوع | B1
+A: شُو ناوِي تِعْمِل بِالعُطْلِة؟ | Tatilde ne yapmayı düşünüyorsun? | What are you planning for the weekend?
+B: لِسّا ما قَرَّرْت. يَمْكِن زُور أَهْلِي. | Daha karar vermedim. Belki ailemi ziyaret ederim. | I haven't decided yet. Maybe visit my family.
+A: لَيْش ما نِطْلَع سَيْران عَ الجَبَل؟ | Neden dağa pikniğe çıkmıyoruz? | Why don't we go for a picnic in the mountains?
+B: والله فِكْرَة، بَسّ الجَوّ رَح يْكُون بارِد. | Vallahi fikir ama hava soğuk olacak. | Good idea, but the weather will be cold.
+A: مْنِلْبِس مْنِيح وْمْنِعْمِل نار وْشاي. | İyi giyinir, ateş yakıp çay yaparız. | We'll dress warmly and make a fire and tea.
+B: ماشِي، بَسّ لازِم نِرْجَع قَبِل المَغْرِب. | Olur ama akşamdan önce dönmeliyiz. | OK, but we must be back before sunset.
+A: أَكِيد. بْجِيب السَّيّارَة وْبْمُرَّق عَلَيْك السّاعَة تِسْعَة. | Elbette. Arabayı getirip saat dokuzda seni alırım. | Sure. I'll bring the car and pick you up at nine.
+B: تَمام، بْجَهِّز السَّنْدْوِيشات. | Tamam, sandviçleri hazırlarım. | Great, I'll make the sandwiches.
++kelime سَيْران | piknik, gezinti | picnic, outing
++kelime بْمُرَّق عَلَيْك | sana uğrarım | I'll pass by for you
+?Pikniğe nereye gidecekler? | Dağa | Denize | Göle | Şehre
+
+@blok bayram | Bayram ziyareti | Eid visit | زيارة العيد | B1
+A: كِلّ عام وْإِنْتُو بْخَيْر! عِيد مُبارَك! | Her yıl iyi olun! Bayramınız mübarek! | Happy Eid!
+B: وْإِنْتُو بِالصِّحَّة وِالسَّلامِة! يِنْعاد عَلَيْكُن. | Size de sağlık ve esenlik! Nice bayramlara. | And to you, health and peace! May it return to you.
+A: تْفَضَّلُو، هَيْ مَعْمُول عَمَل البَيْت. | Buyurun, ev yapımı mamul. | Please, homemade ma'moul.
+B: يِسْلَمُو إِيدَيْكِي، كْتِير طَيِّب! بِالجَوْز وَلّا بِالتَّمِر؟ | Elinize sağlık, çok lezzetli! Cevizli mi hurmalı mı? | Bless your hands, delicious! Walnut or date?
+A: بِالتَّنَيْن، وْفِي بِالفُسْتُق كَمان. | İkisi de, fıstıklı da var. | Both, and there's pistachio too.
+B: الوْلاد وَيْن؟ | Çocuklar nerede? | Where are the kids?
+A: طِلْعُو عَ المَراجِيح بِالحارَة. أَخَدُو عِيدِيِّتُن مِن جَدُّن. | Mahalledeki salıncaklara gittiler. Bayram harçlıklarını dedelerinden aldılar. | They went to the swings in the neighbourhood. They got their Eid money from their grandfather.
+B: الله يْخَلِّيلْكُن ياهُن وْيِفْرِّحْكُن فِيهُن. | Allah onları size bağışlasın, sizi onlarla sevindirsin. | May God keep them and make you happy through them.
++kelime عِيدِيِّة | bayram harçlığı | Eid money
++kelime مَراجِيح | salıncaklar | swings
+?Mamulün içinde ne var? | Ceviz, hurma, fıstık | Sadece şeker | Peynir | Et
+
+@blok taziye | Taziye ziyareti | A condolence visit | زيارة عزاء | B2
+A: عَظَّمَ الله أَجْرْكُن، وِالبَقِيِّة بْحَياتْكُن. | Allah sabır versin, kalanlar sağ olsun. | May God reward your patience; may the rest of the family live long.
+B: شَكَرَ الله سَعْيَك، الله لا يْفَرْجِيك مَكْرُوه. | Allah çabanızı kabul etsin, size kötü gün göstermesin. | May God accept your effort and spare you any harm.
+A: الله يِرْحَمُو، كان رِجّال طَيِّب وْكِلّ النّاس بِتْحِبُّو. | Allah rahmet eylesin, iyi bir adamdı, herkes onu severdi. | God rest his soul; he was a good man, everyone loved him.
+B: الله يِرْحَم مَوْتاكُن. كان سَنَد إِلْنا كِلّْنا. | Allah ölülerinize rahmet etsin. Hepimizin dayanağıydı. | God have mercy on your dead too. He was a support to us all.
+A: إِذا بِتْحْتاجُو شِي، نِحْنا جاهْزِين. | Bir şeye ihtiyacınız olursa biz hazırız. | If you need anything, we're here.
+B: ما تْقَصِّرُو، الله يْخَلِّيكُن. | Eksik olmayın, sağ olun. | You're too kind, thank you.
++kelime عَزا | taziye | condolence gathering
++kelime سَنَد | dayanak, destek | support
+?Taziyede söylenen ilk söz hangisi? | عظّم الله أجركن | مبروك | صحتين | كل عام وانتو بخير
+
+@blok tartisma | Fiyatlar üzerine tartışma | A debate on prices | نقاش عن الغلاء | B2
+A: شايِف كِيف الأَسْعار طالْعَة؟ ما عاد حَدا قادِر يْعِيش. | Fiyatların nasıl arttığını görüyor musun? Kimse yaşayamaz oldu. | See how prices are rising? Nobody can afford to live any more.
+B: مَعَك حَقّ، بَسّ لازِم نْشُوف الأَسْباب. | Haklısın ama sebeplere bakmalıyız. | You're right, but we have to look at the causes.
+A: شُو الأَسْباب بِرَأْيَك؟ | Sence sebepler ne? | What are the causes, in your view?
+B: أَوَّلاً، اللِّيرَة ضْعِيفِة؛ وْتانْياً، كِلّ شِي مُسْتَوْرَد. | Birincisi lira zayıf; ikincisi her şey ithal. | First, the lira is weak; second, everything is imported.
+A: يَعْنِي الحَلّ إِنُّو نِزْرَع وْنِصْنَع بِالبَلَد؟ | Yani çözüm ülkede üretmek mi? | So the solution is to grow and make things here?
+B: بِالضَّبِط، بَسّ هادا بَدُّو وَقِت وْاسْتِقْرار. | Tam olarak, ama bu zaman ve istikrar ister. | Exactly, but that needs time and stability.
+A: والله مَعَك، بَسّ النّاس جُوعانِة هَلَّق. | Vallahi sana katılıyorum ama insanlar şimdi aç. | I agree, but people are hungry now.
+B: لِهَيْك لازِم يْكُون فِي حُلُول سَرِيعَة وْحُلُول طْوِيلِة. | O yüzden hem hızlı hem uzun vadeli çözümler olmalı. | That's why there must be both quick and long-term solutions.
++kelime مُسْتَوْرَد | ithal | imported
++kelime اسْتِقْرار | istikrar | stability
+?B'ye göre ilk sebep nedir? | Liranın zayıflığı | Kuraklık | Savaş | Vergiler
+
+@blok mizah | Şakalaşma | Banter | مزاح | C1
+A: شُو هالأَناقَة؟ لابِس كَأَنَّك عَرِيس! | Bu ne şıklık? Damat gibi giyinmişsin! | Look at you! Dressed like a groom!
+B: والله لَو إِنِّي عَرِيس كان إِجِيت بِالعَزِّيمِة قَبْلَك. | Vallahi damat olsaydım düğüne senden önce gelirdim. | If I were a groom, I'd have got to the party before you.
+A: هه! صار لَك ساعَة عَم تْسَرِّح شَعْرَك عَ المِرايِة. | Ha! Bir saattir aynada saçını tarıyorsun. | Ha! You've spent an hour combing your hair in the mirror.
+B: لِأَنُّو المِرايِة بِتْحِبِّنِي، مُو مِتِل ناس. | Çünkü ayna beni seviyor, bazıları gibi değil. | Because the mirror loves me, unlike some people.
+A: يا عَمِّي، خَفِّف عَلَيْنا، رَح نِتْأَخَّر! | Amca, bize acı, geç kalacağız! | Come on, go easy on us, we'll be late!
+B: المِسْتَعْجِل بِيضَيِّع، وِالمِتْأَنِّي بْيِلْحَق. | Aceleci kaybeder, ağırdan alan yetişir. | The hasty lose out, the patient get there.
+?B'nin son sözü neye benziyor? | Bir atasözüne | Bir duaya | Bir şarkıya | Bir yemin

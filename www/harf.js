@@ -29,7 +29,7 @@
       default: return null;
     }
   }
-  var KOLAY = { 'ḥ': 'h', 'ḫ': 'h', 'š': 'ş', 'ṣ': 's', 'ḍ': 'd', 'ṭ': 't', 'ẓ': 'z', 'ʿ': "'", 'ġ': 'ğ', 'ʔ': "'", 'ā': 'â', 'ī': 'î', 'ū': 'û', 'ē': 'ê', 'ō': 'ô', 'č': 'ç', 'j': 'c', 'y': 'y' };
+  var KOLAY = { 'ḷ': 'l', 'ḥ': 'h', 'ḫ': 'h', 'š': 'ş', 'ṣ': 's', 'ḍ': 'd', 'ṭ': 't', 'ẓ': 'z', 'ʿ': "'", 'ġ': 'ğ', 'ʔ': "'", 'ā': 'â', 'ī': 'î', 'ū': 'û', 'ē': 'ê', 'ō': 'ô', 'č': 'ç', 'j': 'c', 'y': 'y' };
 
   function harekesiz(s) { return String(s || '').replace(HAREKE, ''); }
   function normal(s) {
@@ -103,6 +103,8 @@
     }
     return out;
   }
+  /* sık geçen, harekesiz yazılan kalıplaşmış kelimeler */
+  var SABIT = { 'الله': 'aḷḷa', 'والله': 'waḷḷa', 'بالله': 'biḷḷa', 'يالله': 'yaḷḷa', 'الحمدلله': 'il-ḥamdilla', 'الحمد': 'il-ḥamd', 'لله': 'lilla', 'إنشالله': 'inšalla', 'نشالله': 'nšalla', 'ماشالله': 'mašalla' };
   function okunus(ar, o) {
     o = o || {};
     var q = o.q || 'ʔ';
@@ -112,6 +114,7 @@
       if (!p) return '';
       if (/^\s+$/.test(p)) return ' ';
       if (!Array.from(p).some(harfMi)) { var m = { '،': ',', '؟': '?', '؛': ';' }[p]; if (/[.!?؟]/.test(p)) ilk = true; return m || p; }
+      var sabit = SABIT[harekesiz(p)]; if (sabit) { ilk = false; return sabit; }
       var w = kelime(p, q, true); ilk = false; return w;
     }).join('').replace(/\s+([,?!.;:])/g, '$1').trim();
     if (o.kip === 'kolay') s = kolay(s);

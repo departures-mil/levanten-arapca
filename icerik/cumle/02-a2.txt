@@ -1,0 +1,86 @@
+@kat carsi
+@sev A2
+قَدَّيْش حَقّ كِيلُو التُّفّاح؟ | Elmanın kilosu kaç? | How much is a kilo of apples?
+الكِيلُو بْعَشْرِين أَلْف لِيرَة. | Kilosu yirmi bin lira. | It's twenty thousand lira a kilo.
+بِتْنَزِّل شْوَي؟ أَنا زْبُون دايِم. | Biraz indirir misin? Ben daimi müşteriyim. | Can you lower it a bit? I'm a regular customer.
+مِشانَك بْخَمِسْطَعْش. | Senin için on beşe. | For you, fifteen.
+خَلَص، اتَّفَقْنا. | Tamam, anlaştık. | Done, we agreed.
+عِنْدَك فْراطَة؟ ما مَعِي غَيْر وَرْقَة كْبِيرَة. | Bozuğun var mı? Sadece büyük banknotum var. | Do you have change? I only have a big note.
+بِدِّي قَمِيص أَبْيَض، مَقاس وَسَط. | Beyaz gömlek istiyorum, orta beden. | I want a white shirt, medium size.
+فِيني جَرِّبُو؟ | Deneyebilir miyim? | Can I try it on?
+هادا ضَيِّق عَلَيِّي، فِي أَكْبَر؟ | Bu bana dar, daha büyüğü var mı? | This is tight on me, is there a bigger one?
+الأَسْعار غالْيِة كْتِير هالأَيّام. | Bu günlerde fiyatlar çok pahalı. | Prices are very high these days.
+حُطِّلِي ياه بْكِيس. | Benim için poşete koy. | Put it in a bag for me.
+@kat ulasim
+@sev A2
+لَوَيْن رايِح؟ | Nereye gidiyorsun? | Where are you going?
+بِدِّي رُوح عَ الكاراج. | Otogara gitmek istiyorum. | I want to go to the bus station.
+قَدَّيْش الأُجْرَة لَإِدْلِب؟ | İdlib'e ücret ne kadar? | How much is the fare to Idlib?
+نَزِّلْنِي هَون عَ الزّاوْيِة. | Beni burada köşede indir. | Drop me here at the corner.
+فِي سِرْفِيس بِيرُوح عَ الجّامْعَة؟ | Üniversiteye giden dolmuş var mı? | Is there a minibus going to the university?
+الطَّرِيق زَحْمِة كْتِير اليُوم. | Bugün yol çok kalabalık. | The road is very busy today.
+السَّيّارَة خِرْبِت بِنُصّ الطَّرِيق. | Araba yolun ortasında bozuldu. | The car broke down halfway.
+بِدِّي اشْتِري تِذْكَرَة رَوْحَة وْرَجْعَة. | Gidiş dönüş bilet almak istiyorum. | I want to buy a return ticket.
+الباص بِيطْلَع السّاعَة تْمانْيِة الصُّبْح. | Otobüs sabah saat sekizde kalkıyor. | The bus leaves at eight in the morning.
+@kat fiil
+@sev A2
+مْبارِح رِحْت عَ السُّوق وِاشْتَرَيْت خُضْرَة. | Dün çarşıya gittim ve sebze aldım. | Yesterday I went to the market and bought vegetables.
+شُو عْمِلْت بِالعُطْلِة؟ | Tatilde ne yaptın? | What did you do on holiday?
+زُرْت أَهْلِي بِالضَّيْعَة. | Köyde ailemi ziyaret ettim. | I visited my family in the village.
+أَكَلْنا وِشْرِبْنا وِسْهِرْنا لَنُصّ اللَّيْل. | Yedik, içtik ve gece yarısına kadar oturduk. | We ate, drank and stayed up until midnight.
+ما نِمْت مْنِيح مْبارِح. | Dün iyi uyuyamadım. | I didn't sleep well last night.
+رَح سافِر عَ حَلَب الجِّمْعَة الجّايِة. | Gelecek cuma Halep'e gideceğim. | I'll travel to Aleppo next Friday.
+رَح نِلْتِقِي بُكْرا بَعِد الضُّهُر. | Yarın öğleden sonra buluşacağız. | We'll meet tomorrow afternoon.
+كِنْت عَم إِشْتِغِل لَمّا دَقِّيت. | Aradığında çalışıyordum. | I was working when you called.
+لازِم رُوح هَلَّق، تْأَخَّرْت. | Şimdi gitmem lazım, geç kaldım. | I have to go now, I'm late.
+ما فِيني إِجِي اليُوم، عِنْدِي شُغُل. | Bugün gelemem, işim var. | I can't come today, I have work.
+بِتْقِدِر تْساعِدْنِي شْوَي؟ | Bana biraz yardım edebilir misin? | Can you help me a bit?
+أَكِيد، شُو بِدَّك؟ | Elbette, ne istiyorsun? | Of course, what do you need?
+نْسِيت المِفْتاح بِالسَّيّارَة. | Anahtarı arabada unuttum. | I forgot the key in the car.
+ضَيَّعْت مُوبايْلِي، شِفْتُو؟ | Telefonumu kaybettim, gördün mü? | I lost my phone, did you see it?
+لَقَيْتُو تَحْت الكَنَبِة. | Kanepenin altında buldum. | I found it under the sofa.
+@kat ev
+@sev A2
+الكَهْرَبا بْتِجِي ساعْتَين بِاليُوم بَسّ. | Elektrik günde sadece iki saat geliyor. | The electricity comes only two hours a day.
+اشْتَرَكْنا بِالأَمْبِير مِن المُوَلِّدِة. | Jeneratörden amper aboneliği aldık. | We subscribed to amps from the generator.
+لازِم نْعَبِّي المازُوت قَبِل الشِّتي. | Kıştan önce mazot doldurmamız lazım. | We must fill up the diesel before winter.
+الصُّوبْيا شَغّالِة، تَعا اتْدَفَّى. | Soba yanıyor, gel ısın. | The stove is on, come and warm up.
+المَيّ مَقْطُوعَة مِن يُومَيْن. | İki gündür su kesik. | The water has been off for two days.
+عَم نْضَبِّط المُونِة لَلشِّتي. | Kış için erzak hazırlıyoruz. | We're preparing provisions for winter.
+@kat saglik
+@sev A2
+راسِي عَم يُوجَعْنِي مِن الصُّبْح. | Sabahtan beri başım ağrıyor. | My head has been aching since the morning.
+عِنْدِي سُخُونِة وْكَحَّة. | Ateşim ve öksürüğüm var. | I have a fever and a cough.
+لازِم تْرُوح عَ الدَّكْتُور. | Doktora gitmen lazım. | You should go to the doctor.
+خُود هالحَبّ تْلات مَرّات بِاليُوم. | Bu hapları günde üç kez al. | Take these pills three times a day.
+سَلامْتَك، الله يْشْفِيك. | Geçmiş olsun, Allah şifa versin. | Get well soon, may God heal you.
+الصَّيْدَلِيِّة فاتْحَة لَهَلَّق؟ | Eczane şu an açık mı? | Is the pharmacy open now?
+@kat is
+@sev A2
+بِشْتِغِل بْوَرْشِة صِيانِة. | Bir bakım atölyesinde çalışıyorum. | I work in a maintenance workshop.
+دَوامِي مِن تْمانْيِة لَأَرْبْعَة. | Mesaim sekizden dörde kadar. | My working hours are from eight to four.
+المُدِير بِدُّو التَّقْرِير اليُوم. | Müdür raporu bugün istiyor. | The manager wants the report today.
+عِنْدْنا اجْتِماع السّاعَة عَشْرَة. | Saat onda toplantımız var. | We have a meeting at ten.
+خَلَّصْت الشُّغُل بَكِّير اليُوم. | Bugün işi erken bitirdim. | I finished work early today.
+@kat doga
+@sev A2
+الجَوّ اليُوم بارِد وْفِي هَوا. | Bugün hava soğuk ve rüzgârlı. | The weather is cold and windy today.
+عَم تِشْتِي مِن الصُّبْح. | Sabahtan beri yağmur yağıyor. | It's been raining since the morning.
+بِالصِّيف بِيكُون الجَوّ شُوب كْتِير. | Yazın hava çok sıcak olur. | In summer the weather is very hot.
+إِجا مَوْسِم قِطاف الزَّيْتُون. | Zeytin toplama mevsimi geldi. | The olive-picking season has come.
+كِلّ العَيْلِة بِتْطْلَع عَ الكَرِم. | Bütün aile zeytinliğe çıkar. | The whole family goes out to the grove.
+زَيْت إِدْلِب مِن أَطْيَب الزَّيْت. | İdlib'in yağı en lezzetli yağlardandır. | Idlib's oil is among the best.
+@kat duygu
+@sev A2
+لَيْش مَعَصَّب؟ شُو صار مَعَك؟ | Neden sinirlisin? Ne oldu sana? | Why are you angry? What happened to you?
+ما بَعْرِف، زْهِقْت مِن كِلّ شِي. | Bilmiyorum, her şeyden bıktım. | I don't know, I'm fed up with everything.
+لا تْخاف، كِلّ شِي رَح يْصِير مْنِيح. | Korkma, her şey iyi olacak. | Don't be afraid, everything will be fine.
+انْبَسَطْت كْتِير بِالحَفْلِة. | Partide çok eğlendim. | I enjoyed the party a lot.
+@kat ifade
+@sev A2
+شُو رَأْيَك نِطْلَع نِتْمَشَّى؟ | Ne dersin, yürüyüşe çıkalım mı? | What do you think, shall we go for a walk?
+يَلّا، مِنْ زَمان ما طْلِعْنا. | Haydi, uzun zamandır çıkmadık. | Come on, we haven't gone out for ages.
+عَ راحْتَك، ما في مُشْكِلِة. | Sen bilirsin, sorun yok. | As you like, no problem.
+مِتْأَكِّد؟ | Emin misin? | Are you sure?
+والله ما بَعْرِف شُو قُول. | Vallahi ne diyeceğimi bilmiyorum. | Honestly, I don't know what to say.
+إِذا الله راد بْنِلْتِقِي. | Allah izin verirse buluşuruz. | If God wills, we'll meet.

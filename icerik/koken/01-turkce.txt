@@ -1,0 +1,72 @@
+# Suriye ağzındaki Türkçe kökenli kelimeler — ar | Türkçe kökü | anlam (tr) | en
+@kat koken | Türkçe kökenli | Turkish loanwords | كلمات تركية الأصل | 🇹🇷
+@sev A1
+كُنْدَرَة | kundura | ayakkabı | shoes
+أُوضَة | oda | oda | room
+شَنْطَة | çanta | çanta, bavul | bag
+دُغْرِي | doğru | dosdoğru, düz | straight ahead
+بُويا | boya | boya | paint, polish
+يَواش | yavaş | yavaş | slowly
+تَمام | tamam | tamam | okay
+خُوش | hoş | iyi, güzel | good, fine
+صُوبْيا | soba | soba | stove
+شُورْبَة | çorba | çorba | soup
+كُفْتِة | köfte | köfte | meatballs
+شِيش | şiş | şiş | skewer
+بَقْلاوَة | baklava | baklava | baklava
+دُولْمَة | dolma | dolma | stuffed vegetables
+طَنْجَرَة | tencere | tencere | pot
+خاشُوقَة | kaşık | kaşık | spoon
+بُوز | buz | buz, dondurma | ice
+أُوتِي | ütü | ütü | iron
+جِزْدان | cüzdan | cüzdan | wallet
+@sev A2
+باشا | paşa | paşa, efendi | pasha, sir
+بَيْك | bey | bey | bey, mister
+أَفَنْدِي | efendi | efendi | sir
+خانِم | hanım | hanım | lady, madam
+أَبْلَة | abla | abla, öğretmen hanım | elder sister, miss
+بَلْكِي | belki | belki | maybe
+تَنَكِة | teneke | teneke kutu | tin can
+بَلْطَة | balta | balta | axe
+قَبَضاي | kabadayı | yiğit, kabadayı | tough guy
+بُرْغِي | burgu | vida | screw
+دُوشَك | döşek | döşek | floor mattress
+شاكُوش | çekiç | çekiç | hammer
+طَقِم | takım | takım (elbise, eşya) | set, suit
+قَزان | kazan | kazan | cauldron
+بِشْكِير | peşkir | havlu | towel
+بُقْجِة | bohça | bohça | bundle
+طابُور | tabur | kuyruk, sıra | queue
+كَزْدُورَة | gezmek | gezinti | stroll
+كِيف | keyif | keyif | mood, pleasure
+قاوُوش | koğuş | koğuş | ward, dormitory
+@sev B1
+خازُوق | kazık | kazık, kandırılma | rip-off
+بَيْرَق | bayrak | bayrak | flag
+كَلَبْشِة | kelepçe | kelepçe | handcuffs
+طَبَنْجَة | tabanca | tabanca | pistol
+دُوكْما | dökme | dökme (metal) | cast metal
+قُشاط | kuşak | kemer | belt
+أَرْكِيلِة | nargile | nargile | water pipe
+دِنْك | denk | denk (yük) | balanced load
+بِلاش | bedava (Farsça-Türkçe) | bedava | free
+بُوسْطَة | posta | posta, otobüs (eski) | post; old bus
+قَهْوَجِي | kahveci | kahveci | coffee maker
+كَهْرَبْجِي | -ci eki | elektrikçi | electrician
+خُضَرْجِي | -ci eki | manav | greengrocer
+بُوسْطَجِي | postacı | postacı | postman
+أَجْزاجِي | eczacı | eczacı (eski) | pharmacist (old)
+دُولاب | dolap | dolap | wardrobe
+طُرُمْبَة | tulumba | pompa | pump
+كَبْسُول | kapsül | kapsül | capsule
+تُتُن | tütün | tütün | tobacco
+@sev B2
+دِيوان | divan | divan, oturma odası | sofa, salon
+خان | han | han | caravanserai
+تَكِيِّة | tekke | tekke, aşevi | hospice
+سَرايا | saray | hükümet konağı | government house
+قِشْلِة | kışla | kışla | barracks
+خَزْنَة | hazine | kasa | safe
+أُونْباشِي | onbaşı | onbaşı | corporal
+بُكْباشِي | binbaşı | binbaşı | major
