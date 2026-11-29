@@ -1,0 +1,114 @@
+@kat soyut
+@sev B1
+مَوْضُوع | konu | topic, subject | موضوع | 📌
+سُؤال | soru | question | سؤال | ❓
+مَعْلُومات | bilgi | information | معلومات | ℹ️
+رَأْي عامّ | kamuoyu | public opinion | رأي عام | 👥
+نِقاش | tartışma | discussion | نقاش | 💬
+اقْتِراح | öneri | suggestion | اقتراح | 💡
+قَرار | karar | decision | قرار | ⚖️
+خُطَّة | plan | plan | خطة | 🗺️
+فايْدِة | fayda | benefit | فائدة | ➕
+ضَرَر | zarar | harm | ضرر | ➖
+سِرّ | sır | secret | سرّ | 🤫
+حَظّ | şans | luck | حظّ | 🍀
+صُدْفِة | tesadüf | coincidence | صدفة | 🎲
+عِلْم | bilim | science, knowledge | علم | 🔬
+فَنّ | sanat | art | فنّ | 🎨
+تاريخ | tarih | history | تاريخ | 📜
+ثَقافِة | kültür | culture | ثقافة | 🏺
+دِين | din | religion | دين | 🕌
+أَخْلاق | ahlak | morals | أخلاق | 🤝
+عَدْل | adalet | justice | عدل | ⚖️
+ظُلِم | zulüm, haksızlık | injustice | ظلم | ⛓️
+حُبّ | sevgi, aşk | love | حبّ | ❤️
+كُرْه | nefret | hatred | كره | 💢
+خُوف | korku | fear | خوف | 😨
+فَرَح | sevinç | joy | فرح | 😄
+حُزِن | hüzün | sadness | حزن | 😢
+تَعَب | yorgunluk | tiredness | تعب | 😩
+صَبِر | sabır | patience | صبر | ⏳
+شَجاعَة | cesaret | courage | شجاعة | 🦁
+@sev B2
+تَطَوُّر | gelişme | development | تطوّر | 📈
+تَغْيِير | değişim | change | تغيير | 🔄
+تَقَدُّم | ilerleme | progress | تقدّم | ⏩
+تَراجُع | gerileme | decline | تراجع | ⏪
+أَزْمِة | kriz | crisis | أزمة | 🚨
+ظَرْف | şart, durum | circumstance | ظرف | 🌥️
+ظُرُوف | şartlar | circumstances | ظروف | 🌥️
+إِمْكانِيِّة | imkân | possibility | إمكانية | 🔓
+مَصْلَحَة | çıkar, menfaat | interest | مصلحة | 💼
+مُسْتَوَى | seviye | level | مستوى | 📶
+نِظام | sistem, düzen | system, order | نظام | ⚙️
+فَوْضَى | kaos, karmaşa | chaos | فوضى | 🌀
+حُرِّيِّة التَّعْبِير | ifade özgürlüğü | freedom of expression | حرية التعبير | 🗣️
+مُساواة | eşitlik | equality | مساواة | 🟰
+تَمْيِيز | ayrımcılık | discrimination | تمييز | 🚫
+تَضامُن | dayanışma | solidarity | تضامن | 🤝
+مُبادَرَة | girişim | initiative | مبادرة | 🚀
+إِنْجاز | başarı, kazanım | achievement | إنجاز | 🏆
+فَشَل | başarısızlık | failure | فشل | 📉
+نَجاح | başarı | success | نجاح | 🏅
+طُمُوح | hırs, ideal | ambition | طموح | 🎯
+عَقْلِيِّة | zihniyet | mentality | عقلية | 🧠
+@sev C1
+اعْتِبار | itibar; göz önüne alma | consideration, regard | اعتبار | 🧭
+مُسْتَجَدّات | gelişmeler | latest developments | مستجدات | 🆕
+تَداعِيات | sonuçlar, yansımalar | repercussions | تداعيات | 🌊
+مُعْطَيات | veriler | given data | معطيات | 📊
+مَعايِير | kriterler | criteria | معايير | 📏
+آلِيِّة | mekanizma | mechanism | آلية | ⚙️
+شَفافِيِّة | şeffaflık | transparency | شفافية | 🔍
+مَسْؤُولِيِّة | sorumluluk | accountability | مسؤولية | 🎒
+تَوازُن | denge | balance | توازن | ⚖️
+تَنازُل | taviz | concession | تنازل | 🤲
+مَرْجَعِيِّة | referans, mercî | point of reference | مرجعية | 📚
+انْحِياز | taraflılık | bias | انحياز | ↗️
+حِيادِي | tarafsız | neutral | حيادي | ⚪
+جَوْهَرِي | özsel, temel | essential | جوهري | 💎
+سَطْحِي | yüzeysel | superficial | سطحي | 🫧
+مُتَناقِض | çelişkili | contradictory | متناقض | ⚔️
+مُقْنِع | ikna edici | convincing | مقنع | 👍
+مُبالِغ | abartan | exaggerating | مبالغ | 🎈
+حَسّاس | hassas | sensitive | حساس | 🌡️
+مُلِحّ | acil, ısrarlı | urgent, pressing | ملحّ | ⏰
+@sev C2
+نَكْهِة | lezzet, çeşni (mecazen üslup) | flavour (fig. style) | نكهة | 🌶️
+لَمْسِة | dokunuş | touch | لمسة | ✋
+فِطْنِة | zekâ, ferasetlilik | astuteness | فطنة | 🦉
+دَهاء | kurnazlık | cunning | دهاء | 🦊
+وَقاحَة | yüzsüzlük | impudence | وقاحة | 😤
+لَباقَة | incelik, nezaket | tact | لباقة | 🎩
+خِبْث | sinsilik | malice | خبث | 🐍
+نَزاهَة | dürüstlük, temizlik | integrity | نزاهة | 🕊️
+تَواطُؤ | gizli işbirliği | collusion | تواطؤ | 🤝
+مَزاوْدِة | dindarlık/vatanseverlik gösterisi | outbidding, posturing | مزايدة | 📣
+@kat fiil
+@sev B1
+تْأَكَّد / بْيِتْأَكَّد | emin olmak | to make sure | تأكّد / يتأكّد | ✅
+تْوَقَّع / بْيِتْوَقَّع | beklemek, ummak | to expect | توقّع / يتوقّع | 🔮
+تْخَيَّل / بْيِتْخَيَّل | hayal etmek | to imagine | تخيّل / يتخيّل | 🌈
+اقْتَرَح / بْيِقْتِرِح | önermek | to suggest | اقترح / يقترح | 💡
+ناقَش / بْيْناقِش | tartışmak | to discuss | ناقش / يناقش | 💬
+انْتَقَد / بْيِنْتِقِد | eleştirmek | to criticise | انتقد / ينتقد | 🗯️
+مَدَح / بْيِمْدَح | övmek | to praise | مدح / يمدح | 👏
+تْضايَق / بْيِتْضايَق | rahatsız olmak | to be annoyed | تضايق / يتضايق | 😣
+تْرَدَّد / بْيِتْرَدَّد | tereddüt etmek | to hesitate | تردّد / يتردّد | 🤔
+اسْتَغْرَب / بْيِسْتَغْرِب | şaşırmak | to be surprised | استغرب / يستغرب | 😮
+@sev B2
+اعْتَمَد عَلى / بْيِعْتِمِد | güvenmek, dayanmak | to rely on | اعتمد على | 🧱
+تْجاهَل / بْيِتْجاهَل | görmezden gelmek | to ignore | تجاهل / يتجاهل | 🙈
+اسْتَنْتَج / بْيِسْتَنْتِج | sonuç çıkarmak | to conclude | استنتج / يستنتج | 🧠
+بَرَّر / بْيْبَرِّر | gerekçelendirmek | to justify | برّر / يبرّر | 📝
+تْفادَى / بْيِتْفادَى | kaçınmak | to avoid | تفادى / يتفادى | ↪️
+عالَج / بْيْعالِج | tedavi etmek; ele almak | to treat; to address | عالج / يعالج | 🩺
+@sev C1
+تْسَرَّع / بْيِتْسَرَّع | aceleyle davranmak | to act rashly | تسرّع / يتسرّع | 🏎️
+تْحَفَّظ / بْيِتْحَفَّظ | çekince koymak | to have reservations | تحفّظ / يتحفّظ | ✋
+تْمَلَّص / بْيِتْمَلَّص | sıyrılmak, kaçmak | to wriggle out | تملّص / يتملّص | 🐍
+جامَل / بْيْجامِل | nezaketen iltifat etmek | to be courteous, flatter | جامل / يجامل | 🌹
+@sev C2
+تْذاكَى / بْيِتْذاكَى | akıllılık taslamak | to act clever | تذاكى / يتذاكى | 🤓
+تْمَسْكَن / بْيِتْمَسْكَن | kendini zavallı göstermek | to play the poor victim | تمسكن / يتمسكن | 🥺
+اسْتَهْبَل / بْيِسْتَهْبِل | aptalı oynamak | to play dumb | استهبل / يستهبل | 🤪

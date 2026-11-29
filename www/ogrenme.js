@@ -153,7 +153,7 @@
       katSira.forEach(function (k) {
         var list = grup[k];
         for (var i = 0; i < list.length; i += 12) {
-          var parca = list.slice(i, i + 12); if (parca.length < 4 && i > 0) { out[out.length - 1].kelime = out[out.length - 1].kelime.concat(parca); continue; }
+          var parca = list.slice(i, i + 12); var onceki = out[out.length - 1]; if (parca.length < 4 && onceki && onceki.sev === sev) { onceki.kelime = onceki.kelime.concat(parca); continue; }
           var anah = parca.map(function (x) { return H.normal(x.ar.split(' / ')[0]); });
           var cs = cum.concat(kal).filter(function (c) { var n = H.normal(c.ar); return anah.some(function (a) { return a.length >= 2 && n.indexOf(a) >= 0; }); }).slice(0, 6);
           out.push({ id: sev + '-' + k + '-' + (i / 12 + 1), sev: sev, kat: k, sira: i / 12 + 1, kelime: parca, cumle: cs.map(function (c) { return c.id; }), dil: dil.length ? dil[no % dil.length].id : null, diyalog: dya.length ? dya[no % dya.length].id : null, okuma: oku.length ? oku[no % oku.length].id : null });

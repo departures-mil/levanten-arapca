@@ -219,9 +219,20 @@
       buttons: [
         { label: kayit('k:' + x.id) ? t('la.tekrarda') : t('la.tekrarEkle'), cls: 'ghost', icon: 'arti', onClick: function () { kartEkle(x.id); return true; } },
         { label: t('la.cozumle'), cls: 'ghost', onClick: function () { cumleCozumle(x.ar); return true; } },
+        { label: t('la.hataBildir'), cls: 'ghost', icon: 'uyari', onClick: function () { hataBildir(x); return true; } },
         { label: t('fc.close'), cls: 'primary' }
       ] });
     gunlukEkle({ xp: 1 });
+  }
+  /* içerik hatası bildirimi: admin gelen kutusuna gider (FC.contact), internet yoksa sıraya alınır */
+  function hataBildir(x, baglam) {
+    var ta = el('textarea', { rows: 4, dir: 'auto', placeholder: t('la.hb.ph') });
+    var body = el('div', null, [el('p.muted', { text: t('la.hb.ac') }), x && x.ar ? arSatir(x.ar, { ses: false }) : null, x ? el('p', { text: (x.tr || '') + (x.en ? ' · ' + x.en : '') }) : null, ta]);
+    ui.modal({ title: t('la.hataBildir'), icon: 'uyari', body: body, buttons: [{ label: t('la.vazgec'), cls: 'ghost' }, { label: t('la.gonder'), cls: 'primary', onClick: function () {
+      if (!ta.value.trim()) { ui.toast(t('la.eksik'), 'warn'); return false; }
+      var m = '[Levanten Arapça içerik] ' + (x ? (x.id || '') + ' | ' + (x.ar || '') + ' | ' + (x.tr || '') : '') + (baglam ? ' | ' + baglam : '') + '\n' + ta.value.trim();
+      try { Promise.resolve(FC.contact.send({ tur: 'hata', mesaj: m })).then(function (r) { ui.toast(t(r === 'queued' ? 'la.hb.sira' : 'la.hb.gitti'), 'ok'); }); } catch (e) { ui.toast(String(e.message), 'error'); }
+    } }] });
   }
   /* üç harfli kök (yaklaşık): harekesiz kelimeden ek ve zayıf harfler atılır; aynı köke sahip sözlük maddeleri */
   function kok(ar) {
@@ -478,7 +489,8 @@
         var ac = lang() === 'en' ? (x.acEn || x.acTr) : x.acTr; if (ac) k.appendChild(el('p.la-aciklama', { text: ac }));
       }
       k.appendChild(el('div.la-ifade-alt', null, [el('button.btn.small.ghost', { type: 'button', html: icon('arti') + esc(kayit('k:' + x.id) ? t('la.tekrarda') : t('la.tekrarEkle')), onclick: function (e) { kartEkle(x.id); e.currentTarget.textContent = t('la.tekrarda'); } }),
-        el('button.btn.small.ghost', { type: 'button', html: icon('mikrofon') + esc(t('la.soyle')), onclick: function () { if (AC.konusma) AC.konusma.telaffuz(x.ar); } })]));
+        el('button.btn.small.ghost', { type: 'button', html: icon('mikrofon') + esc(t('la.soyle')), onclick: function () { if (AC.konusma) AC.konusma.telaffuz(x.ar); } }),
+        el('button.btn.small.ghost', { type: 'button', html: icon('uyari'), title: t('la.hataBildir'), onclick: function () { hataBildir(x); } })]));
       list.appendChild(k);
     });
     if (!list.childNodes.length) list.appendChild(bos(t('la.bulunamadi')));
@@ -539,6 +551,7 @@
     if (b.tablo && b.tablo.length) b.tablo.forEach(function (tb) { c.appendChild(tabloCiz(tb)); });
     var bitir = el('div.fc-row');
     if (b.soru && b.soru.length) bitir.appendChild(el('button.btn.primary', { type: 'button', html: icon('sinav') + esc(t('la.anlamaSorulari')), onclick: function () { AC.calis.anlama(b); } }));
+    bitir.appendChild(el('button.btn.ghost', { type: 'button', html: icon('uyari') + esc(t('la.hataBildir')), onclick: function () { hataBildir({ id: b.id, ar: '', tr: b.tr }); } }));
     bitir.appendChild(el('button.btn', { type: 'button', html: icon('check') + esc(t('la.okudum')), onclick: function () { yaz({ id: 'o:' + b.id, at: now() }); gunlukEkle({ xp: 5 }); ui.toast(t('la.aferin'), 'ok'); } }));
     c.appendChild(bitir);
   }
@@ -657,7 +670,7 @@
     profil: profil, profilYaz: profilYaz, gunluk: gunluk, gunlukEkle: gunlukEkle, seri: seri, bildir: bildir,
     kartEkle: kartEkle, kartlar: kartlar, kartPuanla: kartPuanla, hataEkle: hataEkle, hataDogru: hataDogru,
     oge: oge, anlam: anlam, katAd: katAd, arMetin: arMetin, okunus: okunus, arSatir: arSatir, anlamSatir: anlamSatir, rozet: rozet, bos: bos,
-    sekmeler: sekmeler, seviyeSec: seviyeSec, geriDugme: geriDugme, kelimeAc: kelimeAc, cumleCozumle: cumleCozumle, tabloCiz: tabloCiz, kok: kok, kokTablo: kokTablo,
+    sekmeler: sekmeler, seviyeSec: seviyeSec, hataBildir: hataBildir, geriDugme: geriDugme, kelimeAc: kelimeAc, cumleCozumle: cumleCozumle, tabloCiz: tabloCiz, kok: kok, kokTablo: kokTablo,
     dersListesi: dersListesi, metinAc: metinAc,
     onChange: function (f) { subs.push(f); }, load: load, render: render, renderNav: renderNav, go: go,
     sayfaAdi: function () { return page; }, alt: function () { return alt; }, sayfa: {}

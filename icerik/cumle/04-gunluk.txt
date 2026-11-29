@@ -1,0 +1,107 @@
+@kat ev
+@sev A1
+وَيْن حَطّيت المِفْتاح؟ | Anahtarı nereye koydun? | Where did you put the key?
+البَيْت بارِد، شَغِّل الصُّوبْيا. | Ev soğuk, sobayı yak. | The house is cold, turn on the stove.
+طْفِي الضَّوّ قَبِل ما تْنام. | Yatmadan önce ışığı söndür. | Turn off the light before you sleep.
+الوْلاد نايْمِين، احْكِي شْوَي شْوَي. | Çocuklar uyuyor, yavaş konuş. | The kids are asleep, speak quietly.
+مِين عَ الباب؟ | Kapıdaki kim? | Who's at the door?
+تْفَضَّل فُوت. | Buyur gir. | Please come in.
+اشْلَح صُبّاطَك هَون. | Ayakkabını burada çıkar. | Take your shoes off here.
+فِي مَيّ سْخُنِة؟ بِدِّي إِتْحَمَّم. | Sıcak su var mı? Yıkanmak istiyorum. | Is there hot water? I want to shower.
+الغَسّالِة خِرْبانِة. | Çamaşır makinesi bozuk. | The washing machine is broken.
+لازِم نْنَضِّف البَيْت اليُوم. | Bugün evi temizlemeliyiz. | We have to clean the house today.
+@kat yemek
+@sev A1
+شُو بِدّْكُن تاكْلُو اليُوم؟ | Bugün ne yemek istersiniz? | What do you want to eat today?
+بِدِّي فَطُور خَفِيف. | Hafif bir kahvaltı istiyorum. | I want a light breakfast.
+جِيبْلِي كاسِة شاي لَو سَمَحْت. | Bana bir bardak çay getir lütfen. | Bring me a glass of tea, please.
+الشّاي سْخُن كْتِير، اسْتَنَّى شْوَي. | Çay çok sıcak, biraz bekle. | The tea is very hot, wait a bit.
+كَمان شْوَي خُبْز؟ | Biraz daha ekmek? | A little more bread?
+لَأ شُكْراً، شْبِعْت. | Hayır teşekkürler, doydum. | No thanks, I'm full.
+الأَكِل كان زاكِي كْتِير. | Yemek çok lezzetliydi. | The food was really delicious.
+مِين طَبَخ اليُوم؟ | Bugün kim pişirdi? | Who cooked today?
+إِمِّي طَبْخِت يَبْرَق. | Annem sarma pişirdi. | My mother cooked stuffed vine leaves.
+بْحِبّ الفَلافِل مَعْ الطَّحِينِة. | Falafeli tahinle severim. | I like falafel with tahini.
+@kat selam
+@sev A1
+كِيف الصِّحَّة؟ | Sağlık nasıl? | How's your health?
+كِيف الأَهِل؟ إِن شاءَ الله مْنَاح. | Aile nasıl? İnşallah iyidirler. | How's the family? I hope they're well.
+كِلُّن بِيسَلّْمُو عَلَيْك. | Hepsi sana selam söylüyor. | They all send you their regards.
+سَلِّمْلِي عَلَيْهُن. | Onlara benden selam söyle. | Say hello to them for me.
+صار لِي زَمان ما شِفْتَك! | Seni görmeyeli uzun zaman oldu! | I haven't seen you for ages!
+وِينَك يا رِجّال؟ | Neredesin be adam? | Where have you been, man?
+والله مَشْغُول كْتِير هالفَتْرَة. | Vallahi bu ara çok meşgulüm. | Honestly, I'm very busy lately.
+@kat ulasim
+@sev A1
+الباص وِصِل. | Otobüs geldi. | The bus has arrived.
+وَيْن مَوْقِف الباص؟ | Otobüs durağı nerede? | Where is the bus stop?
+بِدِّي تاكْسِي. | Taksi istiyorum. | I want a taxi.
+شُو أَقْرَب طَرِيق لَلسُّوق؟ | Çarşıya en yakın yol hangisi? | What's the nearest way to the market?
+السَّيّارَة ما بْتِشْتِغِل. | Araba çalışmıyor. | The car won't start.
+@kat is
+@sev A1
+وَيْن بْتِشْتِغِل؟ | Nerede çalışıyorsun? | Where do you work?
+بِشْتِغِل بْمَكْتَب. | Bir ofiste çalışıyorum. | I work in an office.
+شُغْلِي بْيِبْلَش السّاعَة تْمانْيِة. | İşim saat sekizde başlıyor. | My work starts at eight.
+اليُوم عِنْدِي عُطْلِة. | Bugün izinliyim. | I'm off today.
+@kat okul
+@sev A1
+الوْلاد بِالمَدْرَسِة لَلضُّهُر. | Çocuklar öğlene kadar okulda. | The kids are at school until noon.
+عِنْدِي فَحِص بُكْرا. | Yarın sınavım var. | I have an exam tomorrow.
+الأُسْتاذ شَرَح الدَّرِس مْنِيح. | Öğretmen dersi iyi anlattı. | The teacher explained the lesson well.
+ما عْمِلْت الوَظِيفِة. | Ödevi yapmadım. | I didn't do the homework.
+@kat doga
+@sev A1
+الشَّمِس طالْعَة اليُوم. | Bugün güneş açık. | The sun is out today.
+الجَوّ حِلُو، يَلّا نِطْلَع. | Hava güzel, haydi çıkalım. | The weather's nice, let's go out.
+عَم تِتْلِج بِالجَبَل. | Dağda kar yağıyor. | It's snowing in the mountains.
+الهَوا قَوِي اليُوم. | Bugün rüzgâr sert. | The wind is strong today.
+@kat hayvan
+@sev A1
+عِنْدْنا بِسِّة بِالبَيْت. | Evde bir kedimiz var. | We have a cat at home.
+الكَلِب عَم يِنْبَح. | Köpek havlıyor. | The dog is barking.
+جَدِّي عِنْدُو غَنَم وْمَعْزات. | Dedemin koyunları ve keçileri var. | My grandfather has sheep and goats.
+@kat carsi
+@sev A1
+وَيْن فِي صَرّاف؟ | Döviz bürosu nerede var? | Where is there a money changer?
+بِدِّي صَرِّف مِيِّة دُولار. | Yüz dolar bozdurmak istiyorum. | I want to change a hundred dollars.
+الدُّكّان مْسَكَّر اليُوم. | Dükkân bugün kapalı. | The shop is closed today.
+أَيْمْتَى بْتِفْتَحُو؟ | Ne zaman açıyorsunuz? | When do you open?
+@kat giysi
+@sev A1
+هادا القَمِيص حِلُو عَلَيْك. | Bu gömlek sana yakışmış. | That shirt looks nice on you.
+البْس كَبُّوتَك، بَرْد بَرّا. | Paltonu giy, dışarısı soğuk. | Put your coat on, it's cold outside.
+وَيْن كُنْدَرْتِي؟ | Ayakkabım nerede? | Where are my shoes?
+@kat saglik
+@sev A2
+بَطْنِي عَم يُوجَعْنِي. | Karnım ağrıyor. | My stomach hurts.
+عِنْدِي حَساسِيِّة مِن الفُسْتُق. | Fıstığa alerjim var. | I'm allergic to pistachios.
+لازِم آخُد مَوْعِد عِنْد طَبِيب الأَسْنان. | Diş doktorundan randevu almam lazım. | I need an appointment with the dentist.
+الحَمْدِلله عَ السَّلامِة. | Geçmiş olsun, şükür iyisin. | Thank God you're safe.
+ارْتاح وِاشْرَب مَيّ كْتِير. | Dinlen ve bol su iç. | Rest and drink lots of water.
+@kat fiil
+@sev A2
+لَمّا وْصِلْت، كانُو نايْمِين. | Vardığımda uyuyorlardı. | When I arrived, they were asleep.
+بَعِد ما خَلَّصْت الشُّغُل، رِحْت عَ البَيْت. | İşi bitirdikten sonra eve gittim. | After I finished work, I went home.
+قَبِل ما تْرُوح، مُرّ عَلَيِّي. | Gitmeden önce bana uğra. | Before you go, drop by.
+بِدِّي إِتْعَلَّم سُوق السَّيّارَة. | Araba kullanmayı öğrenmek istiyorum. | I want to learn to drive.
+ما قْدِرْت نام مِن الشُّوب. | Sıcaktan uyuyamadım. | I couldn't sleep because of the heat.
+صار لِي ساعَة عَم دَوِّر عَلَيْك. | Bir saattir seni arıyorum. | I've been looking for you for an hour.
+لِسّا ما أَكَلْت شِي مِن الصُّبْح. | Sabahtan beri hiçbir şey yemedim. | I haven't eaten anything since morning.
+رَح نِسْتَنّاك لَتِجِي. | Gelene kadar seni bekleyeceğiz. | We'll wait for you until you come.
+حاوِل مَرَّة تانْيِة. | Bir daha dene. | Try again.
+نْسِيت شُو كِنْت بِدِّي قُول. | Ne diyecektim unuttum. | I forgot what I was going to say.
+@kat ifade
+@sev A2
+ما في داعِي تْتْعَب حالَك. | Kendini yormana gerek yok. | There's no need to trouble yourself.
+عَلى مَهْلَك، ما في عَجْلِة. | Yavaş ol, acele yok. | Take your time, there's no rush.
+والله ما بِعْرِف شُو صار. | Vallahi ne olduğunu bilmiyorum. | Honestly, I don't know what happened.
+خَلِّيها عَلَيِّي. | Onu bana bırak (ben hallederim). | Leave it to me.
+لا تْشِيل هَمّ. | Dert etme. | Don't worry.
+يَعْطِيك العافْيِة عَ هالشُّغُل الحِلُو. | Bu güzel iş için eline sağlık. | Well done on this nice work.
+@kat sehir
+@sev A2
+فِي صَيْدَلِيِّة مَناوْبِة قَرِيبَة؟ | Yakında nöbetçi eczane var mı? | Is there an on-duty pharmacy nearby?
+البَلَدِيِّة مْسَكّْرَة يُوم الجِّمْعَة. | Belediye cuma günü kapalı. | The municipality is closed on Fridays.
+الحارَة القَدِيمِة حِلْوِة كْتِير بِاللَّيْل. | Eski mahalle geceleri çok güzel. | The old quarter is lovely at night.
+بِدِّي رُوح عَ القَلْعَة، كِيف بْرُوح؟ | Kaleye gitmek istiyorum, nasıl giderim? | I want to go to the citadel, how do I get there?
