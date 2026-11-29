@@ -29,7 +29,8 @@ jobs:
           curl -fsSL --retry 5 -o piper_windows_amd64.zip https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_windows_amd64.zip
           curl -fsSL --retry 5 -o ar_JO-kareem-medium.onnx https://huggingface.co/rhasspy/piper-voices/resolve/main/ar/ar_JO/kareem/medium/ar_JO-kareem-medium.onnx
           curl -fsSL --retry 5 -o ar_JO-kareem-medium.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/main/ar/ar_JO/kareem/medium/ar_JO-kareem-medium.onnx.json
-          WURL=$(gh api repos/ggml-org/whisper.cpp/releases/latest --jq '.assets[] | select(.name=="whisper-bin-x64.zip") | .browser_download_url')
+          WURL=$(gh api 'repos/ggml-org/whisper.cpp/releases?per_page=15' --jq '[.[] | .assets[] | select(.name=="whisper-bin-x64.zip") | .browser_download_url][0] // empty' || true)
+          [ -n "$WURL" ] || WURL=https://github.com/ggml-org/whisper.cpp/releases/download/v1.7.6/whisper-bin-x64.zip
           echo "whisper: $WURL"
           curl -fsSL --retry 5 -o whisper-bin-x64.zip "$WURL"
           curl -fsSL --retry 5 -o ggml-large-v3-turbo.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin
