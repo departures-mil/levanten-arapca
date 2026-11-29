@@ -1,0 +1,181 @@
+# Fiiller: geçmiş (o yaptı) / geniş-şimdiki (o yapar) / emir (yap!)
+@kat fiil | Fiiller | Verbs | الأفعال | 🏃
+@sev A1
+كان / بْيِكُون / كُون | olmak | to be | كان / يكون | 🟰
+راح / بْيِرُوح / رُوح | gitmek | to go | ذهب / يذهب | 🚶
+إِجا / بْيِجِي / تَعا | gelmek | to come | جاء / يأتي | 🏃 | Emir: تعا (erkek), تعي (kadın), تعو (çoğul)
+أَكَل / بْياكُل / كُول | yemek | to eat | أكل / يأكل | 🍽️
+شِرِب / بْيِشْرَب / اشْرَب | içmek | to drink | شرب / يشرب | 🥤 | Kuzey ağzında geçmiş zaman "širib" kalıbında
+نام / بْيِنام / نام | uyumak | to sleep | نام / ينام | 😴
+قام / بْيُقُوم / قُوم | kalkmak | to get up | قام / يقوم | 🛏️
+قَعَد / بْيُقْعُد / اقْعُد | oturmak | to sit, to stay | قعد / يقعد | 🪑
+وِقِف / بْيُوقَف / وْقاف | durmak, ayağa kalkmak | to stand, to stop | وقف / يقف | 🧍
+مِشِي / بْيِمْشِي / امْشِي | yürümek | to walk | مشى / يمشي | 🚶
+رَكَض / بْيُرْكُض / ارْكُض | koşmak | to run | ركض / يركض | 🏃
+حَكَى / بْيِحْكِي / احْكِي | konuşmak, söylemek | to speak, to tell | تكلّم / يتكلّم | 🗣️
+قال / بْيُقُول / قُول | demek | to say | قال / يقول | 💬
+سِمِع / بْيِسْمَع / اسْمَع | duymak, dinlemek | to hear, to listen | سمع / يسمع | 👂
+شاف / بْيِشُوف / شُوف | görmek | to see | رأى / يرى | 👀
+عِرِف / بْيِعْرَف / اعْرَف | bilmek, tanımak | to know | عرف / يعرف | 🧠
+فِهِم / بْيِفْهَم / افْهَم | anlamak | to understand | فهم / يفهم | 💡
+كَتَب / بْيِكْتُب / اكْتُب | yazmak | to write | كتب / يكتب | ✍️
+قَرا / بْيِقْرا / اقْرا | okumak | to read | قرأ / يقرأ | 📖
+دَرَس / بْيِدْرُس / ادْرُس | ders çalışmak, okumak | to study | درس / يدرس | 📚
+تْعَلَّم / بْيِتْعَلَّم / تْعَلَّم | öğrenmek | to learn | تعلّم / يتعلّم | 🎓
+عَلَّم / بْيْعَلِّم / عَلِّم | öğretmek | to teach | علّم / يعلّم | 👨‍🏫
+اشْتَغَل / بْيِشْتِغِل / اشْتِغِل | çalışmak (iş) | to work | عمل / يعمل | 🛠️
+عِمِل / بْيِعْمِل / اعْمِل | yapmak | to do, to make | عمل / يعمل | 🛠️
+سَوَّى / بْيْسَوِّي / سَوِّي | yapmak | to do, to make | فعل / يفعل | 🛠️
+أَخَد / بْياخُد / خُود | almak | to take | أخذ / يأخذ | 🤲
+عَطَى / بْيِعْطِي / اعْطِي | vermek | to give | أعطى / يعطي | 🎁
+جاب / بْيِجِيب / جِيب | getirmek | to bring | جلب / يجلب | 📦
+حَطّ / بْيِحُطّ / حُطّ | koymak | to put | وضع / يضع | 📥
+فَتَح / بْيِفْتَح / افْتَح | açmak | to open | فتح / يفتح | 🔓
+سَكَّر / بْيْسَكِّر / سَكِّر | kapatmak | to close | أغلق / يغلق | 🔒
+دَخَل / بْيُدْخُل / ادْخُل | girmek | to enter | دخل / يدخل | 🚪
+طِلِع / بْيِطْلَع / اطْلَع | çıkmak | to go out, to go up | خرج / يخرج | 🚪
+نِزِل / بْيِنْزِل / انْزِل | inmek | to go down, to get off | نزل / ينزل | ⬇️
+رِجِع / بْيِرْجَع / ارْجَع | dönmek | to return | رجع / يرجع | 🔙
+وِصِل / بْيُوصَل / وْصال | varmak | to arrive | وصل / يصل | 🏁
+حَبّ / بْيِحِبّ / حِبّ | sevmek | to love, to like | أحبّ / يحبّ | ❤️
+بَدّ- | istemek (بدّي: istiyorum) | to want (baddi: I want) | أراد | 🙋 | Çekim: بدّي، بدّك، بدّو، بدّا، بدّنا، بدّكن، بدّن
+فِي- | -ebilmek (فيني: yapabilirim) | can (fini: I can) | استطاع | 💪 | Çekim: فيني، فيك، فيه، فيها، فينا، فيكن، فيهن
+لازِم | gerek, -meli | must, need to | يجب | ❗
+صار / بْيِصِير / صِير | olmak (dönüşmek) | to become, to happen | صار / يصير | 🔄
+ضَلّ / بْيِضَلّ / ضَلّ | kalmak; devam etmek | to stay; to keep on | ظلّ / يظلّ | ⏳
+لِبِس / بْيِلْبِس / الْبِس | giymek | to wear | لبس / يلبس | 👕
+شَلَح / بْيِشْلَح / اشْلَح | çıkarmak (giysi) | to take off (clothes) | خلع / يخلع | 👕
+غَسَل / بْيِغْسِل / اغْسِل | yıkamak | to wash | غسل / يغسل | 🧼
+تْحَمَّم / بْيِتْحَمَّم / تْحَمَّم | yıkanmak, banyo yapmak | to have a bath | استحمّ / يستحمّ | 🛁
+طَبَخ / بْيُطْبُخ / اطْبُخ | pişirmek | to cook | طبخ / يطبخ | 🍳
+اشْتَرَى / بْيِشْتِرِي / اشْتِرِي | satın almak | to buy | اشترى / يشتري | 🛍️
+باع / بْيِبِيع / بِيع | satmak | to sell | باع / يبيع | 🏷️
+دَفَع / بْيِدْفَع / ادْفَع | ödemek | to pay | دفع / يدفع | 💳
+لِعِب / بْيِلْعَب / الْعَب | oynamak | to play | لعب / يلعب | ⚽
+ضِحِك / بْيِضْحَك / اضْحَك | gülmek | to laugh | ضحك / يضحك | 😂
+بَكَى / بْيِبْكِي / ابْكِي | ağlamak | to cry | بكى / يبكي | 😢
+سَأَل / بْيِسْأَل / اسْأَل | sormak | to ask | سأل / يسأل | ❓
+جاوَب / بْيْجاوِب / جاوِب | cevap vermek | to answer | أجاب / يجيب | 💬
+سافَر / بْيْسافِر / سافِر | yolculuk etmek | to travel | سافر / يسافر | ✈️
+ساق / بْيِسُوق / سُوق | araba sürmek | to drive | قاد / يقود | 🚗
+اسْتَنَّى / بْيِسْتَنَّى / اسْتَنَّى | beklemek | to wait | انتظر / ينتظر | ⏳
+ساعَد / بْيْساعِد / ساعِد | yardım etmek | to help | ساعد / يساعد | 🤝
+حَكَى مَعْ | ile konuşmak | to talk with | تحدّث مع | 🗣️
+تْصَل / بْيِتْصِل / اتْصِل | telefon etmek | to call | اتّصل / يتّصل | 📞
+دَقّ / بْيِدِقّ / دُقّ | çalmak, vurmak; aramak | to knock, to ring; to call | دقّ / يدقّ | 🔔
+بَعَت / بْيِبْعَت / ابْعَت | göndermek | to send | أرسل / يرسل | 📤
+نِسِي / بْيِنْسَى / انْسَى | unutmak | to forget | نسي / ينسى | 🤦
+تْذَكَّر / بْيِتْذَكَّر / تْذَكَّر | hatırlamak | to remember | تذكّر / يتذكّر | 💭
+فَكَّر / بْيْفَكِّر / فَكِّر | düşünmek | to think | فكّر / يفكّر | 🤔
+حاوَل / بْيْحاوِل / حاوِل | denemek | to try | حاول / يحاول | 🔁
+بَلَّش / بْيْبَلِّش / بَلِّش | başlamak | to begin | بدأ / يبدأ | ▶️
+خَلَّص / بْيْخَلِّص / خَلِّص | bitirmek | to finish | أنهى / ينهي | ✅
+لَقَى / بْيِلْقَى / الْقَى | bulmak | to find | وجد / يجد | 🔍
+دَوَّر / بْيْدَوِّر / دَوِّر | aramak | to look for | بحث / يبحث | 🔎
+ضَيَّع / بْيْضَيِّع / ضَيِّع | kaybetmek | to lose | أضاع / يضيع | ❓
+سَكَن / بْيُسْكُن / اسْكُن | oturmak (ikamet) | to live (reside) | سكن / يسكن | 🏠
+عاش / بْيْعِيش / عِيش | yaşamak | to live | عاش / يعيش | 🌱
+ماتَ / بْيْمُوت / - | ölmek | to die | مات / يموت | 🕊️
+خَلَّف / بْيْخَلِّف | çocuk sahibi olmak | to have children | أنجب / ينجب | 👶
+اتْجَوَّز / بْيِتْجَوَّز / اتْجَوَّز | evlenmek | to get married | تزوّج / يتزوّج | 💍
+@sev A2
+فَتَّش / بْيْفَتِّش / فَتِّش | aramak, arama yapmak | to search | فتّش / يفتّش | 🔎
+عِرِف كِيف | nasıl yapılacağını bilmek | to know how | عرف كيف | 🧠
+خاف / بْيْخاف / لا تْخاف | korkmak | to be afraid | خاف / يخاف | 😨
+زِعِل / بْيِزْعَل / لا تِزْعَل | gücenmek, üzülmek | to be upset | زعل / يزعل | 😞
+نِبْسَط / بْيِنْبِسِط / انْبِسِط | sevinmek, eğlenmek | to be happy, enjoy | انبسط / ينبسط | 😊
+تْعِب / بْيِتْعَب | yorulmak | to get tired | تعب / يتعب | 😩
+ارْتاح / بْيِرْتاح / ارْتاح | dinlenmek | to rest | ارتاح / يرتاح | 😌
+اتْأَخَّر / بْيِتْأَخَّر / لا تِتْأَخَّر | gecikmek | to be late | تأخّر / يتأخّر | ⏰
+لَحَّق / بْيْلَحِّق | yetişmek | to catch up, to make it | لحق / يلحق | 🏃
+زار / بْيْزُور / زُور | ziyaret etmek | to visit | زار / يزور | 🏠
+عَزَم / بْيِعْزُم / اعْزُم | davet etmek | to invite | دعا / يدعو | 💌
+ضَيَّف / بْيْضَيِّف | ağırlamak, ikram etmek | to host, to offer | ضيّف / يضيّف | ☕
+صَلَّح / بْيْصَلِّح / صَلِّح | tamir etmek | to repair | أصلح / يصلح | 🔧
+كَسَر / بْيِكْسُر / اكْسُر | kırmak | to break | كسر / يكسر | 💥
+انْكَسَر / بْيِنْكِسِر | kırılmak | to get broken | انكسر / ينكسر | 💔
+خِرِب / بْيِخْرَب | bozulmak | to break down | تعطّل / يتعطّل | 🛠️
+شَغَّل / بْيْشَغِّل / شَغِّل | çalıştırmak, açmak (cihaz) | to switch on | شغّل / يشغّل | 🔛
+طَفَى / بْيِطْفِي / اطْفِي | söndürmek, kapatmak | to switch off | أطفأ / يطفئ | 📴
+نَضَّف / بْيْنَضِّف / نَضِّف | temizlemek | to clean | نظّف / ينظّف | 🧽
+رَتَّب / بْيْرَتِّب / رَتِّب | düzenlemek | to tidy | رتّب / يرتّب | 🗂️
+حَمَل / بْيِحْمِل / احْمِل | taşımak | to carry | حمل / يحمل | 📦
+رَمَى / بْيِرْمِي / ارْمِي | atmak | to throw | رمى / يرمي | 🗑️
+مَسَك / بْيِمْسِك / امْسِك | tutmak | to hold | أمسك / يمسك | ✊
+تْرَك / بْيِتْرُك / اتْرُك | bırakmak | to leave | ترك / يترك | 👋
+خَلَّى / بْيْخَلِّي / خَلِّي | bırakmak, izin vermek | to let, to leave | ترك / يدع | 🙌
+وَقَّف / بْيْوَقِّف / وَقِّف | durdurmak | to stop (something) | أوقف / يوقف | ✋
+رَدّ / بْيْرُدّ / رُدّ | cevap vermek; geri vermek | to reply; to give back | ردّ / يردّ | ↩️
+صَدَّق / بْيْصَدِّق / صَدِّق | inanmak | to believe | صدّق / يصدّق | 🤝
+كِذِب / بْيِكْذِب | yalan söylemek | to lie | كذب / يكذب | 🤥
+خَبَّر / بْيْخَبِّر / خَبِّر | haber vermek | to inform | أخبر / يخبر | 📢
+اخْتار / بْيِخْتار / اخْتار | seçmek | to choose | اختار / يختار | ✔️
+قَرَّر / بْيْقَرِّر / قَرِّر | karar vermek | to decide | قرّر / يقرّر | ⚖️
+وافَق / بْيْوافِق / وافِق | kabul etmek | to agree | وافق / يوافق | 👍
+رَفَض / بْيِرْفُض | reddetmek | to refuse | رفض / يرفض | 👎
+نَجَح / بْيِنْجَح | başarmak, geçmek (sınav) | to succeed, to pass | نجح / ينجح | 🏆
+رِسِب / بْيِرْسَب | kalmak (sınav) | to fail (exam) | رسب / يرسب | ❌
+رِبِح / بْيِرْبَح | kazanmak | to win, to earn | ربح / يربح | 🏆
+خِسِر / بْيِخْسَر | kaybetmek (oyun, para) | to lose | خسر / يخسر | 📉
+زَرَع / بْيِزْرَع / ازْرَع | ekmek (tarım) | to plant | زرع / يزرع | 🌱
+قَطَف / بْيِقْطُف | toplamak (meyve) | to pick | قطف / يقطف | 🧺
+سَقَى / بْيِسْقِي / اسْقِي | sulamak | to water | سقى / يسقي | 💧
+عِرِق / بْيِعْرَق | terlemek | to sweat | عرق / يعرق | 💦
+سِهِر / بْيِسْهَر | geç yatmak, sohbet etmek | to stay up late | سهر / يسهر | 🌙
+صِحِي / بْيِصْحَى / اصْحَى | uyanmak | to wake up | صحا / يصحو | ⏰
+فَطَر / بْيِفْطُر | kahvaltı etmek; iftar açmak | to have breakfast; to break fast | فطر / يفطر | 🍳
+تْغَدَّى / بْيِتْغَدَّى | öğle yemeği yemek | to have lunch | تغدّى / يتغدّى | 🍲
+تْعَشَّى / بْيِتْعَشَّى | akşam yemeği yemek | to have dinner | تعشّى / يتعشّى | 🍽️
+صام / بْيْصُوم | oruç tutmak | to fast | صام / يصوم | 🌙
+صَلَّى / بْيْصَلِّي / صَلِّي | namaz kılmak | to pray | صلّى / يصلّي | 🕌
+اسْتَأْجَر / بْيِسْتَأْجِر | kiralamak | to rent | استأجر / يستأجر | 🏠
+وَصَّل / بْيْوَصِّل / وَصِّل | ulaştırmak, bırakmak (araçla) | to drop off, to deliver | أوصل / يوصل | 🚗
+@sev B1
+اسْتَعْمَل / بْيِسْتَعْمِل | kullanmak | to use | استعمل / يستعمل | 🧰
+احْتاج / بْيِحْتاج | ihtiyaç duymak | to need | احتاج / يحتاج | 🙏
+انْتَبَه / بْيِنْتِبِه / انْتِبِه | dikkat etmek | to pay attention | انتبه / ينتبه | ⚠️
+اهْتَمّ / بْيِهْتَمّ | ilgilenmek | to care about | اهتمّ / يهتمّ | 💗
+اشْتاق / بْيِشْتاق | özlemek | to miss | اشتاق / يشتاق | 🥺
+اعْتَذَر / بْيِعْتِذِر | özür dilemek | to apologise | اعتذر / يعتذر | 🙇
+اتْفاهَم / بْيِتْفاهَم | anlaşmak | to come to an understanding | تفاهم / يتفاهم | 🤝
+اخْتَلَف / بْيِخْتِلِف | anlaşamamak, farklı olmak | to disagree, to differ | اختلف / يختلف | ↔️
+تْخانَق / بْيِتْخانَق | kavga etmek | to quarrel | تشاجر / يتشاجر | 😤
+صالَح / بْيْصالِح | barıştırmak | to reconcile | صالح / يصالح | 🕊️
+سامَح / بْيْسامِح / سامِح | affetmek | to forgive | سامح / يسامح | 🤍
+اسْتَفاد / بْيِسْتَفِيد | faydalanmak | to benefit | استفاد / يستفيد | 📈
+انْبَسَط مِن | -den hoşlanmak | to enjoy | استمتع بـ | 😊
+شارَك / بْيْشارِك | katılmak, paylaşmak | to take part, to share | شارك / يشارك | 🤝
+نَظَّم / بْيْنَظِّم | düzenlemek, organize etmek | to organise | نظّم / ينظّم | 🗂️
+جَهَّز / بْيْجَهِّز / جَهِّز | hazırlamak | to prepare | جهّز / يجهّز | 🧰
+تْجَهَّز / بْيِتْجَهَّز | hazırlanmak | to get ready | تجهّز / يتجهّز | 🧳
+أَجَّل / بْيْأَجِّل | ertelemek | to postpone | أجّل / يؤجّل | 📆
+لَغَى / بْيِلْغِي | iptal etmek | to cancel | ألغى / يلغي | ❌
+حَجَز / بْيِحْجِز | rezervasyon yapmak | to book | حجز / يحجز | 📅
+سَجَّل / بْيْسَجِّل | kaydetmek, kaydolmak | to register, to record | سجّل / يسجّل | 📝
+عَبَّى / بْيْعَبِّي | doldurmak | to fill | عبّأ / يعبّئ | 📝
+وَقَّع / بْيْوَقِّع | imzalamak | to sign | وقّع / يوقّع | ✍️
+قَدَّم / بْيْقَدِّم | sunmak, başvurmak | to present, to apply | قدّم / يقدّم | 📨
+شَرَح / بْيِشْرَح / اشْرَح | açıklamak | to explain | شرح / يشرح | 🧑‍🏫
+تَرْجَم / بْيْتَرْجِم | tercüme etmek | to translate | ترجم / يترجم | 🗣️
+وَصَف / بْيُوصِف | tarif etmek | to describe | وصف / يصف | 🖊️
+قارَن / بْيْقارِن | karşılaştırmak | to compare | قارن / يقارن | ⚖️
+حَسَب / بْيِحْسُب | hesaplamak | to calculate | حسب / يحسب | 🧮
+عَدّ / بْيْعِدّ / عِدّ | saymak | to count | عدّ / يعدّ | 🔢
+وَفَّر / بْيْوَفِّر | biriktirmek, tasarruf etmek | to save (money) | وفّر / يوفّر | 🐖
+صَرَف / بْيِصْرُف | harcamak; bozdurmak | to spend; to change money | صرف / يصرف | 💸
+اسْتَلَف / بْيِسْتِلِف | borç almak | to borrow | استدان / يستدين | 🤲
+دَيَّن / بْيْدَيِّن | borç vermek | to lend | أقرض / يقرض | 💵
+ضَمِن / بْيِضْمَن | garanti etmek | to guarantee | ضمن / يضمن | 🛡️
+هَدَّد / بْيْهَدِّد | tehdit etmek | to threaten | هدّد / يهدّد | ⚠️
+@sev B2
+اعْتَرَف / بْيِعْتِرِف | itiraf etmek; tanımak | to admit; to recognise | اعترف / يعترف | 🗣️
+اسْتَغَلّ / بْيِسْتَغِلّ | sömürmek, fırsat bilmek | to exploit, to take advantage | استغلّ / يستغلّ | 🎯
+تْحَمَّل / بْيِتْحَمَّل | katlanmak, üstlenmek | to bear, to put up with | تحمّل / يتحمّل | 🏋️
+اسْتَوْعَب / بْيِسْتَوْعِب | kavramak | to grasp, to absorb | استوعب / يستوعب | 🧠
+تْعَوَّد / بْيِتْعَوَّد | alışmak | to get used to | اعتاد / يعتاد | 🔁
+اسْتَسْلَم / بْيِسْتَسْلِم | teslim olmak, pes etmek | to give up | استسلم / يستسلم | 🏳️
+تْوَرَّط / بْيِتْوَرَّط | başı belaya girmek | to get entangled | تورّط / يتورّط | 🕸️
+تْهَرَّب / بْيِتْهَرَّب | kaçamak yapmak | to evade | تهرّب / يتهرّب | 🏃
+بالَغ / بْيْبالِغ | abartmak | to exaggerate | بالغ / يبالغ | 🎈
+تْنازَل / بْيِتْنازَل | vazgeçmek, feragat etmek | to concede | تنازل / يتنازل | 🤲
+تْأَقْلَم / بْيِتْأَقْلَم | uyum sağlamak | to adapt | تأقلم / يتأقلم | 🦎

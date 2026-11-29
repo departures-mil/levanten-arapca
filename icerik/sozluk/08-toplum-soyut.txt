@@ -1,0 +1,175 @@
+@kat resmi | Resmî işler | Official matters | المعاملات الرسمية | 🏛️
+@sev B1
+دَوْلِة | devlet | state | دولة | 🏛️
+حُكُومِة | hükümet | government | حكومة | 🏛️
+دايْرِة | daire (resmi) | government office | دائرة | 🏢
+نُفُوس | nüfus müdürlüğü | civil registry | الأحوال المدنية | 🪪
+إِخْراج قَيْد | nüfus kayıt örneği | civil registry extract | إخراج قيد | 📄
+دَفْتَر عَيْلِة | aile cüzdanı | family booklet | دفتر عائلة | 📘
+وَكالِة | vekâletname | power of attorney | وكالة | 📜
+كاتِب عَدِل | noter | notary | كاتب العدل | ✍️
+مَحْكَمِة | mahkeme | court | محكمة | ⚖️
+قاضِي | hâkim | judge | قاضٍ | 👨‍⚖️
+قانُون | kanun | law | قانون | 📕
+حَقّ | hak | right | حقّ | ✊
+واجِب | görev, ödev | duty | واجب | 📋
+ضَرِيبِة | vergi | tax | ضريبة | 💵
+رَسِم | harç, ücret | fee | رسم | 💵
+غَرامِة | ceza (para) | fine | غرامة | 💸
+شَكْوَى | şikâyet | complaint | شكوى | 📢
+إِقامِة | ikamet | residence permit | إقامة | 🪪
+تَصْرِيح | izin belgesi | permit | تصريح | 📄
+مُوافَقَة أَمْنِيِّة | güvenlik onayı | security clearance | موافقة أمنية | 🛡️
+تَصْدِيق | onay, tasdik | certification | تصديق | ✅
+نُسْخَة | kopya, nüsha | copy | نسخة | 📄
+صُورَة شَخْصِيِّة | vesikalık | passport photo | صورة شخصية | 🖼️
+@kat din | Din, gelenek ve kültür | Religion, tradition & culture | الدين والتقاليد والثقافة | 🕌
+@sev A2
+رَمَضان | ramazan | Ramadan | رمضان | 🌙
+عِيد الفِطِر | Ramazan bayramı | Eid al-Fitr | عيد الفطر | 🎉
+عِيد الأَضْحَى | Kurban bayramı | Eid al-Adha | عيد الأضحى | 🐑
+صَلا | namaz | prayer | صلاة | 🕌
+أَذان | ezan | call to prayer | أذان | 📢
+صِيام | oruç | fasting | صيام | 🌙
+سُحُور | sahur | pre-dawn meal | سحور | 🌌
+إِفْطار | iftar | fast-breaking meal | إفطار | 🍽️
+زَكا | zekât | alms | زكاة | 💚
+حَجّ | hac | pilgrimage | حجّ | 🕋
+عِرِس | düğün | wedding | عرس | 💒
+خُطْبِة | nişan; hutbe | engagement; sermon | خطبة | 💍
+مَهِر | mehir | dowry | مهر | 💰
+عَزا | taziye | mourning gathering | عزاء | 🕊️
+زِيارَة | ziyaret | visit | زيارة | 🏠
+ضِيافِة | ikram, misafirperverlik | hospitality | ضيافة | ☕
+عادِة | âdet, gelenek | custom, habit | عادة | 🔁
+تَقالِيد | gelenekler | traditions | تقاليد | 🏺
+تُراث | miras, kültür mirası | heritage | تراث | 🏺
+دَبْكِة | dabke (halk dansı) | dabke dance | دبكة | 💃
+عُود | ud | oud | عود | 🪕
+أُغْنِيِة | şarkı | song | أغنية | 🎵
+حَكايِة | masal, hikâye | tale | حكاية | 📖
+حَكَواتِي | meddah | storyteller | حكواتي | 🗣️
+مَوَّال | mevval (uzun hava) | mawwal (vocal improvisation) | موّال | 🎶
+@kat medya | Haber, toplum ve gündem | News & society | الإعلام والمجتمع | 📰
+@sev B1
+أَخْبار | haberler | news | أخبار | 📰
+خَبَر | haber | news item | خبر | 📰
+جَرِيدِة | gazete | newspaper | جريدة | 🗞️
+مَجَلِّة | dergi | magazine | مجلة | 📖
+إِذاعَة | radyo | radio | إذاعة | 📻
+مُذِيع | spiker | presenter | مذيع | 🎙️
+مُراسِل | muhabir | correspondent | مراسل | 🎤
+مُقابْلِة | röportaj | interview | مقابلة | 🎙️
+رَأْي | görüş | opinion | رأي | 💭
+مُجْتَمَع | toplum | society | مجتمع | 👥
+شَعْب | halk | people, nation | شعب | 👥
+مُواطِن | vatandaş | citizen | مواطن | 🧑
+لاجِئ | mülteci | refugee | لاجئ | 🧳
+نازِح | yerinden edilmiş | displaced person | نازح | ⛺
+مُساعَدات | yardımlar | aid | مساعدات | 📦
+مُنَظَّمِة | kuruluş | organisation | منظمة | 🏢
+جَمْعِيِّة | dernek | association, charity | جمعية | 🤝
+مُتَطَوِّع | gönüllü | volunteer | متطوع | 🙋
+إِعادِة إِعْمار | yeniden imar | reconstruction | إعادة إعمار | 🏗️
+@sev B2
+اقْتِصاد | ekonomi | economy | اقتصاد | 📈
+غَلا | pahalılık | high prices | غلاء | 💸
+تَضَخُّم | enflasyon | inflation | تضخّم | 📈
+بَطالِة | işsizlik | unemployment | بطالة | 📉
+فَقِر | yoksulluk | poverty | فقر | 🪙
+تِجارَة | ticaret | trade | تجارة | 💼
+اسْتِثْمار | yatırım | investment | استثمار | 💹
+سِياسِة | siyaset | politics | سياسة | 🏛️
+انْتِخابات | seçimler | elections | انتخابات | 🗳️
+دُسْتُور | anayasa | constitution | دستور | 📜
+حُرِّيِّة | özgürlük | freedom | حرية | 🕊️
+عَدالِة | adalet | justice | عدالة | ⚖️
+سَلام | barış | peace | سلام | 🕊️
+حَرْب | savaş | war | حرب | ⚠️
+اتِّفاق | anlaşma | agreement | اتفاق | 🤝
+مُفاوَضات | müzakereler | negotiations | مفاوضات | 🗣️
+بِيئَة | çevre | environment | بيئة | 🌍
+تَلَوُّث | kirlilik | pollution | تلوث | 🏭
+جَفاف | kuraklık | drought | جفاف | 🏜️
+زِلْزال | deprem | earthquake | زلزال | 🌍 | 2023 depremi kuzey Suriye'yi de vurdu
+فَيَضان | sel | flood | فيضان | 🌊
+@kat soyut | Düşünce ve soyut kavramlar | Ideas & abstract concepts | الأفكار والمفاهيم | 💭
+@sev B2
+فِكْرَة | fikir | idea | فكرة | 💡
+رَأْي | görüş | opinion | رأي | 💭
+حَقِيقَة | gerçek | truth, reality | حقيقة | ✅
+خَيال | hayal | imagination | خيال | 🌈
+حِلِم | rüya, hayal | dream | حلم | 💤
+هَدَف | hedef | goal | هدف | 🎯
+سَبَب | sebep | reason | سبب | 💡
+نَتِيجِة | sonuç | result | نتيجة | 📊
+مُشْكِلِة | sorun | problem | مشكلة | ⚠️
+حَلّ | çözüm | solution | حلّ | 🧩
+فُرْصَة | fırsat | opportunity | فرصة | 🚪
+تَجْرُبِة | deneyim, deneme | experience, trial | تجربة | 🧪
+مَسْؤُولِيِّة | sorumluluk | responsibility | مسؤولية | 🎒
+ثِقَة | güven | trust | ثقة | 🤝
+احْتِرام | saygı | respect | احترام | 🙇
+عَلاقَة | ilişki | relationship | علاقة | 🔗
+مُسْتَقْبَل | gelecek | future | مستقبل | 🔭
+ماضِي | geçmiş | past | ماضٍ | 📜
+حاضِر | şimdiki zaman | present | حاضر | ⏱️
+ذِكْرَى | hatıra | memory | ذكرى | 🖼️
+قِيمِة | değer | value | قيمة | 💎
+مَبْدَأ | ilke | principle | مبدأ | 🧭
+@sev C1
+وَعِي | bilinç, farkındalık | awareness | وعي | 🧠
+إِدْراك | idrak | perception | إدراك | 👁️
+تَناقُض | çelişki | contradiction | تناقض | ⚔️
+غُمُوض | belirsizlik | ambiguity | غموض | 🌫️
+مَصْداقِيِّة | güvenilirlik | credibility | مصداقية | ✅
+انْطِباع | izlenim | impression | انطباع | 💭
+تَأْثِير | etki | influence | تأثير | 🌊
+تَحَدِّي | meydan okuma | challenge | تحدٍّ | 🧗
+أَوْلَوِيِّة | öncelik | priority | أولوية | 🥇
+اسْتِراتِيجِيِّة | strateji | strategy | استراتيجية | ♟️
+مَنْظُور | bakış açısı | perspective | منظور | 🔭
+إِشْكالِيِّة | sorunsal | problematic issue | إشكالية | ❓
+تَعَصُّب | taassup | fanaticism | تعصّب | 😠
+تَسامُح | hoşgörü | tolerance | تسامح | 🤝
+تَعايُش | bir arada yaşama | coexistence | تعايش | 👥
+انْتِماء | aidiyet | belonging | انتماء | 🏠
+هُوِيِّة | kimlik | identity | هوية | 🪪
+@sev C2
+مُراوَغَة | kaçamaklık | evasion | مراوغة | 🐍
+مُجامَلِة | iltifat, nezaket gereği söz | flattery, courtesy | مجاملة | 🌹
+تَلْمِيح | ima | hint, allusion | تلميح | 😉
+تَهَكُّم | alay | sarcasm | تهكّم | 😏
+مُبالَغَة | abartı | exaggeration | مبالغة | 🎈
+ازْدِواجِيِّة | ikiyüzlülük, çifte standart | double standards | ازدواجية | 🎭
+مُسايَرَة | idare etmek, ayak uydurma | going along with | مسايرة | 🤝
+@kat ifade | Günlük ifadeler | Everyday expressions | تعابير يومية | 💬
+@sev A2
+شُو بِدَّك | ne istiyorsun? | what do you want? | ماذا تريد | ❓
+شُو اسْمَك | adın ne? | what is your name? | ما اسمك | 🪪
+اسْمِي ... | benim adım ... | my name is ... | اسمي ... | 🪪
+مِنْ وَيْن إِنْتَ | nerelisin? | where are you from? | من أين أنت | 🗺️
+أَنا مِن تُرْكِيّا | Türkiye'denim | I'm from Turkey | أنا من تركيا | 🇹🇷
+أَنا مِن إِدْلِب | İdlib'denim | I'm from Idlib | أنا من إدلب | 📍
+قَدَّيْش عُمْرَك | kaç yaşındasın? | how old are you? | كم عمرك | 🎂
+بْتِحْكِي تُرْكِي | Türkçe konuşur musun? | do you speak Turkish? | هل تتكلّم التركية | 🗣️
+بِحْكِي عَرَبِي شْوَي | biraz Arapça konuşuyorum | I speak a little Arabic | أتكلم العربية قليلًا | 🗣️
+شُو يَعْنِي ... | ... ne demek? | what does ... mean? | ما معنى ... | ❓
+كِيف بِتْقُول ... بِالعَرَبِي | ... Arapçada nasıl denir? | how do you say ... in Arabic? | كيف تقول ... بالعربية | ❓
+وَيْن الحَمّام | tuvalet nerede? | where is the toilet? | أين الحمّام | 🚻
+قَدَّيْش السّاعَة | saat kaç? | what time is it? | كم الساعة | 🕒
+السّاعَة تْلاتِة وْنُصّ | saat üç buçuk | it's half past three | الساعة الثالثة والنصف | 🕒
+السّاعَة خَمْسِة إِلّا رُبْع | saat beşe çeyrek var | quarter to five | الخامسة إلا ربعًا | 🕒
+شُو الأَخْبار | ne haber? | what's new? | ما الأخبار | 📰
+ما فِي شِي | bir şey yok | nothing (new) | لا شيء | 🤷
+عَلى راحْتَك | sen bilirsin, rahatına bak | as you like | على راحتك | 😌
+صَحّ؟ | değil mi? | right? | صحيح؟ | ❓
+ما بِيصِير | olmaz | it's not possible / not right | لا يجوز | 🚫
+بِيصِير | olur | it's possible / ok | ممكن | ✅
+مُو مُشْكِلِة | sorun değil | no problem | ليست مشكلة | 👌
+ما فِي مُشْكِلِة | sorun yok | no problem | لا مشكلة | 👌
+الله يْسامْحَك | Allah affetsin (sitem) | God forgive you | الله يسامحك | 🙄
+الله يْسَهِّل | Allah kolaylık versin (ret) | may God make it easy (polite no) | الله ييسّر | 🤲 | Dilenci veya teklife kibar ret
+إِنْ شاءَ الله خَيْر | hayırdır inşallah | I hope all is well | إن شاء الله خير | 🤞
+مِيت مَرَّة | yüz kere | a hundred times | مئة مرة | 💯
+كِلّ شِي بْوَقْتُو حِلُو | her şey vaktinde güzel | everything in its time | كل شيء في وقته جميل | ⏳

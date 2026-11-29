@@ -1,0 +1,73 @@
+{
+  "name": "levanten-arapca",
+  "productName": "Levanten Arapça",
+  "version": "1.0.0",
+  "description": "Levanten Arapça (İdlib · Suriye) — sözlük, sesli dersler, alıştırmalar, sınavlar, konuşma ve yazma (TR/EN/AR). Windows masaüstü (kurulumlu).",
+  "main": "main.js",
+  "author": "departures-mil",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "surum": "node tools/surum.js",
+    "derle": "node tools/derle.js",
+    "test": "node --test test/harf.test.js test/icerik.test.js test/ogrenme.test.js test/metin.test.js test/electron-smoke.test.js",
+    "test:electron": "node --test test/electron-smoke.test.js",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "build": {
+    "appId": "com.departuresmil.levantenarapca",
+    "productName": "Levanten Arapça",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lan.js",
+      "ses.js",
+      "package.json",
+      "cekirdek/**/*",
+      "www/**/*"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "LevantenArapca",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowElevation": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Levanten Arapça",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "multiLanguageInstaller": true,
+      "installerLanguages": [
+        "tr_TR",
+        "en_US",
+        "ar_SA"
+      ],
+      "language": "1055",
+      "artifactName": "LevantenArapca-Setup-${version}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  },
+  "dependencies": {}
+}

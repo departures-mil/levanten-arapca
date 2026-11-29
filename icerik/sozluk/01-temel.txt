@@ -1,0 +1,309 @@
+# Temel sözlük — İdlib / kuzey Suriye ağzı esas. Alanlar: ar | tr | en | fusha | emoji | not | bölge
+@kat selam | Selamlaşma ve nezaket | Greetings & courtesy | التحية والمجاملة | 👋
+@sev A1
+مَرْحَبا | merhaba | hello | مرحبًا | 👋
+أَهْلا | selam, hoş geldin | hi, welcome | أهلًا | 🙂
+أَهْلا وَسَهْلا | hoş geldiniz | welcome | أهلًا وسهلًا | 🤗
+أَهْلِين | selam (cevap) | hi (reply) | أهلًا | 🙂 | Selama karşılık olarak sık kullanılır
+السَّلامُ عَلَيْكُم | selamün aleyküm | peace be upon you | السلام عليكم | 🤝
+وَعَلَيْكُم السَّلام | aleykümselam | and upon you peace | وعليكم السلام | 🤝
+صَباح الخَيْر | günaydın | good morning | صباح الخير | 🌅
+صَباح النُّور | günaydın (cevap) | good morning (reply) | صباح النور | 🌅
+مَسا الخَيْر | iyi akşamlar | good evening | مساء الخير | 🌆
+مَسا النُّور | iyi akşamlar (cevap) | good evening (reply) | مساء النور | 🌆
+تِصْبَح عَلى خَيْر | iyi geceler (erkeğe) | good night (to a man) | تصبح على خير | 🌙
+تِصْبْحِي عَلى خَيْر | iyi geceler (kadına) | good night (to a woman) | تصبحين على خير | 🌙
+كِيفَك | nasılsın? (erkeğe) | how are you? (m) | كيف حالك | 🙂
+كِيفِك | nasılsın? (kadına) | how are you? (f) | كيف حالكِ | 🙂
+كِيفْكُن | nasılsınız? | how are you? (pl) | كيف حالكم | 🙂 | | şam: كيفكُن; halep: كيفكُن
+شْلُونَك | nasılsın? | how are you? | كيف حالك | 🙂 | Kuzey ve doğu Suriye'de, İdlib kırsalında da duyulur
+كِيف الحال | ne var ne yok? | how is it going? | كيف الحال | 🙂
+مْنِيح | iyi | good, fine | جيد | 👍
+مْنِيحَة | iyi (kadın) | good, fine (f) | جيدة | 👍
+تَمام | tamam, iyi | fine, okay | تمام | 👌
+الحَمْدِلله | elhamdülillah | praise be to God | الحمد لله | 🙏
+مَاشِي الحال | idare eder | so-so, getting by | الحال ماشٍ | 🤷
+شُكْراً | teşekkürler | thank you | شكرًا | 🙏
+مَشْكُور | sağ ol (erkeğe) | thanks (to a man) | مشكور | 🙏
+مَشْكُورَة | sağ ol (kadına) | thanks (to a woman) | مشكورة | 🙏
+يِسْلَمُو | eline sağlık, sağ ol | thanks (lit. bless your hands) | سلمت يداك | 🙌
+يِسْلَم إِيدَيْك | eline sağlık | bless your hands | سلمت يداك | 🙌
+عَفْواً | rica ederim; affedersiniz | you're welcome; excuse me | عفوًا | 🙂
+وَلا يْهِمَّك | önemli değil, dert etme | don't worry about it | لا تهتم | 😌
+تِكْرَم | baş üstüne, hay hay | with pleasure, at your service | تُكرَم | 🫡
+عَلى راسِي | başım üstüne | gladly (lit. on my head) | على رأسي | 🫡
+تْفَضَّل | buyur (erkeğe) | please, go ahead (m) | تفضّل | 🫴
+تْفَضَّلِي | buyur (kadına) | please, go ahead (f) | تفضّلي | 🫴
+تْفَضَّلُوا | buyurun | please, go ahead (pl) | تفضّلوا | 🫴
+مِن فَضْلَك | lütfen | please | من فضلك | 🙏
+إِذا بْتِرِيد | lütfen, istersen | if you please (m) | إذا تريد | 🙏
+إِذا بِتْرِيدِي | lütfen (kadına) | if you please (f) | إذا تريدين | 🙏
+لَو سَمَحْت | izin verirsen, pardon | excuse me, please (m) | لو سمحت | ✋
+آسِف | özür dilerim (erkek) | sorry (m) | آسف | 😔
+آسْفِة | özür dilerim (kadın) | sorry (f) | آسفة | 😔
+سامِحْنِي | beni affet | forgive me | سامحني | 😔
+مَعْلِيش | kusura bakma, olsun | never mind, sorry | لا بأس | 🤷
+مَعَ السَّلامَة | güle güle, hoşça kal | goodbye | مع السلامة | 👋
+الله مْعَك | Allah'a emanet ol | God be with you | الله معك | 👋
+بْخاطْرَك | hoşça kal (giden söyler) | goodbye (said by the one leaving) | أستودعك الله | 👋
+أَهْلا فِيك | sana da hoş geldin | welcome to you too | أهلًا بك | 🤗
+نْشالله | inşallah | God willing | إن شاء الله | 🤲
+ما شالله | maşallah | God has willed it | ما شاء الله | ✨
+الله يْخَلِّيك | Allah seni bağışlasın (rica) | may God keep you (please) | الله يحفظك | 🤲
+الله يْعافِيك | Allah sana sağlık versin | God give you health | الله يعافيك | 🤲
+يَعْطِيك العافْيِة | kolay gelsin | may God give you strength | أعطاك الله العافية | 💪
+الله يْعافِيك | sağ ol (kolay gelsin'e cevap) | thanks (reply to 'give you strength') | الله يعافيك | 🤲
+صَحْتَين | afiyet olsun | bon appétit (lit. two healths) | بالهناء والشفاء | 🍽️
+عَلى قَلْبَك | afiyet olsun'a cevap | and to your heart (reply) | وعلى قلبك | 💚
+نَعِيماً | sıhhatler olsun (banyo, tıraş sonrası) | blessings (after a bath/haircut) | نعيمًا | 💈
+الله يِنْعِم عَلَيْك | sağ ol (nâimen'e cevap) | God bless you too (reply) | أنعم الله عليك | 🤲
+مَبْرُوك | tebrikler, hayırlı olsun | congratulations | مبارك | 🎉
+الله يْبارِك فِيك | Allah senden razı olsun (tebrike cevap) | God bless you (reply) | بارك الله فيك | 🤲
+كُلّ عام وَإِنْتَ بِخَيْر | nice yıllara, iyi bayramlar | many happy returns | كل عام وأنت بخير | 🎊
+عَظَّمَ الله أَجْرَك | başın sağ olsun | may God reward your patience (condolence) | عظّم الله أجرك | 🕊️
+الله يِرْحَمُو | Allah rahmet eylesin | may God have mercy on him | رحمه الله | 🕊️
+سَلامْتَك | geçmiş olsun | get well (lit. your safety) | سلامتك | 🩹
+الله يْسَلْمَك | Allah seni esirgesin (cevap) | God keep you safe (reply) | الله يسلّمك | 🤲
+تْشَرَّفْنا | memnun oldum | pleased to meet you | تشرّفنا | 🤝
+الشَّرَف إِلْنا | şeref bize ait | the honour is ours | الشرف لنا | 🤝
+أَيْوا | evet | yes | نعم | ✅
+إِي | evet | yes | نعم | ✅ | İdlib ve Halep'te çok yaygın
+لَأ | hayır | no | لا | ❌
+لا | hayır | no | لا | ❌
+أَكِيد | elbette, kesin | sure, certainly | أكيد | 💯
+طَبْعاً | tabii ki | of course | طبعًا | 💯
+يَمْكِن | belki | maybe | ربما | 🤔
+ما بَعْرِف | bilmiyorum | I don't know | لا أعرف | 🤷
+فْهِمْت | anladım | I understood | فهمت | 💡
+ما فْهِمْت | anlamadım | I didn't understand | لم أفهم | ❓
+عِيد مِن فَضْلَك | tekrar et lütfen | repeat please | أعِد من فضلك | 🔁
+شْوَي شْوَي | yavaş yavaş | slowly, little by little | ببطء | 🐢
+يَلَّا | haydi | come on, let's go | هيّا | 🏃
+خَلَص | tamam, bitti, yeter | that's it, enough, done | انتهى | ✋
+طَيِّب | peki, tamam | okay, fine | حسنًا | 👌
+ماشِي | olur, tamam | okay, alright | حسنًا | 👌
+والله | vallahi, gerçekten | really, by God | والله | ✋
+عَن جَدّ | ciddi mi, gerçekten | seriously, really | حقًّا | 😮
+يا رَيْت | keşke | I wish | ليت | 🌠
+حَبِيبِي | canım, dostum (erkeğe) | my dear (m) | حبيبي | 💛
+حَبِيبْتِي | canım (kadına) | my dear (f) | حبيبتي | 💛
+يا زَلْمِة | be adam, yahu | hey man | يا رجل | 🙄
+يا عَمِّي | amca, beyefendi (hitap) | sir, uncle (address) | يا عمّي | 👴
+يا خالْتِي | teyze, hanımefendi (hitap) | aunt, ma'am (address) | يا خالتي | 👵
+يا أُسْتاذ | beyefendi, hocam | sir (polite) | يا أستاذ | 👔
+يا حَجِّي | hacı amca (yaşlıya saygı) | hajji (respectful to elders) | يا حاج | 🧓
+يا مَدام | hanımefendi | madam | يا سيدتي | 👩
+يا شَبَاب | gençler, arkadaşlar | guys | يا شباب | 👥
+يا بِنْت | kızım | girl! | يا بنت | 👧
+يا ابْنِي | oğlum | my son | يا ابني | 👦
+
+@kat zamir | Zamirler ve işaret sözcükleri | Pronouns & demonstratives | الضمائر وأسماء الإشارة | 👉
+@sev A1
+أَنا | ben | I | أنا | 🙋
+إِنْتَ | sen (erkek) | you (m) | أنتَ | 👉
+إِنْتِي | sen (kadın) | you (f) | أنتِ | 👉
+هُوِّي | o (erkek) | he | هو | 👨
+هِيِّي | o (kadın) | she | هي | 👩
+نِحْنا | biz | we | نحن | 👥 | | halep: نحنا; bazı köylerde إحنا
+إِنْتُو | siz | you (pl) | أنتم | 👥
+إِنْتُوا | siz | you (pl) | أنتم | 👥
+هِنِّي | onlar | they | هم | 👥 | | şam: هنّي; halep: هنّي
+هادا | bu (eril) | this (m) | هذا | 👇
+هادِي | bu (dişil) | this (f) | هذه | 👇
+هَدُول | bunlar | these | هؤلاء | 👇
+هَداك | şu, o (eril) | that (m) | ذلك | 👉
+هَدِيك | şu, o (dişil) | that (f) | تلك | 👉
+هَدُوليك | şunlar, onlar | those | أولئك | 👉
+هَون | burada, burası | here | هنا | 📍
+هُونِيك | orada | there | هناك | 📍
+هَيك | böyle, şöyle | like this, so | هكذا | 👌
+مِتِل | gibi | like, as | مثل | ≈
+لِحالِي | tek başıma | by myself | وحدي | 🧍
+كِلّ | her, bütün | every, all | كلّ | 🔢
+كِلّْنا | hepimiz | all of us | كلّنا | 👥
+حَدا | biri, kimse | someone, anyone | أحد | 🧍
+ما حَدا | hiç kimse | nobody | لا أحد | 🚫
+شِي | bir şey | something | شيء | 📦
+وَلا شِي | hiçbir şey | nothing | لا شيء | 🚫
+كِلّ شِي | her şey | everything | كلّ شيء | 🌐
+تاني | diğer, başka; ikinci | other; second | آخر | ↪️
+نَفْس | aynı | same | نفس | 🟰
+
+@kat soru | Soru sözcükleri | Question words | أدوات الاستفهام | ❓
+@sev A1
+شُو | ne? | what? | ماذا | ❓
+إِيش | ne? | what? | ماذا | ❓ | Halep ve İdlib'de شو yanında duyulur | halep: إيش
+لَيْش | neden? | why? | لماذا | ❓
+مِين | kim? | who? | من | ❓
+وَيْن | nerede? | where? | أين | ❓
+لَوَيْن | nereye? | where to? | إلى أين | ❓
+مِنْ وَيْن | nereden? | from where? | من أين | ❓
+أَيْمْتَى | ne zaman? | when? | متى | ❓ | | şam: إيمتى; halep: إيمتا
+كِيف | nasıl? | how? | كيف | ❓
+قَدَّيْش | ne kadar, kaç? | how much? | كم | ❓
+كَم | kaç? | how many? | كم | ❓
+أَيّ | hangi? | which? | أيّ | ❓
+مِين هادا | bu kim? | who is this? | من هذا | ❓
+شُو هادا | bu ne? | what is this? | ما هذا | ❓
+لِمِين | kimin? kime? | whose? to whom? | لمن | ❓
+مَعْ مِين | kiminle? | with whom? | مع من | ❓
+عَن شُو | ne hakkında? | about what? | عن ماذا | ❓
+لِيشْ لَأ | neden olmasın? | why not? | لماذا لا | ❓
+شُو القِصَّة | ne oluyor, mesele ne? | what's going on? | ما الأمر | ❓
+شُو صار | ne oldu? | what happened? | ماذا حدث | ❓
+
+@kat sayi | Sayılar | Numbers | الأعداد | 🔢
+@sev A1
+صِفِر | sıfır | zero | صفر | 0️⃣
+واحَد | bir | one | واحد | 1️⃣
+تْنَيْن | iki | two | اثنان | 2️⃣
+تْلاتِة | üç | three | ثلاثة | 3️⃣
+أَرْبْعَة | dört | four | أربعة | 4️⃣
+خَمْسِة | beş | five | خمسة | 5️⃣
+سِتِّة | altı | six | ستة | 6️⃣
+سَبْعَة | yedi | seven | سبعة | 7️⃣
+تْمانْيِة | sekiz | eight | ثمانية | 8️⃣
+تِسْعَة | dokuz | nine | تسعة | 9️⃣
+عَشْرَة | on | ten | عشرة | 🔟
+حْدَعْش | on bir | eleven | أحد عشر | 🔢
+طْنَعْش | on iki | twelve | اثنا عشر | 🔢
+تْلَطْعْش | on üç | thirteen | ثلاثة عشر | 🔢
+أَرْبَعْطَعْش | on dört | fourteen | أربعة عشر | 🔢
+خَمِسْطَعْش | on beş | fifteen | خمسة عشر | 🔢
+سِطَّعْش | on altı | sixteen | ستة عشر | 🔢
+سَبَعْطَعْش | on yedi | seventeen | سبعة عشر | 🔢
+تْمَنْطَعْش | on sekiz | eighteen | ثمانية عشر | 🔢
+تِسَعْطَعْش | on dokuz | nineteen | تسعة عشر | 🔢
+عِشْرِين | yirmi | twenty | عشرون | 🔢
+واحَد وْعِشْرِين | yirmi bir | twenty-one | واحد وعشرون | 🔢
+تْلاتِين | otuz | thirty | ثلاثون | 🔢
+أَرْبْعِين | kırk | forty | أربعون | 🔢
+خَمْسِين | elli | fifty | خمسون | 🔢
+سِتِّين | altmış | sixty | ستون | 🔢
+سَبْعِين | yetmiş | seventy | سبعون | 🔢
+تْمانِين | seksen | eighty | ثمانون | 🔢
+تِسْعِين | doksan | ninety | تسعون | 🔢
+مِيِّة | yüz | one hundred | مئة | 💯
+مِيتَين | iki yüz | two hundred | مئتان | 🔢
+تِلْتْمِيِّة | üç yüz | three hundred | ثلاثمئة | 🔢
+خَمِسْمِيِّة | beş yüz | five hundred | خمسمئة | 🔢
+أَلْف | bin | thousand | ألف | 🔢
+أَلْفَين | iki bin | two thousand | ألفان | 🔢
+تْلَتْ آلاف | üç bin | three thousand | ثلاثة آلاف | 🔢
+مَلْيُون | milyon | million | مليون | 🔢
+أَوَّل | birinci, ilk | first | أوّل | 🥇
+تاني | ikinci | second | ثانٍ | 🥈
+تالِت | üçüncü | third | ثالث | 🥉
+رابِع | dördüncü | fourth | رابع | 4️⃣
+خامِس | beşinci | fifth | خامس | 5️⃣
+آخِر | son | last | آخر | 🔚
+نُصّ | yarım | half | نصف | ½
+رُبْع | çeyrek | quarter | ربع | ¼
+تِلْت | üçte bir | third (fraction) | ثلث | ⅓
+مَرَّة | bir kez, kere | once, time | مرّة | 🔁
+مَرْتَين | iki kez | twice | مرّتان | 🔁
+كْتِير | çok | much, very | كثير | ➕
+شْوَي | biraz | a little | قليلًا | 🤏
+أَكْتَر | daha çok | more | أكثر | ⬆️
+أَقَلّ | daha az | less | أقلّ | ⬇️
+كَمان | daha, ayrıca | more, also | أيضًا | ➕
+بَسّ | sadece; yeter | only; enough | فقط | ☝️
+
+@kat zaman | Zaman ve takvim | Time & calendar | الوقت والتقويم | 🕒
+@sev A1
+هَلَّق | şimdi | now | الآن | ⏱️ | | halep: هلّق; şam: هلّق; bazı köylerde هَلْقَيت
+اليُوم | bugün | today | اليوم | 📅
+بُكْرا | yarın | tomorrow | غدًا | ➡️
+مْبارِح | dün | yesterday | أمس | ⬅️
+أَوَّل مْبارِح | evvelsi gün | the day before yesterday | أول أمس | ⬅️
+بَعْد بُكْرا | öbür gün | the day after tomorrow | بعد غد | ➡️
+الصُّبْح | sabah | morning | الصباح | 🌅
+الضُّهُر | öğle | noon | الظهر | ☀️
+بَعْد الضُّهُر | öğleden sonra | afternoon | بعد الظهر | 🌤️
+العَصِر | ikindi | late afternoon | العصر | 🌇
+المَسا | akşam | evening | المساء | 🌆
+اللَّيْل | gece | night | الليل | 🌙
+نُصّ اللَّيْل | gece yarısı | midnight | منتصف الليل | 🕛
+بَكِّير | erken | early | باكرًا | 🐓
+مِتْأَخِّر | geç | late | متأخر | ⏰
+ساعَة | saat | hour; clock | ساعة | 🕐
+دَقِيقَة | dakika | minute | دقيقة | ⏱️
+ثانْيِة | saniye | second | ثانية | ⏱️
+يُوم | gün | day | يوم | 📅
+جِمْعَة | hafta; cuma | week; Friday | أسبوع | 🗓️
+أُسْبُوع | hafta | week | أسبوع | 🗓️
+شَهْر | ay | month | شهر | 🗓️
+سَنِة | yıl | year | سنة | 📆
+الأَحَد | pazar | Sunday | الأحد | 🗓️
+التِّنَيْن | pazartesi | Monday | الاثنين | 🗓️
+التَّلاتا | salı | Tuesday | الثلاثاء | 🗓️
+الأَرْبْعا | çarşamba | Wednesday | الأربعاء | 🗓️
+الخَمِيس | perşembe | Thursday | الخميس | 🗓️
+الجِّمْعَة | cuma | Friday | الجمعة | 🕌
+السَّبِت | cumartesi | Saturday | السبت | 🗓️
+كانُون التاني | ocak | January | يناير | ❄️
+شُباط | şubat | February | فبراير | ❄️
+آذار | mart | March | مارس | 🌱
+نِيسان | nisan | April | أبريل | 🌸
+أَيَّار | mayıs | May | مايو | 🌼
+حْزَيْران | haziran | June | يونيو | ☀️
+تَمُّوز | temmuz | July | يوليو | ☀️
+آب | ağustos | August | أغسطس | 🌞
+أَيْلُول | eylül | September | سبتمبر | 🍂
+تِشْرِين الأَوَّل | ekim | October | أكتوبر | 🍁
+تِشْرِين التاني | kasım | November | نوفمبر | 🍁
+كانُون الأَوَّل | aralık | December | ديسمبر | ❄️
+الرَّبِيع | ilkbahar | spring | الربيع | 🌸
+الصِّيف | yaz | summer | الصيف | ☀️
+الخَرِيف | sonbahar | autumn | الخريف | 🍂
+الشِّتي | kış | winter | الشتاء | ❄️
+دايْماً | her zaman | always | دائمًا | ♾️
+أَحْياناً | bazen | sometimes | أحيانًا | 🔄
+أَبَداً | asla, hiç | never | أبدًا | 🚫
+مَرَّات | bazen | sometimes | أحيانًا | 🔄
+بَعْدَيْن | sonra | later, afterwards | بعد ذلك | ⏭️
+قَبِل | önce | before | قبل | ⏮️
+بَعِد | sonra | after | بعد | ⏭️
+لِسَّا | hâlâ, henüz | still, yet | لا يزال | ⏳
+هَلْقَيْت | şimdi | now | الآن | ⏱️ | Kırsal kuzey ağzında هلّق yerine; doğrulanmadı
+فَوْراً | hemen | immediately | فورًا | ⚡
+عَلَطُول | hemen, doğruca; sürekli | right away; all the time | مباشرة | ⚡
+مِن زَمان | çoktandır, eskiden | for a long time | منذ زمن | ⌛
+زَمان | eskiden | in the old days | قديمًا | 📜
+كِلّ يُوم | her gün | every day | كل يوم | 🔁
+تاريخ | tarih | date; history | تاريخ | 📅
+عُطْلِة | tatil | holiday, break | عطلة | 🏖️
+عِيد | bayram | feast, holiday | عيد | 🎉
+عِيد مِيلاد | doğum günü | birthday | عيد ميلاد | 🎂
+مُوعِد | randevu | appointment | موعد | 📌
+
+@kat renk | Renkler ve şekiller | Colours & shapes | الألوان والأشكال | 🎨
+@sev A1
+لُون | renk | colour | لون | 🎨
+أَحْمَر | kırmızı | red | أحمر | 🔴
+حَمْرا | kırmızı (dişil) | red (f) | حمراء | 🔴
+أَزْرَق | mavi | blue | أزرق | 🔵
+زَرْقا | mavi (dişil) | blue (f) | زرقاء | 🔵
+أَخْضَر | yeşil | green | أخضر | 🟢
+خَضْرا | yeşil (dişil) | green (f) | خضراء | 🟢
+أَصْفَر | sarı | yellow | أصفر | 🟡
+صَفْرا | sarı (dişil) | yellow (f) | صفراء | 🟡
+أَبْيَض | beyaz | white | أبيض | ⚪
+بَيْضا | beyaz (dişil) | white (f) | بيضاء | ⚪
+أَسْوَد | siyah | black | أسود | ⚫
+سَوْدا | siyah (dişil) | black (f) | سوداء | ⚫
+بُنِّي | kahverengi | brown | بنّي | 🟤
+بُرْتْقانِي | turuncu | orange | برتقالي | 🟠
+زَهْرِي | pembe | pink | وردي | 🩷
+بَنَفْسَجِي | mor | purple | بنفسجي | 🟣
+رْمادِي | gri | grey | رمادي | 🩶
+سَكَنِي | lacivert, koyu | dark (colour) | داكن | 🌑
+فاتِح | açık (renk) | light (colour) | فاتح | 🌕
+غامِق | koyu | dark | غامق | 🌑
+دَهَبِي | altın rengi | golden | ذهبي | 🟨
+مْدَوَّر | yuvarlak | round | مستدير | ⭕
+مْرَبَّع | kare | square | مربّع | 🟥
+طْوِيل | uzun | long, tall | طويل | 📏
+قْصِير | kısa | short | قصير | 📐
+كْبِير | büyük | big | كبير | 🐘
+زْغِير | küçük | small | صغير | 🐭 | | şam: زغير; halep: زغير / صغير

@@ -1,0 +1,259 @@
+@kat sehir | Şehir ve yer | City & places | المدينة والأماكن | 🏙️
+@sev A1
+مَدِينِة | şehir | city | مدينة | 🏙️
+ضَيْعَة | köy | village | قرية | 🏡 | Suriye'de köy için en yaygın kelime
+قَرْيِة | köy | village | قرية | 🏡
+بَلَد | ülke; memleket | country; hometown | بلد | 🗺️
+بْلادِي | memleketim | my country | بلادي | 🗺️
+شارِع | cadde, sokak | street | شارع | 🛣️
+حارَة | mahalle, sokak | neighbourhood, alley | حارة | 🏘️
+سُوق | çarşı, pazar | market | سوق | 🛒
+جامِع | cami | mosque | جامع | 🕌
+كَنِيسِة | kilise | church | كنيسة | ⛪
+مَدْرَسِة | okul | school | مدرسة | 🏫
+جامْعَة | üniversite | university | جامعة | 🎓
+مُسْتَشْفى | hastane | hospital | مستشفى | 🏥
+فُرِن | fırın | bakery | مخبز | 🥖
+دُكّان | dükkan | shop | دكّان | 🏪
+مَحَلّ | dükkan, mağaza | shop | محلّ | 🏪
+مَطْعَم | lokanta | restaurant | مطعم | 🍽️
+قَهْوِة | kahvehane | café | مقهى | ☕
+فُنْدُق | otel | hotel | فندق | 🏨
+بَنْك | banka | bank | مصرف | 🏦
+بَرِيد | posta(ne) | post (office) | بريد | 📮
+حَدِيقَة | park | park | حديقة | 🌳
+ساحَة | meydan | square | ساحة | 🏛️
+جِسِر | köprü | bridge | جسر | 🌉
+قَلْعَة | kale | castle, citadel | قلعة | 🏰
+مَتْحَف | müze | museum | متحف | 🏛️
+مَلْعَب | stadyum, saha | stadium, pitch | ملعب | 🏟️
+مَحَطَّة | istasyon, durak | station | محطة | 🚉
+مَطار | havalimanı | airport | مطار | ✈️
+كاراج | otogar | bus station | محطة الحافلات | 🚌 | Şehirlerarası minibüs/otobüs durağı
+دَوّار | döner kavşak | roundabout | دوّار | 🔄
+إِشارَة | trafik ışığı; işaret | traffic light; sign | إشارة | 🚦
+زاوْيِة | köşe | corner | زاوية | 📐
+يَمِين | sağ | right | يمين | ➡️
+شْمال | sol; kuzey | left; north | يسار | ⬅️
+يَسار | sol | left | يسار | ⬅️
+دُغْرِي | dosdoğru | straight ahead | مباشرة | ⬆️ | Türkçe "doğru"dan
+قِدّام | önünde, ileri | in front, ahead | أمام | ⬆️
+وَرا | arka, arkasında | behind | وراء | ⬇️
+جَنْب | yanında | next to | بجانب | ↔️
+حَدّ | yanında, dibinde | beside | بجانب | ↔️
+بَيْن | arasında | between | بين | ↔️
+فَوْق | üstünde, yukarı | above, upstairs | فوق | ⬆️
+تَحْت | altında, aşağı | under, downstairs | تحت | ⬇️
+جُوّا | içeri, içinde | inside | داخل | 📥
+بَرّا | dışarı, dışında | outside | خارج | 📤
+قَرِيب | yakın | near | قريب | 📍
+بْعِيد | uzak | far | بعيد | 🗺️
+@sev A2
+بَلَدِيِّة | belediye | municipality | بلدية | 🏛️
+مُحافَظَة | valilik; il | governorate | محافظة | 🏛️
+مَنْطِقَة | bölge | area, region | منطقة | 🗺️
+رِيف | kırsal | countryside | ريف | 🌾
+مُخَيَّم | kamp | camp | مخيّم | ⛺
+حَيّ | semt | quarter, district | حيّ | 🏘️
+أُوتُوسْتراد | otoyol | motorway | طريق سريع | 🛣️
+طَرِيق | yol | road, way | طريق | 🛤️
+زْقاق | dar sokak | lane | زقاق | 🏘️
+رَصِيف | kaldırım | pavement | رصيف | 🚶
+مَوْقِف | durak; otopark | stop; parking | موقف | 🅿️
+حاجِز | kontrol noktası | checkpoint | حاجز | 🚧
+حُدُود | sınır | border | حدود | 🛂
+مَعْبَر | sınır kapısı | border crossing | معبر | 🛂
+خان | han | caravanserai, inn | خان | 🏛️
+حَمّام سُوق | hamam | public bath | حمّام عام | ♨️
+مَقْبَرَة | mezarlık | cemetery | مقبرة | 🪦
+@kat ulasim | Ulaşım ve yolculuk | Transport & travel | المواصلات والسفر | 🚌
+@sev A1
+سَيّارَة | araba | car | سيّارة | 🚗
+تاكْسِي | taksi | taxi | سيارة أجرة | 🚕
+سِرْفِيس | dolmuş, minibüs | shared minibus | ميكروباص | 🚐 | Suriye'de şehir içi ortak minibüs
+باص | otobüs | bus | حافلة | 🚌
+مِكْرُو | minibüs | minibus | ميكروباص | 🚐
+مُوتُور | motosiklet | motorbike | دراجة نارية | 🏍️
+بِسِكْلِيت | bisiklet | bicycle | دراجة | 🚲
+طِيّارَة | uçak | aeroplane | طائرة | ✈️
+قِطار | tren | train | قطار | 🚆
+شاحْنِة | kamyon | lorry | شاحنة | 🚚
+بَنْزِين | benzin | petrol | بنزين | ⛽
+مازُوت | mazot | diesel | ديزل | ⛽
+سَفَر | yolculuk | travel, trip | سفر | 🧳
+شَنْطَة | çanta, bavul | bag, suitcase | حقيبة | 🧳
+تِذْكَرَة | bilet | ticket | تذكرة | 🎫
+جَواز سَفَر | pasaport | passport | جواز سفر | 🛂
+هَوِيِّة | kimlik | ID card | هوية | 🪪
+فِيزَا | vize | visa | تأشيرة | 🛂
+أُجْرَة | ücret (yol) | fare | أجرة | 💵
+@sev A2
+شُوفِير | şoför | driver | سائق | 🧑‍✈️
+نَزِّلْنِي هَون | beni burada indir | drop me here | أنزلني هنا | 🛑
+عَلى جَنْب | kenarda (dur) | at the side (stop) | على الجانب | 🛑
+زَحْمِة | trafik sıkışıklığı, kalabalık | traffic jam, crowd | ازدحام | 🚦
+حادِث | kaza | accident | حادث | 💥
+دُولاب | lastik, teker | tyre, wheel | إطار | 🛞
+مُوقَف | park yeri | parking spot | موقف | 🅿️
+رُخْصَة | ehliyet; ruhsat | licence | رخصة | 🪪
+رِحْلِة | sefer; gezi | flight; trip | رحلة | 🧭
+وُصُول | varış | arrival | وصول | 🛬
+مُغادَرَة | kalkış | departure | مغادرة | 🛫
+@kat carsi | Çarşı, alışveriş ve para | Shopping & money | التسوّق والمال | 🛒
+@sev A1
+مَصاري | para | money | نقود | 💵
+لِيرَة | lira | lira, pound | ليرة | 💵
+دُولار | dolar | dollar | دولار | 💲
+فْراطَة | bozuk para | small change | فكّة | 🪙
+حْساب | hesap | bill, account | حساب | 🧾
+سِعِر | fiyat | price | سعر | 🏷️
+غالِي | pahalı | expensive | غالٍ | 💸
+رَخِيص | ucuz | cheap | رخيص | 🪙
+بِقَدَّيْش | kaça? | how much (is it)? | بكم | 🏷️
+قَدَّيْش حَقُّو | bunun fiyatı ne? | how much is it? | كم ثمنه | 🏷️
+كِيلُو | kilo | kilo | كيلو | ⚖️
+نُصّ كِيلُو | yarım kilo | half a kilo | نصف كيلو | ⚖️
+وَقِيِّة | yüz gram civarı (okka) | about 200 grams (oqiyya) | أوقية | ⚖️ | Eski ölçü, çarşıda hâlâ kullanılır
+حَبِّة | tane | piece | حبّة | 🔢
+اشْتَرَى | satın aldı | bought | اشترى | 🛍️
+باع | sattı | sold | باع | 🏷️
+دَفَع | ödedi | paid | دفع | 💳
+@sev A2
+خَصِم | indirim | discount | خصم | 🏷️
+عَرْض | kampanya | offer | عرض | 🎁
+فاتُورَة | fatura | invoice, bill | فاتورة | 🧾
+وَصِل | makbuz | receipt | إيصال | 🧾
+دَيْن | borç | debt | دين | 📉
+عَ الحْساب | veresiye | on credit | بالدَّين | 📒
+مُفاصَلَة | pazarlık | bargaining | مساومة | 🤝
+بِتْنَزِّل شْوَي | biraz indirir misin? | can you lower it a bit? | هل تخفض قليلًا | 🤝
+آخِر سِعِر | son fiyat | final price | آخر سعر | 🏷️
+مَقاس | beden, ölçü | size | مقاس | 📏
+تَبْدِيل | değiştirme | exchange | تبديل | 🔄
+صَرّاف | döviz bürosu | money changer | صرّاف | 💱
+تَحْوِيل | havale | transfer | تحويل | 💸
+راتِب | maaş | salary | راتب | 💰
+مَعاش | maaş; emekli maaşı | salary; pension | معاش | 💰
+@kat giysi | Giyim | Clothing | الملابس | 👕
+@sev A1
+تْياب | elbiseler, kıyafet | clothes | ملابس | 👕
+قَمِيص | gömlek | shirt | قميص | 👔
+كَنْزِة | kazak | jumper | كنزة | 🧶
+بَنْطَرُون | pantolon | trousers | بنطال | 👖
+فُسْتان | elbise (kadın) | dress | فستان | 👗
+تَنُّورَة | etek | skirt | تنورة | 👗
+جاكِيت | ceket | jacket | سترة | 🧥
+كَبُّوت | palto | coat | معطف | 🧥
+صُبّاط | ayakkabı | shoes | حذاء | 👞 | | şam: صبّاط; halep: كندرة
+كُنْدَرَة | ayakkabı | shoes | حذاء | 👞 | Türkçe "kundura"dan; Halep ve İdlib'de yaygın
+شْحاطَة | terlik | slippers | خف | 🩴
+كَلْسات | çorap | socks | جوارب | 🧦
+طاقِيِّة | takke, şapka | cap | طاقية | 🧢
+بُرْنَيْطَة | şapka | hat | قبعة | 👒
+شال | şal | shawl | شال | 🧣
+حِجاب | başörtüsü | headscarf | حجاب | 🧕
+مَنْطَرُون | pantolon | trousers | بنطال | 👖 | Halep ağzında بنطرون yerine
+كِمّ | kol (giysi) | sleeve | كمّ | 👕
+جِيبِة | cep | pocket | جيب | 👖
+زِرّ | düğme | button | زرّ | 🔘
+@sev A2
+قِماش | kumaş | fabric | قماش | 🧵
+قُطِن | pamuk | cotton | قطن | ☁️
+صُوف | yün | wool | صوف | 🐑
+جِلْد | deri | leather | جلد | 👜
+ضَيِّق | dar | tight | ضيّق | 📏
+واسِع | bol, geniş | loose, wide | واسع | 📏
+مَقاس | beden | size | مقاس | 📏
+@kat doga | Doğa ve hava | Nature & weather | الطبيعة والطقس | 🌿
+@sev A1
+طَقِس | hava durumu | weather | طقس | 🌤️
+جَوّ | hava | weather, atmosphere | جوّ | 🌤️
+شَمِس | güneş | sun | شمس | ☀️
+قَمَر | ay | moon | قمر | 🌙
+نِجْمِة | yıldız | star | نجمة | ⭐
+سَما | gök | sky | سماء | 🌌
+غَيْم | bulut | clouds | غيم | ☁️
+مَطَر | yağmur | rain | مطر | 🌧️
+عَم تِشْتِي | yağmur yağıyor | it is raining | إنها تمطر | 🌧️
+تَلِج | kar | snow | ثلج | ❄️
+هَوا | rüzgâr; hava | wind; air | هواء | 🌬️
+شُوب | sıcak (hava) | heat, hot | حرّ | 🥵
+بَرْد | soğuk | cold | برد | 🥶
+دافِي | ılık | warm | دافئ | 🌤️
+رُطُوبِة | nem | humidity | رطوبة | 💦
+عاصْفِة | fırtına | storm | عاصفة | ⛈️
+بَرِق | şimşek | lightning | برق | ⚡
+رَعِد | gök gürültüsü | thunder | رعد | 🌩️
+غُبار | toz | dust | غبار | 🌫️
+ضَباب | sis | fog | ضباب | 🌫️
+جَبَل | dağ | mountain | جبل | ⛰️
+تَلّ | tepe | hill | تلّ | ⛰️
+وادِي | vadi | valley | وادٍ | 🏞️
+نَهِر | nehir | river | نهر | 🏞️
+بَحِر | deniz | sea | بحر | 🌊
+بْحَيْرَة | göl | lake | بحيرة | 🏞️
+بِير | kuyu | well | بئر | 🕳️
+نَبْعَة | pınar | spring (water) | نبع | 💧
+صَحْرا | çöl | desert | صحراء | 🏜️
+شَجَرَة | ağaç | tree | شجرة | 🌳
+شَجَر | ağaçlar | trees | شجر | 🌳
+وَرْدِة | gül, çiçek | rose, flower | وردة | 🌹
+زَهْرَة | çiçek | flower | زهرة | 🌼
+عُشْب | ot | grass | عشب | 🌱
+حَجَر | taş | stone | حجر | 🪨
+تُراب | toprak | soil, earth | تراب | 🟫
+رَمِل | kum | sand | رمل | 🏖️
+نار | ateş | fire | نار | 🔥
+@sev A2
+أَرْض | arazi, tarla | land | أرض | 🌾
+كَرِم | bağ | vineyard | كرم | 🍇
+كَرِم زَيْتُون | zeytinlik | olive grove | بستان زيتون | 🫒 | İdlib'de çok yaygın
+بُسْتان | bahçe (meyve) | orchard | بستان | 🍑
+حَقِل | tarla | field | حقل | 🌾
+قَمِح | buğday | wheat | قمح | 🌾
+شَعِير | arpa | barley | شعير | 🌾
+قُطِن | pamuk | cotton | قطن | ☁️
+مَوْسِم | mevsim, hasat dönemi | season, harvest | موسم | 🧺
+قِطاف | hasat (meyve, zeytin) | picking, harvest | قطاف | 🧺
+مَعْصَرَة | zeytinyağı fabrikası, mengene | olive press | معصرة | 🫒
+حَصاد | hasat (tahıl) | harvest | حصاد | 🌾
+سَقِي | sulama | irrigation | سقي | 💧
+@kat hayvan | Hayvanlar | Animals | الحيوانات | 🐾
+@sev A1
+حَيَوان | hayvan | animal | حيوان | 🐾
+كَلِب | köpek | dog | كلب | 🐕
+بِسِّة | kedi | cat | قطة | 🐈 | | şam: بسّة; halep: بسّة / قطّة
+قُطّة | kedi | cat | قطة | 🐈
+حْصان | at | horse | حصان | 🐎
+حْمار | eşek | donkey | حمار | 🫏
+بَقَرَة | inek | cow | بقرة | 🐄
+عِجِل | buzağı | calf | عجل | 🐂
+غَنَم | koyunlar | sheep | غنم | 🐑
+خارُوف | kuzu | lamb | خروف | 🐑
+مَعْزِة | keçi | goat | ماعز | 🐐
+جَمَل | deve | camel | جمل | 🐪
+جاجِة | tavuk | hen | دجاجة | 🐔
+دِيك | horoz | rooster | ديك | 🐓
+عَصْفُور | serçe, kuş | sparrow, bird | عصفور | 🐦
+طَيْر | kuş | bird | طير | 🐦
+حَمامِة | güvercin | pigeon | حمامة | 🕊️
+سَمَكِة | balık | a fish | سمكة | 🐟
+فار | fare | mouse | فأر | 🐭
+حَيِّة | yılan | snake | حيّة | 🐍
+عَقْرَب | akrep | scorpion | عقرب | 🦂
+دَبّانِة | sinek | fly | ذبابة | 🪰
+نامُوسِة | sivrisinek | mosquito | بعوضة | 🦟
+نَحْلِة | arı | bee | نحلة | 🐝
+نَمْلِة | karınca | ant | نملة | 🐜
+فَراشِة | kelebek | butterfly | فراشة | 🦋
+أَسَد | aslan | lion | أسد | 🦁
+دِيب | kurt | wolf | ذئب | 🐺
+تَعْلَب | tilki | fox | ثعلب | 🦊
+دُبّ | ayı | bear | دبّ | 🐻
+أَرْنَب | tavşan | rabbit | أرنب | 🐇
+سِلْحْفايِة | kaplumbağa | tortoise | سلحفاة | 🐢
+@sev A2
+قَطِيع | sürü | herd, flock | قطيع | 🐑
+زَريبِة | ağıl | pen, fold | حظيرة | 🛖
+عَلَف | yem | fodder | علف | 🌾
+بِيطَرِي | veteriner | vet | بيطري | 🩺

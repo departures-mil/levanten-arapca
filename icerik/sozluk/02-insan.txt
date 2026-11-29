@@ -1,0 +1,276 @@
+@kat aile | Aile ve akrabalar | Family & relatives | العائلة والأقارب | 👨‍👩‍👧
+@sev A1
+عَيْلِة | aile | family | عائلة | 👨‍👩‍👧
+بَيّ | baba | father | أب | 👨 | | şam: بيّ / بابا
+بابا | baba | dad | أب | 👨
+إِمّ | anne | mother | أم | 👩
+ماما | anne | mum | أم | 👩
+أَبُويّ | babam | my father | أبي | 👨 | Saygılı kullanım
+إِمِّي | annem | my mother | أمي | 👩
+أَخ | erkek kardeş | brother | أخ | 👦
+خَيّ | erkek kardeş | brother | أخ | 👦 | Günlük konuşmada أخ yerine sık
+أُخْت | kız kardeş | sister | أخت | 👧
+إِخْت | kız kardeş | sister | أخت | 👧
+خَيِّي | kardeşim (erkek) | my brother | أخي | 👦
+إِخْتِي | kız kardeşim | my sister | أختي | 👧
+إِبِن | oğul | son | ابن | 👦
+إِبْنِي | oğlum | my son | ابني | 👦
+بِنْت | kız; kız evlat | girl; daughter | بنت | 👧
+بِنْتِي | kızım | my daughter | ابنتي | 👧
+وْلاد | çocuklar | children | أولاد | 🧒
+وَلَد | oğlan, çocuk | boy, child | ولد | 🧒
+زَوْج | koca, eş | husband | زوج | 💍
+جُوز | koca | husband | زوج | 💍
+مَرَة | kadın; eş (karı) | woman; wife | زوجة | 💍
+زَوْجِة | eş, karı | wife | زوجة | 💍
+جَدّ | dede | grandfather | جدّ | 👴
+سِيدِي | dedem | my grandfather | جدّي | 👴 | Halep ve İdlib'de dede için سيدي / جدّي
+جِدِّة | nine, babaanne | grandmother | جدّة | 👵
+سِتِّي | ninem | my grandmother | جدّتي | 👵
+حَفِيد | torun (erkek) | grandson | حفيد | 🧒
+حَفِيدِة | torun (kız) | granddaughter | حفيدة | 👧
+عَمّ | amca | paternal uncle | عمّ | 👨
+عَمِّة | hala | paternal aunt | عمّة | 👩
+خال | dayı | maternal uncle | خال | 👨
+خالِة | teyze | maternal aunt | خالة | 👩
+إِبْن عَمّ | amca oğlu | cousin (paternal uncle's son) | ابن العمّ | 🧑
+بِنْت عَمّ | amca kızı | cousin (paternal uncle's daughter) | ابنة العمّ | 👩
+إِبْن خال | dayı oğlu | cousin (maternal uncle's son) | ابن الخال | 🧑
+صِهِر | damat; kayınbirader | son-in-law; brother-in-law | صهر | 🤵
+كِنِّة | gelin | daughter-in-law | كنّة | 👰
+حَما | kayınpeder | father-in-law | حمو | 👴
+حَماة | kayınvalide | mother-in-law | حماة | 👵
+عَرِيس | damat | groom | عريس | 🤵
+عَرُوس | gelin | bride | عروس | 👰
+خْطِيب | nişanlı (erkek) | fiancé | خطيب | 💍
+خْطِيبِة | nişanlı (kız) | fiancée | خطيبة | 💍
+أَرْمَلِة | dul kadın | widow | أرملة | 🖤
+يَتِيم | yetim | orphan | يتيم | 🤍
+تُوم | ikiz | twin | توأم | 👯
+قَرايِب | akrabalar | relatives | أقارب | 👪
+أَهِل | aile, ebeveyn | family, parents | أهل | 👪
+أَهْلِي | ailem | my family | أهلي | 👪
+بَيْت عَمِّي | amcamgil | my uncle's family/house | بيت عمّي | 🏠
+
+@kat insan | İnsanlar ve meslekler | People & jobs | الناس والمهن | 🧑‍💼
+@sev A1
+زَلْمِة | adam | man | رجل | 👨
+رِجّال | adam | man | رجل | 👨
+رْجال | adamlar | men | رجال | 👥
+مَرَة | kadın | woman | امرأة | 👩
+نِسْوان | kadınlar | women | نساء | 👥
+وَلَد زْغِير | küçük çocuk | small child | طفل صغير | 🧒
+بَيْبِي | bebek | baby | رضيع | 👶
+شَبّ | genç (erkek) | young man | شابّ | 🧑
+صَبِيِّة | genç kız | young woman | فتاة | 👩
+خِتْيار | yaşlı adam | old man | عجوز | 👴
+خِتْيارَة | yaşlı kadın | old woman | عجوز | 👵
+صاحِب | arkadaş | friend | صديق | 🤝
+رْفِيق | arkadaş, yoldaş | friend, companion | رفيق | 🤝
+صَدِيق | arkadaş | friend | صديق | 🤝
+جار | komşu | neighbour | جار | 🏘️
+جِيران | komşular | neighbours | جيران | 🏘️
+ضَيْف | misafir | guest | ضيف | 🧳
+ناس | insanlar | people | ناس | 👥
+@sev A2
+أُسْتاذ | öğretmen, hoca | teacher | أستاذ | 👨‍🏫
+مْعَلِّمِة | öğretmen (kadın) | teacher (f) | معلّمة | 👩‍🏫
+طالِب | öğrenci | student | طالب | 🧑‍🎓
+طالْبِة | öğrenci (kız) | student (f) | طالبة | 👩‍🎓
+دَكْتُور | doktor | doctor | طبيب | 🧑‍⚕️
+مْمَرِّض | hemşire (erkek) | nurse (m) | ممرّض | 🧑‍⚕️
+مْمَرّْضَة | hemşire | nurse (f) | ممرّضة | 👩‍⚕️
+صَيْدَلانِي | eczacı | pharmacist | صيدلاني | 💊
+مْهَنْدِس | mühendis | engineer | مهندس | 👷
+مُحامِي | avukat | lawyer | محامٍ | ⚖️
+فَلّاح | çiftçi | farmer | فلّاح | 👨‍🌾
+بَيّاع | satıcı | seller | بائع | 🛒
+خُضَرْجِي | manav | greengrocer | بائع خضار | 🥬
+لَحّام | kasap | butcher | لحّام | 🥩
+فَرّان | fırıncı | baker | خبّاز | 🥖
+حَلّاق | berber | barber | حلّاق | 💈
+خَيّاط | terzi | tailor | خيّاط | 🧵
+نَجّار | marangoz | carpenter | نجّار | 🪚
+حَدّاد | demirci | blacksmith | حدّاد | ⚒️
+مِيكانِيكِي | tamirci | mechanic | ميكانيكي | 🔧
+كَهْرَبْجِي | elektrikçi | electrician | كهربائي | 💡
+سَمْكَرِي | tesisatçı | plumber | سبّاك | 🔧
+شُوفِير | şoför | driver | سائق | 🚗
+سايِق | şoför | driver | سائق | 🚗
+شُرْطِي | polis | police officer | شرطي | 👮
+عَسْكَرِي | asker | soldier | عسكري | 🪖
+مُوَظَّف | memur, çalışan | employee, official | موظّف | 🧑‍💼
+مُدِير | müdür | manager, director | مدير | 🧑‍💼
+تاجِر | tüccar | merchant | تاجر | 💼
+طَبّاخ | aşçı | cook | طبّاخ | 🧑‍🍳
+راعِي | çoban | shepherd | راعٍ | 🐑
+عامِل | işçi | worker | عامل | 👷
+صَحَفِي | gazeteci | journalist | صحفي | 📰
+مُتَرْجِم | tercüman | translator | مترجم | 🗣️
+طَيّار | pilot | pilot | طيّار | ✈️
+شَيْخ | şeyh; imam; ihtiyar | sheikh; elder | شيخ | 🧔
+إِمام | imam | imam | إمام | 🕌
+مُخْتار | muhtar | village headman | مختار | 🏘️
+جَزّار | kasap | butcher | جزّار | 🔪
+
+@kat beden | Beden | Body | الجسم | 🧍
+@sev A1
+جِسِم | beden | body | جسم | 🧍
+راس | baş | head | رأس | 🗣️
+شَعِر | saç | hair | شعر | 💇
+وِجّ | yüz | face | وجه | 🙂
+عَيْن | göz | eye | عين | 👁️
+عْيُون | gözler | eyes | عيون | 👀
+أَنِف | burun | nose | أنف | 👃
+تِمّ | ağız | mouth | فم | 👄
+سِنّ | diş | tooth | سنّ | 🦷
+سْنان | dişler | teeth | أسنان | 🦷
+لْسان | dil | tongue | لسان | 👅
+دَيْنِة | kulak | ear | أذن | 👂 | | şam: إدْن; halep: دَينة
+إِدِن | kulak | ear | أذن | 👂
+رَقْبِة | boyun | neck | رقبة | 🦒
+كِتِف | omuz | shoulder | كتف | 💪
+إِيد | el, kol | hand, arm | يد | ✋
+إِيدَيْن | eller | hands | يدان | 🙌
+إِصْبَع | parmak | finger | إصبع | ☝️
+ضَهِر | sırt | back | ظهر | 🔙
+بَطِن | karın | belly | بطن | 🫃
+صِدِر | göğüs | chest | صدر | 🫁
+قَلْب | kalp | heart | قلب | ❤️
+إِجِر | ayak, bacak | foot, leg | رجل | 🦵
+إِجْرَين | ayaklar | feet, legs | رجلان | 🦶
+رُكْبِة | diz | knee | ركبة | 🦵
+دَقِن | çene; sakal | chin; beard | ذقن | 🧔
+شْوارِب | bıyık | moustache | شارب | 🥸
+حَواجِب | kaşlar | eyebrows | حواجب | 🤨
+جِلْد | deri | skin | جلد | 🖐️
+دَمّ | kan | blood | دم | 🩸
+عَضْم | kemik | bone | عظم | 🦴
+@sev A2
+مِعْدِة | mide | stomach | معدة | 🫃
+كَبِد | karaciğer | liver | كبد | 🫀
+كِلْيِة | böbrek | kidney | كلية | 🫘
+رِيَة | akciğer | lung | رئة | 🫁
+مُخّ | beyin | brain | دماغ | 🧠
+خِدّ | yanak | cheek | خدّ | 😊
+شَفِّة | dudak | lip | شفة | 👄
+ضِفِر | tırnak | nail | ظفر | 💅
+كَفّ | avuç içi | palm | كفّ | 🤲
+كُوع | dirsek | elbow | مرفق | 💪
+كاحِل | ayak bileği | ankle | كاحل | 🦶
+خَصِر | bel | waist | خصر | 📏
+
+@kat saglik | Sağlık | Health | الصحة | 🩺
+@sev A2
+مَرِيض | hasta | sick, patient | مريض | 🤒
+مَرَض | hastalık | illness | مرض | 🦠
+وَجَع | ağrı | pain | ألم | 🤕
+بْيُوجَعْنِي راسِي | başım ağrıyor | my head hurts | يؤلمني رأسي | 🤕
+راسِي عَم يُوجَعْنِي | başım ağrıyor | I have a headache | رأسي يؤلمني | 🤕
+سُخُونِة | ateş | fever | حمّى | 🤒
+رَشْح | nezle | cold (illness) | زكام | 🤧
+كَحَّة | öksürük | cough | سعال | 😷
+دْوا | ilaç | medicine | دواء | 💊
+حَبِّة | hap | pill | حبّة | 💊
+إِبْرِة | iğne | injection | إبرة | 💉
+مُسْتَشْفى | hastane | hospital | مستشفى | 🏥
+عِيادِة | muayenehane | clinic | عيادة | 🩺
+صَيْدَلِيِّة | eczane | pharmacy | صيدلية | 💊
+إِسْعاف | ambulans | ambulance | إسعاف | 🚑
+جَرِح | yara | wound | جرح | 🩹
+كَسِر | kırık | fracture | كسر | 🦴
+حَساسِيِّة | alerji | allergy | حساسية | 🤧
+سُكَّرِي | şeker hastalığı | diabetes | السكّري | 🩸
+ضَغِط | tansiyon | blood pressure | ضغط الدم | 🩺
+تَحْلِيل | tahlil | (lab) test | تحليل | 🧪
+صُورَة | röntgen; fotoğraf | x-ray; photo | صورة | 🩻
+وَصْفِة | reçete | prescription | وصفة | 📝
+تَعْبان | yorgun; hasta | tired; unwell | متعب | 😩
+دايِخ | başı dönen | dizzy | دائخ | 😵
+مْلَخْبَط | midesi bozuk; karışık | upset (stomach); confused | مضطرب | 🤢
+صَحَّة | sağlık | health | صحة | 💪
+سَلِيم | sağlıklı, sağ salim | healthy, safe | سليم | ✅
+@sev B1
+عَمَلِيِّة | ameliyat | operation, surgery | عملية | 🏥
+تَخْدِير | narkoz | anaesthesia | تخدير | 💉
+فَحِص | muayene | examination | فحص | 🩺
+مُعايَنِة | muayene | check-up | معاينة | 🩺
+حَمِل | hamilelik | pregnancy | حمل | 🤰
+وِلادِة | doğum | birth | ولادة | 👶
+لِقاح | aşı | vaccine | لقاح | 💉
+عَدْوَى | bulaşma, enfeksiyon | infection | عدوى | 🦠
+التِهاب | iltihap | inflammation | التهاب | 🔥
+نَزْلِة بَرْد | soğuk algınlığı | a cold | نزلة برد | 🤧
+إِسْهال | ishal | diarrhoea | إسهال | 🚽
+إِمْساك | kabızlık | constipation | إمساك | 🚽
+غَتَيان | mide bulantısı | nausea | غثيان | 🤢
+ضِيق نَفَس | nefes darlığı | shortness of breath | ضيق تنفّس | 😮‍💨
+@kat duygu | Duygular ve kişilik | Feelings & character | المشاعر والطباع | 😊
+@sev A1
+مَبْسُوط | mutlu, memnun | happy, pleased | سعيد | 😊
+مَبْسُوطَة | mutlu (kadın) | happy (f) | سعيدة | 😊
+زَعْلان | üzgün, kırgın | sad, upset | حزين | 😞
+زَعْلانِة | üzgün (kadın) | sad (f) | حزينة | 😞
+فَرْحان | sevinçli | glad, joyful | فرحان | 😄
+خايِف | korkmuş | afraid | خائف | 😨
+تَعْبان | yorgun | tired | متعب | 😩
+جُوعان | aç | hungry | جائع | 🍽️
+عَطْشان | susamış | thirsty | عطشان | 💧
+نَعْسان | uykulu | sleepy | نعسان | 😴
+بَردان | üşümüş | cold (feeling) | بردان | 🥶
+شَوْبان | terlemiş, sıcaklamış | hot (feeling) | حرّان | 🥵
+مَشْغُول | meşgul | busy | مشغول | 📋
+فاضِي | boş, müsait | free, available | فارغ | 🆓
+مِسْتَعْجِل | acelesi olan | in a hurry | مستعجل | 🏃
+مَعَصَّب | sinirli | angry | غاضب | 😠
+عَصَبِي | asabi | short-tempered | عصبي | 😤
+مِتْضايِق | sıkılmış, rahatsız | annoyed, uncomfortable | متضايق | 😣
+زْهْقان | canı sıkılmış | bored | ملول | 🥱
+مِشْتاق | özlemiş | missing (someone) | مشتاق | 🥺
+مِشْتاقْلَك | seni özledim | I miss you | اشتقت إليك | 🥺
+بْحِبَّك | seni seviyorum | I love you | أحبّك | ❤️
+مِتْفائِل | iyimser | optimistic | متفائل | 🌈
+مُتَشائِم | kötümser | pessimistic | متشائم | 🌧️
+@sev A2
+مِسْتَحِي | utangaç, mahcup | shy, embarrassed | خجول | 😳
+خَجْلان | utanmış | ashamed | خجلان | 😳
+مِتْوَتِّر | gergin | stressed, tense | متوتر | 😬
+مِرْتاح | rahat | relaxed, comfortable | مرتاح | 😌
+مِسْتَغْرِب | şaşkın | surprised | متعجّب | 😮
+مِنْدِهِش | hayret etmiş | amazed | مندهش | 😲
+قَلْقان | endişeli | worried | قلق | 😟
+حَزِين | hüzünlü | sorrowful | حزين | 😢
+كَرِيم | cömert | generous | كريم | 🎁
+بَخِيل | cimri | stingy | بخيل | 💰
+شاطِر | çalışkan, becerikli | clever, skilful | ماهر | 🌟
+كَسْلان | tembel | lazy | كسلان | 🦥
+ذَكِي | zeki | intelligent | ذكيّ | 🧠
+غَبِي | aptal | stupid | غبيّ | 🤪
+مُؤَدَّب | terbiyeli | polite | مؤدّب | 🎩
+قَلِيل أَدَب | terbiyesiz | rude | قليل الأدب | 🙄
+صادِق | dürüst | honest | صادق | 🤝
+كَذّاب | yalancı | liar | كذّاب | 🤥
+طَيِّب | iyi kalpli; lezzetli | kind; tasty | طيّب | 💛
+حِلُو | güzel, tatlı | nice, sweet, pretty | حلو | 😍
+حِلْوِة | güzel (dişil) | pretty (f) | حلوة | 😍
+بَشِع | çirkin | ugly | قبيح | 😖
+مَهْضُوم | şirin, sevimli | cute, likeable | لطيف | 🥰
+تْقِيل دَمّ | sevimsiz | unpleasant (lit. heavy-blooded) | ثقيل الظلّ | 😒
+خَفِيف دَمّ | esprili, sevimli | witty, charming | خفيف الظلّ | 😄
+عَنِيد | inatçı | stubborn | عنيد | 🐐
+صَبُور | sabırlı | patient | صبور | ⏳
+شُجاع | cesur | brave | شجاع | 🦁
+جَبان | korkak | coward | جبان | 🐔
+مَغْرُور | kibirli | arrogant | مغرور | 😏
+مُتَواضِع | alçakgönüllü | humble | متواضع | 🙇
+@sev B1
+غَيْرَة | kıskançlık | jealousy | غيرة | 😒
+حَسَد | haset | envy | حسد | 🧿
+نَدَم | pişmanlık | regret | ندم | 😔
+أَمَل | umut | hope | أمل | 🌅
+يَأْس | umutsuzluk | despair | يأس | 🌑
+حَنِين | özlem, hasret | longing, nostalgia | حنين | 🕰️
+غُرْبِة | gurbet | being away from home | غربة | 🧳
+كَرامِة | onur, haysiyet | dignity | كرامة | 👑
+وَفا | vefa | loyalty | وفاء | 🤝
+خِيانِة | ihanet | betrayal | خيانة | 🗡️

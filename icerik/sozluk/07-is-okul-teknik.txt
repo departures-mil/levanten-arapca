@@ -1,0 +1,166 @@
+@kat okul | Okul ve eğitim | School & education | المدرسة والتعليم | 🏫
+@sev A1
+صَفّ | sınıf | class, grade | صفّ | 🏫
+دَرِس | ders | lesson | درس | 📘
+كْتاب | kitap | book | كتاب | 📕
+كُتُب | kitaplar | books | كتب | 📚
+دَفْتَر | defter | notebook | دفتر | 📓
+قَلَم | kalem | pen | قلم | 🖊️
+قَلَم رْصاص | kurşun kalem | pencil | قلم رصاص | ✏️
+مَسّاحَة | silgi | eraser | ممحاة | 🧽
+وَرْقَة | kâğıt | paper, sheet | ورقة | 📄
+لُوح | tahta | board | لوح | 🧑‍🏫
+شَنْطَة | okul çantası | school bag | حقيبة | 🎒
+فَحِص | sınav | exam | امتحان | 📝
+امْتِحان | sınav | exam | امتحان | 📝
+عَلامِة | not, puan; işaret | grade; mark | علامة | 💯
+سُؤال | soru | question | سؤال | ❓
+جَواب | cevap | answer | جواب | 💬
+وَظِيفِة | ödev; görev | homework; job | وظيفة | 📝
+كَلِمِة | kelime | word | كلمة | 🔤
+جِمْلِة | cümle | sentence | جملة | 💬
+حَرْف | harf | letter | حرف | 🔠
+لُغَة | dil | language | لغة | 🗣️
+@sev A2
+مُدِير المَدْرَسِة | okul müdürü | headteacher | مدير المدرسة | 🧑‍💼
+فُرْصَة | teneffüs; fırsat | break; chance | استراحة | 🔔
+دَوام | mesai; okul saati | working/school hours | دوام | ⏰
+شَهادِة | diploma | certificate | شهادة | 📜
+بَكالُورْيا | lise bitirme sınavı | baccalaureate | البكالوريا | 🎓
+كُلِّيِّة | fakülte | faculty | كلية | 🎓
+تَخَصُّص | bölüm, uzmanlık | major, speciality | تخصّص | 🎓
+مَنْحَة | burs | scholarship | منحة | 💰
+مَكْتَبِة | kütüphane; kırtasiye | library; bookshop | مكتبة | 📚
+قامُوس | sözlük | dictionary | قاموس | 📖
+تَرْجَمِة | çeviri | translation | ترجمة | 🗣️
+قَواعِد | dilbilgisi | grammar | قواعد | 📐
+لَفْظ | telaffuz | pronunciation | لفظ | 🗣️
+لَهْجِة | lehçe, ağız | dialect | لهجة | 🗺️
+فُصْحَى | fasih Arapça | Standard Arabic | الفصحى | 📜
+عامِّيِّة | konuşma dili | colloquial | العامية | 💬
+@kat is | İş ve ofis | Work & office | العمل والمكتب | 💼
+@sev A2
+شُغُل | iş | work, job | عمل | 💼
+شِرْكِة | şirket | company | شركة | 🏢
+مَكْتَب | ofis, büro; masa | office; desk | مكتب | 🗄️
+مُوَظَّف | memur | employee | موظّف | 🧑‍💼
+زْمِيل | iş arkadaşı | colleague | زميل | 🤝
+مُدِير | müdür | manager | مدير | 🧑‍💼
+اجْتِماع | toplantı | meeting | اجتماع | 👥
+مَشْرُوع | proje | project | مشروع | 📊
+عَقِد | sözleşme | contract | عقد | 📃
+مُقابْلِة | mülakat | interview | مقابلة | 🎙️
+إِجازِة | izin | leave, holiday | إجازة | 🏖️
+اسْتِقالِة | istifa | resignation | استقالة | 📤
+تَرْقِيِة | terfi | promotion | ترقية | 📈
+خِبْرَة | deneyim | experience | خبرة | 🧠
+سِيرَة ذاتِيِّة | özgeçmiş | CV | سيرة ذاتية | 📄
+ساعات إِضافِيِّة | fazla mesai | overtime | ساعات إضافية | ⏰
+مَعْمَل | fabrika, atölye | factory, workshop | مصنع | 🏭
+وَرْشِة | atölye | workshop | ورشة | 🛠️
+@sev B1
+رَئِيس قِسِم | bölüm şefi | head of department | رئيس قسم | 🧑‍💼
+قِسِم | bölüm | department | قسم | 🗂️
+تَقْرِير | rapor | report | تقرير | 📑
+مِلَفّ | dosya | file | ملفّ | 📁
+أَرْشِيف | arşiv | archive | أرشيف | 🗃️
+تَوْقِيع | imza | signature | توقيع | ✍️
+خِتِم | mühür | stamp | ختم | 🔏
+مُعامَلِة | evrak işlemi | paperwork, transaction | معاملة | 📄
+طَلَب | dilekçe; talep | application; request | طلب | 📨
+مَوافَقَة | onay | approval | موافقة | ✅
+رَفْض | ret | refusal | رفض | ❌
+مُراجَعَة | başvuru, takip | follow-up visit | مراجعة | 🔁
+دُور | sıra | turn, queue | دور | 🧍‍🧍
+واسْطَة | torpil | connections, pull | واسطة | 🤝
+@kat teknik | Teknoloji | Technology | التكنولوجيا | 💻
+@sev A2
+كُمْبْيُوتَر | bilgisayar | computer | حاسوب | 💻
+لابْتُوب | dizüstü bilgisayar | laptop | حاسوب محمول | 💻
+شاشِة | ekran | screen | شاشة | 🖥️
+كِيبُورْد | klavye | keyboard | لوحة المفاتيح | ⌨️
+ماوْس | fare | mouse | فأرة | 🖱️
+إِنْتَرْنِت | internet | internet | إنترنت | 🌐
+نِت | internet | internet (net) | إنترنت | 🌐
+واي فاي | wifi | wifi | واي فاي | 📶
+شَبَكِة | ağ; çekim | network; signal | شبكة | 📶
+رَصِيد | kontör, bakiye | phone credit, balance | رصيد | 💳
+رِسالِة | mesaj | message | رسالة | ✉️
+صُورَة | fotoğraf | photo | صورة | 📷
+فِيدْيُو | video | video | فيديو | 🎥
+تَطْبِيق | uygulama | app | تطبيق | 📱
+كَلِمِة السِّرّ | şifre | password | كلمة المرور | 🔑
+حْساب | hesap | account | حساب | 👤
+@sev B1
+بَرْنامِج | program | program, software | برنامج | 🧩
+تَحْدِيث | güncelleme | update | تحديث | 🔄
+تَنْزِيل | indirme | download | تنزيل | ⬇️
+رَفِع | yükleme | upload | رفع | ⬆️
+نُسْخَة احْتِياطِيِّة | yedek | backup | نسخة احتياطية | 💾
+طابْعَة | yazıcı | printer | طابعة | 🖨️
+شَحِن | şarj | charging | شحن | 🔋
+سَمّاعات | kulaklık | headphones | سماعات | 🎧
+مِيكْرُوفُون | mikrofon | microphone | ميكروفون | 🎙️
+ذَكاء اصْطِناعِي | yapay zekâ | artificial intelligence | ذكاء اصطناعي | 🤖
+@kat havacilik | Havacılık ve teknik bakım | Aviation & maintenance | الطيران والصيانة الفنية | ✈️
+@sev B1
+طِيّارَة | uçak | aircraft | طائرة | ✈️
+طِيّارَة بِلا طَيّار | insansız hava aracı | unmanned aerial vehicle | طائرة بدون طيار | 🛸
+دْرُون | drone | drone | طائرة مسيّرة | 🛸
+مُسَيَّرَة | İHA (insansız) | drone (UAV) | مسيّرة | 🛸
+مُحَرِّك | motor | engine | محرّك | ⚙️
+مَرْوَحَة | pervane; vantilatör | propeller; fan | مروحة | 🌀
+جْناح | kanat | wing | جناح | 🪽
+ذَيْل | kuyruk | tail | ذيل | ✈️
+بَدَن | gövde | fuselage | جسم الطائرة | ✈️
+عَجَلات | iniş takımı tekerleri | landing gear wheels | عجلات الهبوط | 🛞
+مَدْرَج | pist | runway | مدرج | 🛬
+إِقْلاع | kalkış | take-off | إقلاع | 🛫
+هُبُوط | iniş | landing | هبوط | 🛬
+طَيَران | uçuş | flight, flying | طيران | ✈️
+صِيانِة | bakım | maintenance | صيانة | 🔧
+فَحِص | kontrol, muayene | inspection | فحص | 🔍
+قِطْعَة | parça | part | قطعة | 🔩
+قِطَع غِيار | yedek parça | spare parts | قطع غيار | 🔩
+بَطّارِيِّة | batarya | battery | بطارية | 🔋
+شاحِن | şarj cihazı | charger | شاحن | 🔌
+كَبْل | kablo | cable | كبل | 🔌
+بُرْغِي | vida | screw | برغي | 🔩
+عِزْقَة | somun | nut | صامولة | 🔩
+مِفَكّ | tornavida | screwdriver | مفك | 🪛
+مِفْتاح إِنْجْلِيزِي | İngiliz anahtarı | spanner | مفتاح إنجليزي | 🔧
+لِحام | lehim; kaynak | soldering; welding | لحام | 🔥
+عُطِل | arıza | fault | عطل | ⚠️
+تَصْلِيح | tamir | repair | تصليح | 🛠️
+تَبْدِيل | değiştirme | replacement | استبدال | 🔁
+مُوَلِّد | jeneratör | generator | مولّد | ⚡
+وَقُود | yakıt | fuel | وقود | ⛽
+زَيْت | yağ | oil | زيت | 🛢️
+حَساس | sensör | sensor | حسّاس | 📡
+كاميرا | kamera | camera | كاميرا | 📷
+جِهاز تَحَكُّم | kumanda | remote controller | جهاز تحكّم | 🎮
+إِشارَة | sinyal | signal | إشارة | 📶
+تَرَدُّد | frekans | frequency | تردّد | 📻
+هَوائِي | anten | antenna | هوائي | 📡
+بَرْمَجِة | programlama | programming | برمجة | 💻
+مُعايَرَة | kalibrasyon | calibration | معايرة | 🎯
+خَرِيطَة | harita | map | خريطة | 🗺️
+إِحْداثِيّات | koordinatlar | coordinates | إحداثيات | 📍
+ارْتِفاع | irtifa | altitude | ارتفاع | ⬆️
+سُرْعَة | hız | speed | سرعة | 💨
+اتِّجاه | yön | direction | اتجاه | 🧭
+مَسافِة | mesafe | distance | مسافة | 📏
+وَزِن | ağırlık | weight | وزن | ⚖️
+حُمُولِة | yük | payload | حمولة | 📦
+@sev B2
+اخْتِبار طَيَران | uçuş testi | flight test | اختبار طيران | 🧪
+سِجِلّ الصِّيانِة | bakım kaydı | maintenance log | سجل الصيانة | 📒
+قائِمِة التَّحَقُّق | kontrol listesi | checklist | قائمة التحقق | ✅
+ضَرَر | hasar | damage | ضرر | 💥
+مُحْتَرِق | yanmış | burnt | محترق | 🔥
+غَيْر صالِح لِلاسْتِعْمال | kullanılamaz | unserviceable | غير صالح للاستعمال | ⛔
+مَفْقُود | kayıp | missing, lost | مفقود | ❓
+تَقْرِير فَنِّي | teknik rapor | technical report | تقرير فني | 📑
+مُشْرِف | denetçi, sorumlu | supervisor | مشرف | 🧑‍💼
+اسْتِلام | teslim alma | receipt, handover | استلام | 📥
+تَسْلِيم | teslim etme | delivery, handover | تسليم | 📤

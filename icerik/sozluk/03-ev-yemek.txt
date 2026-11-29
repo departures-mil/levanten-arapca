@@ -1,0 +1,229 @@
+@kat ev | Ev ve eşyalar | House & home | البيت والأغراض | 🏠
+@sev A1
+بَيْت | ev | house, home | بيت | 🏠
+بْيُوت | evler | houses | بيوت | 🏘️
+أُوضَة | oda | room | غرفة | 🚪 | Türkçe "oda"dan
+أُوضِة النُّوم | yatak odası | bedroom | غرفة النوم | 🛏️
+أُوضِة القَعْدِة | oturma odası | living room | غرفة الجلوس | 🛋️
+صالُون | salon, misafir odası | living/guest room | صالون | 🛋️
+مَطْبَخ | mutfak | kitchen | مطبخ | 🍳
+حَمّام | banyo | bathroom | حمّام | 🛁
+تُواليت | tuvalet | toilet | مرحاض | 🚽
+بَيْت المَيّ | tuvalet | toilet | مرحاض | 🚽 | Eski ve kibar kullanım
+باب | kapı | door | باب | 🚪
+شِبّاك | pencere | window | نافذة | 🪟
+حِيط | duvar | wall | حائط | 🧱
+سَقْف | tavan | ceiling | سقف | 🏠
+أَرْض | yer, zemin | floor, ground | أرض | ⬛
+دَرَج | merdiven | stairs | درج | 🪜
+سَطِح | dam, teras | roof, flat roof | سطح | 🏠
+بَلْكُون | balkon | balcony | شرفة | 🌇
+حُوش | avlu | courtyard | فناء | 🌳
+جْنَيْنِة | bahçe | garden | حديقة | 🌷
+مِفْتاح | anahtar | key | مفتاح | 🔑
+كُرْسِي | sandalye | chair | كرسي | 🪑
+طاوْلِة | masa | table | طاولة | 🪑 | Türkçe "tavla/tabla" ile akraba
+تَخْت | yatak | bed | سرير | 🛏️
+فَرْشِة | şilte, döşek | mattress | فراش | 🛏️
+مَخَدِّة | yastık | pillow | وسادة | 🛏️
+حْرام | battaniye, yorgan | blanket | بطانية | 🛌
+كَنَبِة | kanepe | sofa | أريكة | 🛋️
+خْزانِة | dolap | wardrobe, cupboard | خزانة | 🗄️
+دْرُوج | çekmece | drawer | درج | 🗄️
+مِرايِة | ayna | mirror | مرآة | 🪞
+سَجّادِة | halı | carpet | سجّادة | 🧶
+بَرْداية | perde | curtain | ستارة | 🪟
+لَمْبِة | lamba, ampul | lamp, bulb | مصباح | 💡
+ضَوّ | ışık | light | ضوء | 💡
+كَهْرَبا | elektrik | electricity | كهرباء | ⚡
+مَيّ | su | water | ماء | 💧
+صُوبْيا | soba | stove (heater) | مدفأة | 🔥 | Türkçe "soba"dan
+مَدْفَأَة | ısıtıcı | heater | مدفأة | 🔥
+مُكَيِّف | klima | air conditioner | مكيّف | ❄️
+بَرّاد | buzdolabı | fridge | ثلاجة | 🧊
+غَسّالِة | çamaşır makinesi | washing machine | غسالة | 🫧
+غاز | ocak; gaz | stove; gas | غاز | 🔥
+فُرِن | fırın | oven; bakery | فرن | 🔥
+تِلْفِزْيُون | televizyon | television | تلفاز | 📺
+تِلِفُون | telefon | telephone | هاتف | ☎️
+مُوبايِل | cep telefonu | mobile phone | هاتف محمول | 📱
+شَحّان | şarj aleti | charger | شاحن | 🔌
+مِكْنِسِة | süpürge | broom; vacuum | مكنسة | 🧹
+زْبالِة | çöp | rubbish | قمامة | 🗑️
+سَطْل | kova | bucket | دلو | 🪣
+صابُون | sabun | soap | صابون | 🧼
+مَنْشَفِة | havlu | towel | منشفة | 🧻
+فِرْشايِة | fırça | brush | فرشاة | 🪥
+مُشْط | tarak | comb | مشط | 🪮
+@sev A2
+أَجار | kira | rent | إيجار | 🏠
+مُسْتَأْجِر | kiracı | tenant | مستأجر | 🧑
+صاحِب البَيْت | ev sahibi | landlord | مالك البيت | 🧑
+شَقّة | daire | flat, apartment | شقّة | 🏢
+بِناية | bina | building | بناية | 🏢
+طابِق | kat | floor (storey) | طابق | 🏢
+أَسانْسِير | asansör | lift | مصعد | 🛗
+جَرَس | zil | bell | جرس | 🔔
+حَنَفِيِّة | musluk | tap | صنبور | 🚰
+مَواسِير | borular | pipes | أنابيب | 🔧
+خَزّان | su deposu | water tank | خزّان | 🛢️
+مُولِّدِة | jeneratör | generator | مولّد | ⚡ | Suriye'de elektrik kesintisi nedeniyle çok kullanılır
+أَمْبِير | amper aboneliği | ampere subscription | اشتراك كهرباء | ⚡ | Mahalle jeneratöründen elektrik aboneliği
+بَطّارِيِّة | akü, pil | battery | بطارية | 🔋
+لِيدّات | led lambalar | LED lights | مصابيح ليد | 💡
+تَنْظِيف | temizlik | cleaning | تنظيف | 🧽
+غَسِيل | çamaşır | laundry | غسيل | 👕
+مَكْوايِة | ütü | iron | مكواة | 🧺
+@kat mutfak | Mutfak ve kaplar | Kitchen & utensils | المطبخ والأدوات | 🍳
+@sev A1
+صَحِن | tabak | plate | صحن | 🍽️
+كاسِة | bardak | glass | كأس | 🥛
+فِنْجان | fincan | cup | فنجان | ☕
+كُبّايِة | bardak | glass, mug | كوب | 🥛
+مَعْلَقَة | kaşık | spoon | ملعقة | 🥄
+شُوكِة | çatal | fork | شوكة | 🍴
+سِكِّينِة | bıçak | knife | سكّين | 🔪
+طَنْجَرَة | tencere | pot | قِدر | 🍲
+مِقْلايِة | tava | frying pan | مقلاة | 🍳
+إِبْرِيق | ibrik, çaydanlık | kettle, jug | إبريق | 🫖
+رِكْوِة | cezve | coffee pot | دلّة | ☕
+صِينِيِّة | tepsi | tray | صينية | 🍽️
+كِيس | poşet | bag | كيس | 🛍️
+عُلْبِة | kutu | box, tin | علبة | 📦
+قِنِّينِة | şişe | bottle | قارورة | 🍾
+@kat yemek | Yiyecek ve içecek | Food & drink | الطعام والشراب | 🍽️
+@sev A1
+أَكِل | yemek | food | طعام | 🍽️
+خُبْز | ekmek | bread | خبز | 🍞
+رَغِيف | ekmek (somun) | loaf | رغيف | 🫓
+مَيّ | su | water | ماء | 💧
+شاي | çay | tea | شاي | 🍵
+قَهْوِة | kahve | coffee | قهوة | ☕
+حَلِيب | süt | milk | حليب | 🥛
+لَبَن | yoğurt | yoghurt | لبن | 🥛
+لَبْنِة | süzme yoğurt (labne) | labneh | لبنة | 🧈
+جِبْنِة | peynir | cheese | جبن | 🧀
+بَيْض | yumurta | eggs | بيض | 🥚
+بَيْضَة | yumurta (tane) | an egg | بيضة | 🥚
+زِبْدِة | tereyağı | butter | زبدة | 🧈
+سَمْنِة | sade yağ | ghee | سمن | 🧈
+زَيْت | yağ (sıvı) | oil | زيت | 🫒
+زَيْت زَيْتُون | zeytinyağı | olive oil | زيت زيتون | 🫒
+زَيْتُون | zeytin | olives | زيتون | 🫒 | İdlib zeytini ve zeytinyağıyla meşhurdur
+مِلِح | tuz | salt | ملح | 🧂
+سُكَّر | şeker | sugar | سكّر | 🍬
+عَسَل | bal | honey | عسل | 🍯
+رِزّ | pirinç, pilav | rice | أرزّ | 🍚
+بُرْغُل | bulgur | bulgur | برغل | 🍚
+عَدَس | mercimek | lentils | عدس | 🍲
+حُمُّص | nohut; humus | chickpeas; hummus | حمّص | 🥙
+فُول | bakla | fava beans | فول | 🫘
+لَحْمِة | et | meat | لحم | 🥩
+دْجاج | tavuk | chicken | دجاج | 🍗
+سَمَك | balık | fish | سمك | 🐟
+شُورْبَة | çorba | soup | شوربة | 🥣
+سَلَطَة | salata | salad | سلطة | 🥗
+خُضْرَة | sebze | vegetables | خضار | 🥬
+فَواكِه | meyve | fruit | فواكه | 🍎
+تُفّاح | elma | apples | تفّاح | 🍎
+بُرْتُقان | portakal | oranges | برتقال | 🍊
+لَيْمُون | limon | lemon | ليمون | 🍋
+مُوز | muz | bananas | موز | 🍌
+عِنَب | üzüm | grapes | عنب | 🍇
+تِين | incir | figs | تين | 🫐
+بَطِّيخ | karpuz | watermelon | بطّيخ | 🍉
+مِشْمِش | kayısı | apricots | مشمش | 🍑
+كَرَز | kiraz | cherries | كرز | 🍒
+رُمّان | nar | pomegranate | رمّان | 🍎
+فَرِيز | çilek | strawberries | فراولة | 🍓
+خَوْخ | şeftali; erik | peach; plum | خوخ | 🍑
+بَنَدُورَة | domates | tomatoes | طماطم | 🍅
+خْيار | salatalık | cucumbers | خيار | 🥒
+بَصَل | soğan | onions | بصل | 🧅
+تُوم | sarımsak | garlic | ثوم | 🧄
+بَطاطا | patates | potatoes | بطاطس | 🥔
+جَزَر | havuç | carrots | جزر | 🥕
+باذِنْجان | patlıcan | aubergine | باذنجان | 🍆
+كُوسا | kabak | courgettes | كوسا | 🥒
+فْلِيفْلِة | biber | peppers | فلفل | 🫑
+بَقْدُونِس | maydanoz | parsley | بقدونس | 🌿
+نَعْنَع | nane | mint | نعناع | 🌿
+خَسّ | marul | lettuce | خسّ | 🥬
+مَلْفُوف | lahana | cabbage | ملفوف | 🥬
+فِطِر | mantar | mushrooms | فطر | 🍄
+جَوْز | ceviz | walnuts | جوز | 🌰
+فُسْتُق حَلَبِي | Antep fıstığı | pistachios | فستق حلبي | 🥜
+لَوْز | badem | almonds | لوز | 🌰
+بِزْر | çekirdek | seeds (snack) | بذور | 🌻
+بُهارات | baharat | spices | بهارات | 🌶️
+فُلْفُل أَسْوَد | karabiber | black pepper | فلفل أسود | 🌶️
+كَمُّون | kimyon | cumin | كمّون | 🌿
+زَعْتَر | kekik (zahter) | thyme / za'atar | زعتر | 🌿
+سُمّاق | sumak | sumac | سمّاق | 🌿
+حَلاوِة | helva | halva | حلاوة | 🍬
+حَلْوِيّات | tatlılar | sweets | حلويات | 🍰
+كاتُو | pasta | cake | كعكة | 🎂
+بُوظَة | dondurma | ice cream | مثلّجات | 🍦
+عَصِير | meyve suyu | juice | عصير | 🧃
+مِتّة | mate çayı | mate | متّة | 🧉 | Suriye kıyı ve orta bölgelerinde çok içilir
+فَطُور | kahvaltı | breakfast | فطور | 🍳
+غَدا | öğle yemeği | lunch | غداء | 🍲
+عَشا | akşam yemeği | dinner | عشاء | 🍽️
+@sev A2
+فَلافِل | falafel | falafel | فلافل | 🧆
+شاوِرْما | döner (şavurma) | shawarma | شاورما | 🌯
+كِبِّة | içli köfte | kibbeh | كبّة | 🧆
+كِبِّة نَيِّة | çiğ köfte (etli) | raw kibbeh | كبّة نيّئة | 🥩
+تَبُّولِة | tabule | tabbouleh | تبولة | 🥗
+فَتُّوش | fattuş salatası | fattoush | فتّوش | 🥗
+مَحاشِي | dolmalar | stuffed vegetables | محاشي | 🫑
+يَبْرَق | sarma | stuffed vine leaves | ورق عنب | 🍃 | Halep ve İdlib'de "يبرق"; Şam'da "ورق عنب"
+وَرَق عِنَب | yaprak sarma | stuffed vine leaves | ورق عنب | 🍃
+مُجَدَّرَة | mercimekli bulgur pilavı | mujaddara | مجدّرة | 🍚
+مْسَقَّعَة | musakka | aubergine stew | مسقّعة | 🍆
+مَقْلُوبِة | maklube | upside-down rice | مقلوبة | 🍲
+فَتِّة | fette | fatteh | فتّة | 🥣
+كَباب | kebap | kebab | كباب | 🍢
+كَباب حَلَبِي | Halep kebabı | Aleppine kebab | كباب حلبي | 🍢
+شِيش طاوُوق | şiş tavuk | chicken skewers | شيش طاووق | 🍢 | Türkçe "şiş tavuk"tan
+مَنْقُوشِة | zahterli/peynirli pide | manakish | منقوشة | 🫓
+فَطايِر | börek, pide | savoury pastries | فطائر | 🥟
+صْفِيحَة | lahmacun benzeri etli pide | sfiha | صفيحة | 🫓
+مَكْدُوس | yağda patlıcan turşusu | makdous | مكدوس | 🍆
+مُحَمَّرَة | muhammara | muhammara | محمّرة | 🌶️
+بابا غَنُّوج | babagannuş | baba ghanoush | بابا غنوج | 🍆
+مُتَبَّل | mütebbel | mutabbal | متبّل | 🍆
+مْعَلّاق | ciğer | liver dish | كبدة | 🍖
+بَقْلاوَة | baklava | baklava | بقلاوة | 🍯
+كْنافِة | künefe | knafeh | كنافة | 🧀
+مَعْمُول | kurabiye (bayram) | ma'moul | معمول | 🍪
+هَرِيسِة | revani benzeri tatlı | semolina cake | هريسة | 🍰
+مُهَلَّبِيِّة | muhallebi | milk pudding | مهلّبية | 🍮
+قَطايِف | katayıf | qatayef | قطايف | 🥞
+سَحْلَب | sahlep | sahlab | سحلب | 🥛
+تَمِر هِنْدِي | demirhindi şerbeti | tamarind drink | تمر هندي | 🧃
+عِرْقْسُوس | meyan şerbeti | liquorice drink | عرق سوس | 🧃
+مُخَلَّل | turşu | pickles | مخلّل | 🥒
+مُونِة | kışlık erzak | winter provisions | مؤونة | 🫙 | Yazın kışa hazırlanan erzak (makdous, turşu, reçel…)
+مْرَبَّى | reçel | jam | مربّى | 🍓
+طَحِينِة | tahin | tahini | طحينة | 🥣
+دِبْس | pekmez | molasses | دبس | 🍯
+دِبْس رُمّان | nar ekşisi | pomegranate molasses | دبس رمان | 🍯
+طْحِين | un | flour | طحين | 🌾
+عَجِين | hamur | dough | عجين | 🫓
+@sev B1
+مَشْوِي | ızgara | grilled | مشويّ | 🔥
+مَقْلِي | kızartılmış | fried | مقليّ | 🍳
+مَسْلُوق | haşlanmış | boiled | مسلوق | 🥚
+مَطْبُوخ | pişmiş | cooked | مطبوخ | 🍲
+نَيّ | çiğ | raw | نيّء | 🥩
+ناضِج | olgun; pişmiş | ripe; done | ناضج | 🍅
+مالِح | tuzlu | salty | مالح | 🧂
+حامِض | ekşi | sour | حامض | 🍋
+حارّ | acı; sıcak | spicy; hot | حارّ | 🌶️
+مُرّ | acı (tat) | bitter | مُرّ | ☕
+طَيِّب | lezzetli | tasty | لذيذ | 😋
+زاكِي | lezzetli | delicious | لذيذ | 😋 | Kuzey Suriye'de "lezzetli" için çok kullanılır
+بايِخ | tatsız, yavan | bland | بلا طعم | 😐
+مْسَوَّس | çürük (meyve) | worm-eaten, rotten | مسوّس | 🐛
+خِرْبان | bozuk, bozulmuş | spoiled, broken | فاسد | 🗑️
