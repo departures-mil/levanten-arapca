@@ -416,10 +416,15 @@
       // önbellek: sesler arka planda kendiliğinden hazırlanır; burada yalnızca durum görünür
       body.appendChild(el('h4', { text: t('la.ses.onbellek') }));
       var bilgi = el('p.muted'); body.appendChild(bilgi);
-      if (api) api.onbellekBilgi().then(function (b) { bilgi.textContent = t('la.ses.onbellekBilgi', { n: b.adet, mb: FC.progress.mb(b.bayt), p: FC.progress.mb(b.paket) }); });
+      var yolSatir = el('p.muted', { dir: 'ltr', style: 'word-break:break-all' }); body.appendChild(yolSatir);
+      if (api) api.onbellekBilgi().then(function (b) {
+        bilgi.textContent = t('la.ses.onbellekBilgi', { n: b.adet, mb: FC.progress.mb(b.bayt), p: FC.progress.mb(b.paket) }) + (b.tasima ? ' · ' + t('la.ses.tasiniyor', { d: b.tasima.done, n: b.tasima.total }) : '');
+        if (b.yol) yolSatir.textContent = t('la.ses.arsivYer') + ' ' + b.yol;
+      });
       body.appendChild(HZ.panel());
       body.appendChild(el('div.ac-row', null, [
-        el('button.btn.small.ghost', { type: 'button', text: t('la.ses.onbellekSil'), onclick: function () { var md = ui.modal({ title: t('la.ses.onbellekSil'), icon: 'warn', body: el('p', { text: t('la.ses.onbellekSilOnay') }), buttons: [{ label: t('la.vazgec'), cls: 'ghost' }, { label: t('la.ses.onbellekSil'), cls: 'danger', onClick: async function () { HZ.durdur(); if (api) await api.onbellekTemizle(); HZ.sifirla(); ciz(); } }] }); } })
+        api && api.arsivAc ? el('button.btn.small.ghost', { type: 'button', html: icon('box') + esc(t('la.ses.arsivAc')), onclick: function () { api.arsivAc(); } }) : null,
+        el('button.btn.small.ghost', { type: 'button', text: t('la.ses.onbellekSil'), onclick: function () { var md = ui.modal({ title: t('la.ses.onbellekSil'), icon: 'alert', body: el('p', { text: t('la.ses.onbellekSilOnay') }), buttons: [{ label: t('la.vazgec'), cls: 'ghost' }, { label: t('la.ses.onbellekSil'), cls: 'danger', onClick: async function () { HZ.durdur(); if (api) await api.onbellekTemizle(); HZ.sifirla(); ciz(); } }] }); } })
       ]));
     }
     async function kur(ids) {

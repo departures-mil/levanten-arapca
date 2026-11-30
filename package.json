@@ -1,7 +1,7 @@
 {
   "name": "levanten-arapca",
   "productName": "Levanten Arapça",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Levanten Arapça (İdlib · Suriye) — sözlük, sesli dersler, alıştırmalar, sınavlar, konuşma ve yazma (TR/EN/AR). Windows masaüstü (kurulumlu).",
   "main": "main.js",
   "author": "departures-mil",

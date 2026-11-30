@@ -26,7 +26,47 @@ function install(opt) {
   const eskiKok = path.join(app.getPath('userData'), 'ses-paketleri');
   let root = opt.dir;
   if (!root) { try { root = require('./cekirdek/yerel-zeka/fc-paket-deposu').alt('levanten-ses'); } catch (e) { root = eskiKok; } }
-  const cache = path.join(app.getPath('userData'), 'ses-onbellek');
+  // Kalıcı ses arşivi (üretilen her ses bir dosya): ortak depoda, sistem dışı diskte (D:\ClaudeCevrimdisiPaketler\levanten-ses-arsivi).
+  // RAM'de tutulmaz; yalnızca çalınan tek ses o an okunur. Eski <userData>/ses-onbellek arka planda, hiçbir dosya kaybolmadan buraya taşınır.
+  const eskiCache = path.join(app.getPath('userData'), 'ses-onbellek');
+  let cache = eskiCache;
+  if (!opt.dir) { try { cache = require('./cekirdek/yerel-zeka/fc-paket-deposu').alt('levanten-ses-arsivi'); } catch (e) { cache = eskiCache; } }
+  const tasima = { calisiyor: false, done: 0, total: 0 };
+  const EXT = ['.mp3', '.wav', '.ogg', '.webm'];
+  function sesDosyasi(h) {   // önce yeni yer, taşıma bitmediyse eski yer
+    for (const kok of cache === eskiCache ? [cache] : [cache, eskiCache]) for (const ext of EXT) { const p = path.join(kok, h.slice(0, 2), h + ext); if (fs.existsSync(p)) return p; }
+    return null;
+  }
+  /* dosya dosya taşı: kopyala → boyutu doğrula → eskisini sil; yenide aynısı varsa yalnız eskisini sil. Yarıda kalırsa sonraki açılışta sürer. */
+  async function arsivTasi() {
+    if (cache === eskiCache || !fs.existsSync(eskiCache) || tasima.calisiyor) return;
+    tasima.calisiyor = true;
+    try {
+      const dirs = await fs.promises.readdir(eskiCache, { withFileTypes: true });
+      const isler = [];
+      for (const d of dirs) if (d.isDirectory()) for (const f of await fs.promises.readdir(path.join(eskiCache, d.name))) isler.push([d.name, f]);
+      tasima.total = isler.length; tasima.done = 0;
+      for (const [d, f] of isler) {
+        const k = path.join(eskiCache, d, f), h = path.join(cache, d, f);
+        try {
+          if (/\.aktariliyor$/.test(f)) { await fs.promises.unlink(k); continue; }
+          const ks = (await fs.promises.stat(k)).size;
+          let hs = -1; try { hs = (await fs.promises.stat(h)).size; } catch (e) { }
+          if (hs !== ks) {
+            await fs.promises.mkdir(path.dirname(h), { recursive: true });
+            await fs.promises.copyFile(k, h + '.aktariliyor');
+            if ((await fs.promises.stat(h + '.aktariliyor')).size !== ks) { await fs.promises.unlink(h + '.aktariliyor'); continue; }
+            await fs.promises.rename(h + '.aktariliyor', h);
+          }
+          await fs.promises.unlink(k);
+        } catch (e) { /* bu dosya kalır; sonraki açılışta yeniden denenir */ }
+        tasima.done++;
+      }
+      for (const d of await fs.promises.readdir(eskiCache)) { try { await fs.promises.rmdir(path.join(eskiCache, d)); } catch (e) { } }
+      try { await fs.promises.rmdir(eskiCache); } catch (e) { }
+    } catch (e) { /* */ } finally { tasima.calisiyor = false; }
+  }
+  setTimeout(() => { arsivTasi(); }, 4000);
   const listeners = new Set();
   let manifest = null, busy = null, iptal = false;
 
@@ -205,8 +245,7 @@ function install(opt) {
   });
   ipcMain.handle('ses:onbellekOku', (e, k) => {
     const h = anahtar(k);
-    for (const ext of ['.mp3', '.wav', '.ogg', '.webm']) { const p = path.join(cache, h.slice(0, 2), h + ext); if (fs.existsSync(p)) return { veri: fs.readFileSync(p), tur: ext.slice(1) }; }
-    return null;
+    const p = sesDosyasi(h); return p ? { veri: fs.readFileSync(p), tur: path.extname(p).slice(1) } : null;
   });
   ipcMain.handle('ses:onbellekYaz', (e, k, veri, ext) => {
     try { const h = anahtar(k), d = path.join(cache, h.slice(0, 2)); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, h + '.' + String(ext || 'wav').replace(/\W/g, '')), Buffer.from(veri)); return true; } catch (err) { return false; }
@@ -215,16 +254,17 @@ function install(opt) {
   ipcMain.handle('ses:onbellekEksik', (e, list) => {
     const out = [];
     (Array.isArray(list) ? list : []).forEach((k, i) => {
-      const h = anahtar(k), d = path.join(cache, h.slice(0, 2));
-      if (!['.mp3', '.wav', '.ogg', '.webm'].some((x) => fs.existsSync(path.join(d, h + x)))) out.push(i);
+      if (!sesDosyasi(anahtar(k))) out.push(i);
     });
     return out;
   });
   ipcMain.handle('ses:onbellekBilgi', () => {
-    let n = 0; try { fs.readdirSync(cache).forEach((d) => { try { n += fs.readdirSync(path.join(cache, d)).length; } catch (e) { } }); } catch (e) { }
-    return { adet: n, bayt: dizinBoyut(cache), paket: dizinBoyut(root) };
+    let n = 0;
+    for (const kok of cache === eskiCache ? [cache] : [cache, eskiCache]) { try { fs.readdirSync(kok).forEach((d) => { try { n += fs.readdirSync(path.join(kok, d)).filter((f) => !/\.aktariliyor$/.test(f)).length; } catch (e) { } }); } catch (e) { } }
+    return { adet: n, bayt: dizinBoyut(cache) + (cache === eskiCache ? 0 : dizinBoyut(eskiCache)), paket: dizinBoyut(root), yol: cache, paketYol: root, tasima: tasima.calisiyor ? { done: tasima.done, total: tasima.total } : null };
   });
-  ipcMain.handle('ses:onbellekTemizle', () => { try { fs.rmSync(cache, { recursive: true, force: true }); return true; } catch (e) { return false; } });
+  ipcMain.handle('ses:onbellekTemizle', () => { try { fs.rmSync(cache, { recursive: true, force: true }); fs.rmSync(eskiCache, { recursive: true, force: true }); fs.mkdirSync(cache, { recursive: true }); return true; } catch (e) { return false; } });
+  ipcMain.handle('ses:arsivAc', () => { try { fs.mkdirSync(cache, { recursive: true }); require('electron').shell.openPath(cache); return true; } catch (e) { return false; } });
   ipcMain.handle('ses:gercek', (e, k) => {
     const y = yollar(); if (!y.gercek) return null;
     const idx = readJson(path.join(y.gercek, 'index.json'), null); if (!idx || !idx[k]) return null;

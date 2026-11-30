@@ -28,6 +28,7 @@ contextBridge.exposeInMainWorld('electronAPI', {
     onbellekEksik: (l) => ipcRenderer.invoke('ses:onbellekEksik', l),
     onbellekBilgi: () => ipcRenderer.invoke('ses:onbellekBilgi'),
     onbellekTemizle: () => ipcRenderer.invoke('ses:onbellekTemizle'),
+    arsivAc: () => ipcRenderer.invoke('ses:arsivAc'),
     gercek: (k) => ipcRenderer.invoke('ses:gercek', k),
     ilerleme: (f) => { const h = (e, ev) => f(ev); ipcRenderer.on('ses:ilerleme', h); return () => ipcRenderer.removeListener('ses:ilerleme', h); }
   },
