@@ -1,0 +1,53 @@
+# Resmi ilişkiler ve yazışma — çeviri kütüphanesine de girer (havacılık terimlerinin yanında)
+@kat resmi
+@sev B1
+السَّيِّد المُدِير المُحْتَرَم | Sayın Müdür | Dear Director | السيد المدير المحترم | ✉️ | Resmi yazışmada hitap
+حَضْرِة | zatıâliniz, sayın | Your Honour (polite address) | حضرة | 🎩 | حضرتك = siz (çok saygılı)
+حَضِرْتَك | siz (saygılı) | you (polite) | حضرتك | 🎩
+تَحِيَّة طَيِّبَة وَبَعْد | Saygılarımla, (giriş) | Greetings, (letter opening) | تحية طيبة وبعد | ✉️ | Resmi mektubun girişi
+مَعْ فائِق الاحْتِرام | en derin saygılarımla | with the highest respect | مع فائق الاحترام | ✉️ | Resmi mektubun kapanışı
+وَتَفَضَّلُوا بِقَبُول فائِق الاحْتِرام | gereğini arz ederim, saygılarımla | yours faithfully | وتفضلوا بقبول فائق الاحترام | ✉️
+أَرْجُو المُوافَقَة | onayınızı rica ederim | I request your approval | أرجو الموافقة | ✅
+بِناءً عَلى طَلَبِكُم | talebiniz üzerine | upon your request | بناءً على طلبكم | 📨
+إِشارَة إِلى كِتابِكُم | yazınıza istinaden | with reference to your letter | إشارة إلى كتابكم | 📨
+المَوْضُوع | konu | subject | الموضوع | 📌
+المُرْفَقات | ekler | attachments | المرفقات | 📎
+نُسْخَة إِلى | bilgi için (dağıtım) | copy to | نسخة إلى | 📄
+رَقِم المُعامَلِة | işlem numarası | reference number | رقم المعاملة | 🔢
+تاريخ المُراجَعَة | başvuru tarihi | date of visit | تاريخ المراجعة | 📅
+مَوْعِد رَسْمِي | resmi randevu | official appointment | موعد رسمي | 📅
+طَلَب خَطِّي | yazılı dilekçe | written request | طلب خطي | ✍️
+اسْتِدْعاء | dilekçe; çağrı | petition; summons | استدعاء | 📄 | Suriye'de resmi dilekçeye "استدعاء" denir
+مُعاوِن المُدِير | müdür yardımcısı | deputy director | معاون المدير | 🧑‍💼
+رَئِيس الدّايْرِة | daire başkanı | head of office | رئيس الدائرة | 🧑‍💼
+الجِّهات المُخْتَصَّة | ilgili makamlar | competent authorities | الجهات المختصة | 🏛️
+تَعْمِيم | genelge | circular | تعميم | 📢
+قَرار إِدارِي | idari karar | administrative decision | قرار إداري | ⚖️
+تَوْكِيل | vekâlet | proxy, authorisation | توكيل | 📜
+شَهادِة حُسْن سُلُوك | iyi hal belgesi | certificate of good conduct | شهادة حسن سلوك | 📜
+مُصَدَّقَة | onaylı, tasdikli | certified | مصدّقة | ✅
+@sev B2
+نَرْجُو التَّكَرُّم بِ... | ...lütfunda bulunmanızı rica ederiz | we kindly request that you ... | نرجو التكرم بـ | 🙏
+لِلتَّفَضُّل بِالاطِّلاع | bilgilerinize sunulur | for your kind information | للتفضل بالاطلاع | 📄
+وِفْقاً لِلأُصُول | usulüne uygun olarak | in accordance with procedure | وفقًا للأصول | ⚖️
+حَسَب الأُصُول | usulüne göre | according to the rules | حسب الأصول | ⚖️
+ريْثَما | -e kadar, -inceye dek | pending, until | ريثما | ⏳
+بِالنِّيابِة عَن | adına, vekâleten | on behalf of | بالنيابة عن | 🤝
+مَعَ الشُّكْر | teşekkürle | with thanks | مع الشكر | 🙏
+@kat selam
+@sev A2
+أَهْلا وَسَهْلا بِحَضْرِتْكُن | hoş geldiniz (saygılı) | you are most welcome (formal) | أهلًا وسهلًا بحضرتكم | 🤝
+تِشَرَّفْت بِمَعْرِفْتَك | tanıştığıma şeref duydum | honoured to meet you | تشرّفت بمعرفتك | 🤝
+نَوَّرْت | şeref verdin (ışık getirdin) | you honour us | نوّرت | 💡
+الله يْخَلِّيك، ما بْتِقْصِّر | eksik olma, sağ ol | you're too kind | الله يخليك ما تقصّر | 🙏
+ما في داعِي لِلشُّكْر | teşekküre gerek yok | no need to thank me | لا داعي للشكر | 🙂
+أَنا بِالخِدْمِة | hizmetinizdeyim | at your service | أنا في الخدمة | 🫡
+بِتْأْمُر | emredersiniz | at your command (polite) | تأمر | 🫡
+مِنْ عُيُونِي | gözümün üstüne, seve seve | gladly (lit. from my eyes) | من عيوني | 👀
+تِكْرَم عَيْنَك | gözün aydın, baş üstüne | with pleasure | تكرم عينك | 👀
+مُناسَبَة سَعِيدَة | hayırlı olsun (kutlama) | happy occasion | مناسبة سعيدة | 🎉
+الله يِتَمِّم بِالخَيْر | Allah hayırla tamamlasın (nişan, düğün) | may God complete it with good | الله يتمم بالخير | 💍
+عُقْبال عَنْدَك | sıra sende (iyi dilek) | may it happen to you too | عقبال عندك | 🎉
+الحَمْدِلله عَ السَّلامِة | hoş geldin (yolculuktan dönene) | welcome back safely | الحمد لله على السلامة | 🧳
+بِالتَّوْفِيق | başarılar | good luck | بالتوفيق | 🍀
+الله يْوَفّْقَك | Allah muvaffak etsin | may God grant you success | الله يوفقك | 🍀

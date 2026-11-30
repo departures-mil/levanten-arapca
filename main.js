@@ -83,11 +83,55 @@ app.whenReady().then(() => {
   if (!gotLock) return;
   lan.install({ app, ipcMain });
   ses.install({ app, ipcMain });
+  try { paylasilanZekaPaketleri(); } catch (e) { console.error('paket paylaşımı', e && e.message); }
   try { require('./cekirdek/yerel-zeka/fc-yerel-zeka-main').install({ app, ipcMain }); } catch (e) { console.error('yerel zeka', e && e.message); }
   createWindow();
   app.on('activate', () => { if (!win || win.isDestroyed()) createWindow(); });
 });
 app.on('window-all-closed', () => { if (process.platform !== 'darwin') app.quit(); });
+
+// ---- Diğer programlarda inmiş çevrimdışı zekâ paketlerini (hızlı çeviri NLLB-200, OCR, çalışma ortamı…) yeniden indirmeden kullan ----
+// %APPDATA% altındaki bütün programların "yerel-zeka" klasörleri taranır. Bu programda olmayan ama başka programda kurulu paketler
+// SABİT BAĞLANTI (hard link) ile bu programın klasörüne eklenir: internetten bir şey inmez, disk alanı iki kez harcanmaz, öbür program
+// kaldırılsa bile dosyalar burada kalır. Sabit bağlantı yapılamazsa (farklı disk) kopyalanır. Yarım kalan aktarım bir sonraki açılışta tamamlanır.
+function paylasilanZekaPaketleri() {
+  const appData = app.getPath('appData');
+  const hedefKok = path.join(app.getPath('userData'), 'yerel-zeka');
+  const oku = (f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return null; } };
+  const hedefDurum = oku(path.join(hedefKok, 'durum.json')) || { packs: {} };
+  hedefDurum.packs = hedefDurum.packs || {};
+  function bagla(kaynak, hedef) {
+    const st = fs.statSync(kaynak);
+    if (st.isDirectory()) { fs.mkdirSync(hedef, { recursive: true }); for (const a of fs.readdirSync(kaynak)) bagla(path.join(kaynak, a), path.join(hedef, a)); return; }
+    if (fs.existsSync(hedef) && fs.statSync(hedef).size === st.size) return;
+    try { fs.linkSync(kaynak, hedef); } catch (e) { fs.copyFileSync(kaynak, hedef); }
+  }
+  let degisti = false;
+  let adlar = []; try { adlar = fs.readdirSync(appData); } catch (e) { return; }
+  for (const ad of adlar) {
+    const kok = path.join(appData, ad, 'yerel-zeka');
+    if (path.resolve(kok) === path.resolve(hedefKok)) continue;
+    const d = oku(path.join(kok, 'durum.json'));
+    if (!d || !d.packs) continue;
+    for (const p of Object.keys(d.packs)) {
+      if (hedefDurum.packs[p] || !fs.existsSync(path.join(kok, p))) continue;
+      try {
+        const gecici = path.join(hedefKok, p + '.paylasim');
+        bagla(path.join(kok, p), gecici);
+        fs.rmSync(path.join(hedefKok, p), { recursive: true, force: true });
+        fs.renameSync(gecici, path.join(hedefKok, p));
+        hedefDurum.packs[p] = Object.assign({}, d.packs[p], { kaynak: ad });
+        degisti = true;
+      } catch (e) { console.error('paket paylaşılamadı', p, e && e.message); }
+    }
+    if (!hedefDurum.settings && d.settings) { hedefDurum.settings = d.settings; degisti = true; }
+  }
+  if (degisti) {
+    fs.mkdirSync(hedefKok, { recursive: true });
+    const t = path.join(hedefKok, 'durum.json.tmp');
+    fs.writeFileSync(t, JSON.stringify(hedefDurum, null, 1)); fs.renameSync(t, path.join(hedefKok, 'durum.json'));
+  }
+}
 
 // ---- İlerleme dosyası (localStorage'a ek olarak diske de yazılır; atomik, .bak ile) ----
 ipcMain.handle('data:load', () => {

@@ -391,7 +391,13 @@
       body.appendChild(el('div.ac-row', null, [bSave, a.key ? el('button.btn.small.ghost', { type: 'button', text: t('la.ai.sil'), onclick: function () { FC.storage.remove('ai'); ui.toast(t('la.ai.silindi')); draw(); } }) : null,
         el('span.badge', { text: aiVar() ? t('la.ai.cevrimici') + ' · ' + PROV[aiCfg().provider].ad : t('la.ai.cevrimdisi') }), st]));
       // çevrimdışı çeviri paketi (ortak çekirdek: NLLB-200, Kuzey Levanten apc_Arab dahil)
-      if (window.FCYZ && FCYZ.card) body.appendChild(FCYZ.card({ packs: ['mt'] }));
+      if (window.FCYZ && FCYZ.card) {
+        var yz = FCYZ.card({ packs: ['mt'] });
+        // bu programda çeviri kütüphanesi: havacılık terimleri + günlük konuşma + resmi ilişkiler (açıklama buna göre)
+        var yaz = function () { yz.querySelectorAll('.fcyz-row div, .fcyz-row span, .fcyz-p').forEach(function (n) { if (n.children.length === 0 && /havacılık|aviation|الطيران/.test(n.textContent) && !n.dataset.la) { n.dataset.la = '1'; n.textContent = t('la.ai.mtAciklama'); } }); };
+        try { new MutationObserver(yaz).observe(yz, { childList: true, subtree: true }); } catch (e) { }
+        yaz(); body.appendChild(yz);
+      }
     }
     draw();
     return c;

@@ -234,13 +234,28 @@
           var es = cevrimdisiBul(m, y[0]);
           if (es.length) { cikti.appendChild(el('h4', { text: t('la.cv.arsivden') })); es.forEach(function (x) { cikti.appendChild(el('div.la-ornek', null, [K.arSatir(x.ar, { kucuk: true }), K.anlamSatir(x)])); }); }
           if (window.FCYZ && FCYZ.available()) {
-            try { var r = await FCYZ.translate(m, y[0], y[1]); cikti.appendChild(el('h4', { text: t('la.cv.makine') })); cikti.appendChild(el('p', { dir: 'auto', text: r.text })); cikti.appendChild(el('p.muted', { text: t('la.cv.fasihNot') })); } catch (e) { }
+            try { var r = await FCYZ.translate(m, y[0], y[1], { memory: ceviriBellegi(), domain: 'genel' }); cikti.appendChild(el('h4', { text: t('la.cv.makine') })); cikti.appendChild(el('p', { dir: 'auto', text: r.text })); cikti.appendChild(el('p.muted', { text: t('la.cv.fasihNot') })); } catch (e) { }
           }
           if (!cikti.childNodes.length) cikti.appendChild(el('p.muted', { text: t('la.cv.yok') }));
         }
       } catch (e) { cikti.textContent = t('la.aiHata', { e: e.message }); }
       b.disabled = false;
     });
+  }
+  /* Çeviri belleği / terim sözlüğü (ortak çekirdek FCYZ.translate memory: [tr, en, ar] üçlüleri): havacılık ve teknik terimler KORUNUR,
+     yanına günlük konuşma ve resmi ilişkiler (selamlaşma, nezaket, aile, çarşı, misafirlik, resmî daire, dilekçe, randevu, taziye, tebrik,
+     hitap ve unvanlar) ile arşivdeki kalıp ve cümleler eklenir. Arapça taraf İdlib ağzıdır: birebir eşleşen ifade ağız biçimiyle döner. */
+  var BELLEK = null;
+  var BELLEK_KAT = ['havacilik', 'teknik', 'is', 'selam', 'ifade', 'zamir', 'soru', 'aile', 'insan', 'carsi', 'ev', 'mutfak', 'yemek', 'sehir', 'ulasim', 'saglik', 'duygu', 'zaman', 'resmi', 'din', 'medya', 'giysi', 'okul'];
+  function ceviriBellegi() {
+    if (BELLEK) return BELLEK;
+    var ilk = function (s) { return String(s || '').split(/[,;(]/)[0].replace(/\?.*$/, function (x) { return x.indexOf('?') === 0 ? '?' : ''; }).trim(); };
+    var gor = {}, out = [];
+    function ekle(tr, en, ar) { tr = ilk(tr); en = ilk(en); ar = String(ar || '').split(' / ')[0].trim(); if (!tr || !en || !ar || ar.indexOf('...') >= 0 || gor[tr]) return; gor[tr] = 1; out.push([tr, en, ar]); }
+    D.sozluk.forEach(function (x) { if (BELLEK_KAT.indexOf(x.kat) >= 0) ekle(x.tr, x.en, x.ar); });
+    D.kalip.concat(D.cumle).forEach(function (x) { ekle(x.tr, x.en, x.ar); });
+    D.diyalog.forEach(function (b) { b.sat.forEach(function (x) { ekle(x.tr, x.en, x.ar); }); });
+    BELLEK = out; return out;
   }
   function cevrimdisiBul(m, dil) {
     var L = D.sozluk.concat(D.cumle, D.kalip, D.atasozu, D.deyim);
@@ -249,5 +264,5 @@
     return L.map(function (x) { var s = ((dil === 'en' ? x.en : x.tr) || '').toLocaleLowerCase('tr'); var p = s === q ? 100 : kel.filter(function (w) { return s.indexOf(w) >= 0; }).length; return [p, x]; }).filter(function (p) { return p[0] > 0; }).sort(function (a, b) { return b[0] - a[0]; }).slice(0, 12).map(function (p) { return p[1]; });
   }
 
-  K.yazma = { klavye: klavye, klavyeDugme: klavyeDugme, tuval: tuval, kelimeYaz: kelimeYaz, arabiziSayfa: arabiziSayfa };
+  K.yazma = { ceviriBellegi: ceviriBellegi, klavye: klavye, klavyeDugme: klavyeDugme, tuval: tuval, kelimeYaz: kelimeYaz, arabiziSayfa: arabiziSayfa };
 })();
