@@ -9,7 +9,7 @@
    kalan MB + hız ile bildirilir, yarıda kalırsa kaldığı yerden devam eder, SHA-256 doğrulanır; zip dosyaları Windows'un tar aracıyla açılır.
    Ses önbelleği: <userData>/ses-onbellek (çevrim içi Suriye sesiyle ya da Piper ile üretilen her ses bir kez üretilir, sonra internetsiz çalar).
    IPC: ses:durum · ses:kur (paketler) · ses:iptal · ses:sil (paket) · ses:piper {metin, hiz} → wav · ses:tani (wav) → metin
-        ses:onbellekOku (anahtar) · ses:onbellekYaz (anahtar, veri, uzanti) · ses:onbellekBilgi · ses:onbellekTemizle · ses:gercek (anahtar) */
+        ses:onbellekOku (anahtar) · ses:onbellekYaz (anahtar, veri, uzanti) · ses:onbellekEksik (anahtarlar) · ses:onbellekBilgi · ses:onbellekTemizle · ses:gercek (anahtar) */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -175,6 +175,15 @@ function install(opt) {
   });
   ipcMain.handle('ses:onbellekYaz', (e, k, veri, ext) => {
     try { const h = anahtar(k), d = path.join(cache, h.slice(0, 2)); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, h + '.' + String(ext || 'wav').replace(/\W/g, '')), Buffer.from(veri)); return true; } catch (err) { return false; }
+  });
+  /* toplu denetim: verilen anahtarlardan önbellekte OLMAYANLARIN sırası (bir çağrıda binlerce ses) */
+  ipcMain.handle('ses:onbellekEksik', (e, list) => {
+    const out = [];
+    (Array.isArray(list) ? list : []).forEach((k, i) => {
+      const h = anahtar(k), d = path.join(cache, h.slice(0, 2));
+      if (!['.mp3', '.wav', '.ogg', '.webm'].some((x) => fs.existsSync(path.join(d, h + x)))) out.push(i);
+    });
+    return out;
   });
   ipcMain.handle('ses:onbellekBilgi', () => {
     let n = 0; try { fs.readdirSync(cache).forEach((d) => { try { n += fs.readdirSync(path.join(cache, d)).length; } catch (e) { } }); } catch (e) { }

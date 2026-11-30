@@ -25,6 +25,7 @@ contextBridge.exposeInMainWorld('electronAPI', {
     tani: (wav) => ipcRenderer.invoke('ses:tani', wav),
     onbellekOku: (k) => ipcRenderer.invoke('ses:onbellekOku', k),
     onbellekYaz: (k, v, ext) => ipcRenderer.invoke('ses:onbellekYaz', k, v, ext),
+    onbellekEksik: (l) => ipcRenderer.invoke('ses:onbellekEksik', l),
     onbellekBilgi: () => ipcRenderer.invoke('ses:onbellekBilgi'),
     onbellekTemizle: () => ipcRenderer.invoke('ses:onbellekTemizle'),
     gercek: (k) => ipcRenderer.invoke('ses:gercek', k),

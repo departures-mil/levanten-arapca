@@ -78,7 +78,7 @@
   async function cal(ar, o) {
     o = o || {}; var no = ++iptalNo;
     try { if (audio) audio.pause(); } catch (e) { }
-    var hiz = o.hiz || (cfg().yavas ? 0.75 : 1);
+    var hiz = o.hiz || (cfg().yavas ? 0.7 : 1);
     var s;
     try { s = await sesAl(ar, hiz); } catch (e) { s = { tarayici: true, hata: e }; }
     if (no !== iptalNo) return false;
@@ -287,6 +287,80 @@
   }
   function taniVar() { return taniCevrimici() || !!(durum && durum.whisper); }
 
+
+  /* ---------------- Arka planda ses hazırlama ----------------
+     Pencere açmadan, kullanıcıya hiçbir şey sordurmadan: program açıldıktan kısa süre sonra arşivdeki her metnin sesinin
+     (normal + yavaş) önbellekte olup olmadığına TEK çağrıda bakar; yalnızca EKSİK olanları üretir. Hepsi hazırsa hiçbir şey yapmaz.
+     Güncellemeyle yeni içerik gelirse yalnızca yeni cümleler üretilir. Önbellek %APPDATA%\LevantenArapca\ses-onbellek'te kalıcıdır. */
+  var HZ = (function () {
+    var st = { calisiyor: false, done: 0, total: 0, eksik: null, hepsi: 0, motor: null, durduruldu: false, t0: 0 };
+    var dinleyen = [];
+    function haber() { dinleyen = dinleyen.filter(function (f) { return f() !== false; }); }
+    function metinler() {
+      var D = K.D || {}, hepsi = [];
+      ['sozluk', 'cumle', 'kalip', 'atasozu', 'deyim', 'koken'].forEach(function (k) { (D[k] || []).forEach(function (x) { if (x.ar) hepsi.push(x.ar); }); });
+      ['diyalog', 'okuma', 'hikaye', 'dilbilgisi', 'kultur'].forEach(function (k) { (D[k] || []).forEach(function (b) { (b.sat || []).forEach(function (x) { if (x.ar) hepsi.push(x.ar); }); (b.kel || []).forEach(function (x) { if (x.ar) hepsi.push(x.ar); }); }); });
+      var gor = Object.create(null); return hepsi.filter(function (x) { if (gor[x]) return false; gor[x] = 1; return true; });
+    }
+    function isler(m) {
+      var l = metinler(), out = [];
+      l.forEach(function (ar) { out.push({ ar: ar, hiz: 1 }); });
+      l.forEach(function (ar) { out.push({ ar: ar, hiz: 0.7 }); });   // yavaş dinleme (½ düğmesi) de hazır olsun
+      return out.map(function (x) { x.k = anahtar(m, x.ar, x.hiz); return x; });
+    }
+    async function baslat(o) {
+      o = o || {};
+      if (!api || st.calisiyor) return;
+      await durumYenile();
+      var m = durum && durum.piper ? 'piper' : (o.elle && azure() && cevrimici() ? 'azure' : null);   // Azure kotanızı yalnızca siz isteyince harcar
+      if (!m) { if (o.elle) ui.toast(t('la.ses.hazirlaYok'), 'warn', 8000); return; }
+      var is = isler(m), eksikSira;
+      try { eksikSira = await api.onbellekEksik(is.map(function (x) { return x.k; })); } catch (e) { return; }
+      st.motor = m; st.hepsi = is.length; st.eksik = eksikSira.length; st.total = eksikSira.length; st.done = 0; st.durduruldu = false;
+      if (!eksikSira.length) { haber(); if (o.elle) ui.toast(t('la.ses.zatenHazir'), 'ok'); return; }
+      st.calisiyor = true; st.t0 = Date.now(); haber();
+      for (var i = 0; i < eksikSira.length && !st.durduruldu; i++) {
+        var x = is[eksikSira[i]];
+        try { await sesAl(x.ar, x.hiz, m); } catch (e) { if (/AZURE_(401|403|429)/.test(String(e && e.message))) break; }
+        st.done = i + 1; st.eksik = eksikSira.length - i - 1;
+        if (i % 5 === 0) haber();
+        await bekle(document.hidden ? 0 : 15);   // arayüzü kilitlemesin
+      }
+      st.calisiyor = false;
+      var bitti = !st.durduruldu && st.done >= st.total;
+      if (bitti) { st.eksik = 0; ui.toast(t('la.ses.hazirlandi'), 'ok'); K.bildir(t('la.app'), t('la.ses.hazirlandi')); }
+      haber();
+    }
+    function durdur() { st.durduruldu = true; }
+    function sifirla() { st.eksik = null; st.done = st.total = 0; haber(); }
+    function panel() {
+      var dogum = Date.now(), kut = FC.progress.box(), yazi = el('p'), dugmeler = el('div.ac-row'), p = el('div.la-hazir', null, [yazi, kut.el, dugmeler]);
+      function ciz2() {
+        if (!p.isConnected && Date.now() - dogum > 3000) return false;   // ayarlar sayfası kapandı: dinlemeyi bırak
+        dugmeler.innerHTML = ''; kut.el.hidden = true;
+        if (!api) { yazi.textContent = t('la.ses.yalnizMasaustu'); return; }
+        if (st.calisiyor) {
+          kut.el.hidden = false;
+          var sn = Math.max(1, (Date.now() - st.t0) / 1000), hz = st.done / sn;
+          kut.title(t('la.ses.arkaPlanda', { m: t('la.ses.m.' + st.motor) }));
+          kut.set({ done: st.done, total: st.total, pct: st.total ? st.done / st.total * 100 : 0, remaining: st.total - st.done, speed: 0 }, {});
+          var d = kut.el.querySelector('.update-detail');
+          if (d) d.textContent = st.done + ' / ' + st.total + ' · ' + Math.round(hz * 60) + ' ' + t('la.ses.dakikada') + (hz > 0 ? ' · ' + t('la.ses.kalanDk', { n: Math.max(1, Math.ceil((st.total - st.done) / hz / 60)) }) : '');
+          yazi.textContent = t('la.ses.arkaPlandaM');
+          dugmeler.appendChild(el('button.btn.small.ghost', { type: 'button', text: t('la.durdur'), onclick: function () { durdur(); } }));
+        } else if (st.eksik === 0) {
+          yazi.innerHTML = icon('check') + ' ' + esc(t('la.ses.hepsiHazir', { n: st.hepsi }));
+        } else {
+          yazi.textContent = st.eksik ? t('la.ses.eksikVar', { n: st.eksik }) : t('la.ses.denetleniyor');
+          dugmeler.appendChild(el('button.btn.small', { type: 'button', html: icon('download') + esc(t(st.durduruldu ? 'la.ses.devamEt' : 'la.ses.hepsiniHazirla')), onclick: function () { baslat({ elle: true }); } }));
+        }
+      }
+      dinleyen.push(ciz2); ciz2();
+      return p;
+    }
+    return { baslat: baslat, durdur: durdur, sifirla: sifirla, panel: panel, durum: function () { return st; } };
+  })();
+
   /* ---------------- Ayarlar kartı: ses motorları ve paketler ---------------- */
   async function durumYenile() { if (api) { try { durum = await api.durum(); } catch (e) { durum = null; } } return durum; }
   function kart() {
@@ -339,13 +413,13 @@
       // konuşma tanıma
       body.appendChild(el('h4', { text: t('la.ses.tani') }));
       body.appendChild(el('p.muted', { text: taniCevrimici() ? t('la.ses.taniOn', { p: (aiCfg() || {}).provider }) : durum && durum.whisper ? t('la.ses.taniOff') : t('la.ses.taniYok') }));
-      // önbellek ve toplu hazırlama
+      // önbellek: sesler arka planda kendiliğinden hazırlanır; burada yalnızca durum görünür
       body.appendChild(el('h4', { text: t('la.ses.onbellek') }));
       var bilgi = el('p.muted'); body.appendChild(bilgi);
       if (api) api.onbellekBilgi().then(function (b) { bilgi.textContent = t('la.ses.onbellekBilgi', { n: b.adet, mb: FC.progress.mb(b.bayt), p: FC.progress.mb(b.paket) }); });
+      body.appendChild(HZ.panel());
       body.appendChild(el('div.ac-row', null, [
-        el('button.btn.small', { type: 'button', html: icon('download') + esc(t('la.ses.hepsiniHazirla')), onclick: hazirla }),
-        el('button.btn.small.ghost', { type: 'button', text: t('la.ses.onbellekSil'), onclick: async function () { if (api) await api.onbellekTemizle(); ciz(); } })
+        el('button.btn.small.ghost', { type: 'button', text: t('la.ses.onbellekSil'), onclick: function () { var md = ui.modal({ title: t('la.ses.onbellekSil'), icon: 'warn', body: el('p', { text: t('la.ses.onbellekSilOnay') }), buttons: [{ label: t('la.vazgec'), cls: 'ghost' }, { label: t('la.ses.onbellekSil'), cls: 'danger', onClick: async function () { HZ.durdur(); if (api) await api.onbellekTemizle(); HZ.sifirla(); ciz(); } }] }); } })
       ]));
     }
     async function kur(ids) {
@@ -358,33 +432,16 @@
       });
       var r = await api.kur(ids);
       if (cikar) { cikar(); cikar = null; }
-      if (r && r.ok) { ui.toast(t('la.ses.kuruldu'), 'ok'); K.bildir(t('la.app'), t('la.ses.kuruldu')); } else ui.toast(t('la.ses.kurulamadi', { e: r && r.error }), 'error', 9000);
+      if (r && r.ok) { ui.toast(t('la.ses.kuruldu'), 'ok'); K.bildir(t('la.app'), t('la.ses.kuruldu')); await durumYenile(); HZ.baslat(); } else ui.toast(t('la.ses.kurulamadi', { e: r && r.error }), 'error', 9000);
       ciz();
-    }
-    /* bütün arşivin seslerini önbelleğe al (çevrim içi ses varsa o, yoksa Piper): sonra her şey internetsiz çalar */
-    async function hazirla() {
-      var D = K.D, hepsi = [];
-      ['sozluk', 'cumle', 'kalip', 'atasozu', 'deyim', 'koken'].forEach(function (k) { (D[k] || []).forEach(function (x) { hepsi.push(x.ar); }); });
-      ['diyalog', 'okuma', 'hikaye', 'dilbilgisi', 'kultur'].forEach(function (k) { (D[k] || []).forEach(function (b) { b.sat.forEach(function (s) { hepsi.push(s.ar); }); (b.kel || []).forEach(function (s) { hepsi.push(s.ar); }); }); });
-      hepsi = hepsi.filter(function (x, i, a) { return a.indexOf(x) === i; });
-      var m = motorlar().filter(function (x) { return x === 'azure' || x === 'piper'; })[0];
-      if (!m) { ui.toast(t('la.ses.hazirlaYok'), 'warn', 8000); return; }
-      kutu.el.hidden = false; var t0 = Date.now(), dur = false;
-      var md = ui.modal({ title: t('la.ses.hepsiniHazirla'), icon: 'download', body: kutu.el, buttons: [{ label: t('la.durdur'), cls: 'ghost', onClick: function () { dur = true; } }] });
-      for (var i = 0; i < hepsi.length && !dur; i++) {
-        try { await sesAl(hepsi[i], 1, m); if (i % 3 === 0) await sesAl(hepsi[i], 0.75, m).catch(function () { }); } catch (e) { if (/AZURE_(401|403)/.test(String(e.message))) { ui.toast(String(e.message), 'error'); break; } }
-        var sn = (Date.now() - t0) / 1000;
-        kutu.title(t('la.ses.hazirlaniyor', { m: t('la.ses.m.' + m) }));
-        kutu.set({ done: i + 1, total: hepsi.length, pct: (i + 1) / hepsi.length * 100, remaining: hepsi.length - i - 1, speed: 0 }, {});
-        kutu.el.querySelector('.update-detail').textContent = (i + 1) + ' / ' + hepsi.length + ' · ' + Math.round((i + 1) / Math.max(1, sn) * 60) + ' ' + t('la.ses.dakikada');
-      }
-      md.close(); ui.toast(t('la.ses.hazirlandi'), 'ok'); K.bildir(t('la.app'), t('la.ses.hazirlandi')); ciz();
     }
     ciz();
     return c;
   }
 
   K.ses = { cal: cal, dugme: dugme, durdur: durdur, sirali: sirali, surekli: surekli, surekliDugme: surekliDugme, uzunDinlemeSayfa: uzunDinlemeSayfa,
-    kayitBaslat: kayitBaslat, tani: tani, taniVar: taniVar, hedefZarf: hedefZarf, ritimPuan: ritimPuan, kart: kart, durumYenile: durumYenile, tarayiciKonus: tarayiciKonus, wavYaz: wavYaz };
+    kayitBaslat: kayitBaslat, tani: tani, taniVar: taniVar, hedefZarf: hedefZarf, ritimPuan: ritimPuan, kart: kart, durumYenile: durumYenile, hazirla: HZ, tarayiciKonus: tarayiciKonus, wavYaz: wavYaz };
   durumYenile();
+  // açılıştan biraz sonra eksik sesleri sessizce tamamla (hazırsa hiçbir şey yapmaz)
+  if (api && !window.LA_SMOKE_NO_BG) setTimeout(function () { HZ.baslat(); }, 6000);
 })();

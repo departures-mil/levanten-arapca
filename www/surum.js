@@ -1,6 +1,6 @@
 /* OTOMATİK: node tools/surum.js (kaynak: package.json + release-notes.json). Elle düzenlemeyin. */
 window.APP_RELEASE = {
- "version": "1.0.2",
+ "version": "1.0.3",
  "notes": {
   "tr": "Çevrimdışı yapay zekâ paketleri (hızlı çeviri NLLB-200 3,5 GB, OCR vb.) bilgisayarınızdaki başka bir programda (Falcon Ofis, Atölye Çıkış Raporu…) zaten inmişse artık yeniden indirilmez: program açılırken onları bulur ve aynı dosyaları kullanır, disk alanı iki kez harcanmaz. Çeviri kütüphanesi genişledi: havacılık ve teknik terimler kaldı, yanına günlük konuşma (selamlaşma, nezaket, aile, çarşı, misafirlik) ve resmi ilişkiler (resmî daire, dilekçe, randevu, taziye, tebrik, hitap ve unvanlar) eklendi; arşivdeki ifadeler çeviride İdlib ağzıyla döner. Sözlüğe 55 yeni resmi yazışma ve nezaket ifadesi eklendi.",
   "en": "Offline AI packs (fast translation NLLB-200 3.5 GB, OCR, etc.) already downloaded by another of your programs (Falcon Ofis, Atölye Çıkış Raporu…) are no longer downloaded again: the program finds and reuses the same files on start-up without using extra disk space. The translation library grew: aviation and technical terms remain, plus everyday conversation (greetings, courtesy, family, market, hospitality) and formal relations (government offices, petitions, appointments, condolences, congratulations, forms of address); archive expressions come back in Idlib dialect. 55 new formal-correspondence and courtesy expressions in the dictionary.",
