@@ -22,7 +22,10 @@ const REL = 'https://github.com/departures-mil/levanten-arapca/releases/download
 
 function install(opt) {
   const { app, ipcMain } = opt;
-  const root = opt.dir || path.join(app.getPath('userData'), 'ses-paketleri');
+  // Ses paketleri ortak çevrimdışı depoda (D:\ClaudeCevrimdisiPaketler\levanten-ses gibi); eski <userData>/ses-paketleri yeniden inmeden taşınır
+  const eskiKok = path.join(app.getPath('userData'), 'ses-paketleri');
+  let root = opt.dir;
+  if (!root) { try { root = require('./cekirdek/yerel-zeka/fc-paket-deposu').alt('levanten-ses'); } catch (e) { root = eskiKok; } }
   const cache = path.join(app.getPath('userData'), 'ses-onbellek');
   const listeners = new Set();
   let manifest = null, busy = null, iptal = false;
@@ -131,12 +134,44 @@ function install(opt) {
   function tmp(ext) { return path.join(os.tmpdir(), 'la-' + process.pid + '-' + crypto.randomBytes(6).toString('hex') + ext); }
   const anahtar = (k) => crypto.createHash('sha1').update(String(k)).digest('hex');
 
+  // ---- Arka plan bekçisi: eski klasörü taşı, eksik ses paketlerinin hepsini indir, bitince bildir ----
+  async function bekci() {
+    try {
+      if (path.resolve(root) !== path.resolve(eskiKok) && fs.existsSync(eskiKok)) {
+        const deposu = require('./cekirdek/yerel-zeka/fc-paket-deposu');
+        const eski = readJson(path.join(eskiKok, 'durum.json'), { packs: {} });
+        for (const id of Object.keys(eski.packs || {})) {
+          const k = path.join(eskiKok, id); if (!fs.existsSync(k)) continue;
+          if (state().packs[id] && fs.existsSync(path.join(root, id))) { fs.rmSync(k, { recursive: true, force: true }); continue; }
+          try { emit({ tur: 'aktariliyor', paket: id }); await deposu.aktar(k, path.join(root, id), true); const s = state(); s.packs[id] = eski.packs[id]; saveState(s); } catch (e) { console.error('[ses] aktarılamadı', id, e && e.message); }
+        }
+        try { if (!fs.readdirSync(eskiKok).some((x) => x !== 'durum.json')) fs.rmSync(eskiKok, { recursive: true, force: true }); } catch (e) { }
+      }
+      if (readJson(path.join(root, 'ayar.json'), {}).otomatik === false) return planla(6 * 3600e3);
+      manifest = null; const m = await loadManifest(), s = state();
+      const eksik = Object.keys(m.packs || {}).filter((id) => !s.packs[id] || !fs.existsSync(path.join(root, id)) || String(s.packs[id].version) !== String(m.packs[id].version || 1));
+      if (!eksik.length) return planla(6 * 3600e3);
+      if (busy) return planla(10 * 60e3);
+      const r = await kur(eksik);
+      if (!r.ok) return planla(10 * 60e3);
+      try {
+        const { Notification } = require('electron'); const l = String(app.getLocale() || 'tr').slice(0, 2);
+        const t = l === 'ar' ? ['حزم الصوت جاهزة', 'تم تثبيت ' + eksik.length + ' حزمة صوتية دون اتصال.'] : l === 'en' ? ['Voice packs ready', eksik.length + ' offline voice pack(s) installed.'] : ['Ses paketleri hazır', eksik.length + ' çevrimdışı ses paketi kuruldu. Konum: ' + root];
+        if (Notification.isSupported()) new Notification({ title: t[0], body: t[1] }).show();
+      } catch (e) { }
+      planla(6 * 3600e3);
+    } catch (e) { planla(10 * 60e3); } // internet yok: 10 dk sonra kaldığı yerden
+  }
+  let bekciZ = null;
+  function planla(ms) { clearTimeout(bekciZ); bekciZ = setTimeout(bekci, ms); if (bekciZ.unref) bekciZ.unref(); }
+  if (opt.bekci !== false) planla(25000);
+
   ipcMain.handle('ses:durum', async (e) => {
     listeners.add(e.sender);
     const y = yollar();
     let m = null; try { m = await loadManifest(); } catch (err) { }
     const boyut = {}; if (m && m.packs) Object.keys(m.packs).forEach((id) => { boyut[id] = m.packs[id].files.reduce((a, f) => a + (f.size || 0), 0); });
-    return { piper: !!(y.piper && y.ses), whisper: !!(y.whisper && y.model), gercek: !!y.gercek, kurulu: state().packs, boyut, manifest: !!m, mesgul: !!busy, platform: process.platform };
+    return { piper: !!(y.piper && y.ses), whisper: !!(y.whisper && y.model), gercek: !!y.gercek, kurulu: state().packs, boyut, manifest: !!m, mesgul: !!busy, platform: process.platform, kok: root };
   });
   ipcMain.handle('ses:kur', (e, ids) => { listeners.add(e.sender); return kur(Array.isArray(ids) ? ids : []); });
   ipcMain.handle('ses:iptal', () => { iptal = true; return true; });

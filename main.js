@@ -83,7 +83,7 @@ app.whenReady().then(() => {
   if (!gotLock) return;
   lan.install({ app, ipcMain });
   ses.install({ app, ipcMain });
-  try { paylasilanZekaPaketleri(); } catch (e) { console.error('paket paylaşımı', e && e.message); }
+  // v1.0.3: paketler ortak depoda (cekirdek/yerel-zeka/fc-paket-deposu); eski kopyalar orada yeniden inmeden alınır
   try { require('./cekirdek/yerel-zeka/fc-yerel-zeka-main').install({ app, ipcMain }); } catch (e) { console.error('yerel zeka', e && e.message); }
   createWindow();
   app.on('activate', () => { if (!win || win.isDestroyed()) createWindow(); });
