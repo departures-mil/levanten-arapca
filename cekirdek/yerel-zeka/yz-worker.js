@@ -83,11 +83,19 @@ function llm() {
   const load = () => {
     if (!llmP) llmP = (async () => {
       const L = await import(pathToFileURL(rtRequire.resolve('node-llama-cpp')).href);
-      const gpu = D.gpu === false ? false : 'auto';
-      let llama; try { llama = await L.getLlama({ gpu, build: 'never', logLevel: 'error', progressLogs: false }); } catch (e) { llama = await L.getLlama({ gpu: false, build: 'never', logLevel: 'error', progressLogs: false }); }
-      const model = await llama.loadModel({ modelPath: file, gpuLayers: gpu === false ? 0 : 'auto' });
-      const ctx = await model.createContext({ contextSize: 8192, sequences: 1 });
-      return { L, llama, model, ctx };
+      const options = { build: 'never', logLevel: 'error', progressLogs: false };
+      async function init(gpu) {
+        const llama = await L.getLlama({ ...options, gpu });
+        const model = await llama.loadModel({ modelPath: file, gpuLayers: llama.gpu ? 'auto' : 0 });
+        try {
+          const ctx = await model.createContext({ contextSize: 8192, sequences: 1, threads: Math.min(8, require('os').availableParallelism()) });
+          return { L, llama, model, ctx };
+        } catch (error) { await model.dispose(); throw error; }
+      }
+      if (D.gpu !== false) {
+        try { return await init('auto'); } catch (error) { /* Aygıt belleği yetersizse işlemciyi kullan. */ }
+      }
+      return init(false);
     })();
     llmP.catch(() => { llmP = null; });
     return llmP;

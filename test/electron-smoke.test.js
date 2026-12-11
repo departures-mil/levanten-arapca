@@ -49,6 +49,34 @@ test('Electron: pencere yüklenir, çekirdek başlar, tam ekran, içerik ve ana 
   assert.strictEqual(o.ok, true);
 });
 
+test('Electron: Güncelle tek tıkla devam eden denetimi bekler ve yeni sürümü kurar', { skip, timeout: 220000 }, () => {
+  const o = calistir({ LA_SHOT_JS: `(async () => {
+    const bytes = new Uint8Array([1, 2, 3]);
+    const sha256 = await FC.updater.sha256(bytes);
+    let checks = 0, installs = 0, giveManifest;
+    const manifest = new Promise((resolve) => { giveManifest = resolve; });
+    FC.updater._config({ app: 'levanten-arapca', repo: 'levanten-arapca', version: APP_RELEASE.version, autoInstall: false,
+      fetch: async (url) => {
+        if (url.endsWith('/latest.json')) { checks++; return manifest; }
+        return new Response(bytes);
+      }
+    });
+    FC.host.update.installFull = async (download, meta) => {
+      if (download.join(',') !== bytes.join(',') || meta.version !== '99.0.0') throw new Error('Beklenmeyen paket');
+      installs++;
+      return 'restarting';
+    };
+    const checked = FC.updater.check({ silent: true });
+    document.querySelector('#topbar .update-act').click();
+    giveManifest(Response.json({ schema: 1, app: 'levanten-arapca', version: '99.0.0',
+      assets: { 'win-app': { file: 'app.asar', size: bytes.length, sha256 } } }));
+    await checked;
+    for (let i = 0; i < 100 && FC.updater.state().status !== 'restarting'; i++) await new Promise((r) => setTimeout(r, 20));
+    return { checks, installs, status: FC.updater.state().status };
+  })()` });
+  assert.deepStrictEqual(o.jsOut, { checks: 1, installs: 1, status: 'restarting' });
+});
+
 test('Electron: bütün sayfalar ve sekmeler hatasız çizilir, alıştırma çalışır, PDF üretilir, birleştirme', { skip, timeout: 220000 }, () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'la-out-'));
   const jsFile = path.join(out, 'test.js');

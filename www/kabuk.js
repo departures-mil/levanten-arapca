@@ -70,6 +70,7 @@
     var seri = el('span.la-seri-top', { id: 'laSeri', title: t('la.seri') });
     tb = FC.topbar.mount(document.getElementById('topbar'), {
       before: [seri, FC.announcements.button()],
+      oneClickUpdate: FC.host.kind === 'electron',
       sync: { state: 'off', onClick: function () { K.esitle.sync(true); } },
       lan: { state: 'off', onClick: function () { K.wifi.dialog(); } }
     });
@@ -81,7 +82,7 @@
   };
 
   async function start() {
-    FC.init({ app: APP, repo: REPO, version: VER, setupChannel: 'win-setup', announcements: true, whatsnew: false, onboarding: false });
+    FC.init({ app: APP, repo: REPO, version: VER, setupChannel: 'win-setup', autoInstall: FC.host.kind !== 'electron', announcements: true, whatsnew: false, onboarding: false });
     await K.load();
     K.renderNav(); topbar(); K.render();
     K.gunlukEkle({ dk: 0 });

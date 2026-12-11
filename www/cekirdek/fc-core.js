@@ -766,7 +766,7 @@
   'use strict';
   var FC = g.FC = g.FC || {};
   var OWNER = 'departures-mil';
-  var cfg = {}, timer = null, subs = [], running = false;
+  var cfg = {}, timer = null, subs = [], running = false, checking = null;
   var state = { status: 'idle', current: '', plan: null, progress: null, mode: null, error: null, checkedAt: null };
 
   /* ---------- saf yardımcılar (test edilir) ---------- */
@@ -857,13 +857,14 @@
   /** Denetle. {silent:true} arka plan denetimi: hata kullanıcıya gösterilmez. */
   async function check(o) {
     o = o || {};
-    if (running || state.status === 'checking' || state.status === 'queued' || state.status === 'ready') return state.plan;
+    if (running || state.status === 'queued' || state.status === 'ready' || state.status === 'restarting') return state.plan;
     if (!cfg.repo && !cfg.manifestUrl) return null;
-    if (!online()) { if (!o.silent) set({ error: 'OFFLINE' }); return state.plan; }
+    if (!online()) { if (!o.silent) set({ status: 'error', error: 'OFFLINE' }); return null; }
     var prev = state.status;
     if (!o.silent) set({ status: 'checking', error: null });
+    if (!checking) checking = loadManifest().finally(function () { checking = null; });
     try {
-      var man = await loadManifest(), op = opts();
+      var man = await checking, op = opts();
       var p = man ? plan(man, op) : null;
       if (p && FC.storage) FC.storage.set('whatsnew.pending', { version: p.version, notes: p.notes });
       var bgOk = p && canBackground();
@@ -911,14 +912,14 @@
   }
   /** Tek tuş: her şeyi yapar. Yama yolunda herhangi bir hata → tam dosya. Hazırlanmış güncelleme varsa hemen kurar. */
   async function run() {
-    if (running) return;
+    if (running || state.status === 'restarting') return;
     var h = host();
     if (state.status === 'ready' && h.update && h.update.applyStaged) {
       try { set({ status: 'restarting' }); await h.update.applyStaged(); return 'staged'; }
       catch (e) { set({ status: 'available' }); }
     }
-    var p = state.plan || (await check());
-    if (!p) return;
+    var p = state.status === 'available' && state.plan || (await check());
+    if (!p || running || state.status === 'restarting') return;
     if (state.status === 'ready') return run();
     if (!h.can || !h.can.update) {
       set({ status: 'available' });
@@ -2396,13 +2397,17 @@
             pbox.el.querySelector('.update-detail').textContent = T('fc.update.press') + ' · ' + FC.progress.mb(p.size) + (p.mode === 'patch' ? ' · ' + T('fc.update.patchMode') : '');
             floatBtns.appendChild(el('button.btn.small.primary', { type: 'button', html: icon('download') + ui.esc(T('fc.update')), onclick: function () { FC.updater.run().catch(function () {}); } }));
           } else if (s === 'none') { pbox.busy(T('fc.update.none', { v: us.current })); pbox.el.querySelector('.update-bar').hidden = true; }
-          else if (s === 'error' || us.error) { pbox.busy(FC.updater.errorText(us.error)); pbox.el.querySelector('.update-bar').hidden = true; floatBtns.appendChild(el('button.btn.small', { type: 'button', text: T('fc.retry'), onclick: function () { FC.updater.check(); } })); }
+          else if (s === 'error' || us.error) { pbox.busy(FC.updater.errorText(us.error)); pbox.el.querySelector('.update-bar').hidden = true; floatBtns.appendChild(el('button.btn.small', { type: 'button', text: T('fc.retry'), onclick: function () { if (o.oneClickUpdate) ub.click(); else FC.updater.check(); } })); }
           if (s !== 'checking' && s !== 'available') { clearTimeout(hideT); hideT = setTimeout(function () { showResult = false; float.hidden = true; }, 5000); }
         } else float.hidden = true;
         var bb = pbox.el.querySelector('.update-bar'); if (bb && (busy(s) || s === 'checking')) bb.hidden = false;
       }
       ub.addEventListener('click', function () {
-        if (us.status === 'available' || us.status === 'ready') { showResult = false; FC.updater.run().catch(function () { showResult = true; drawUpdate(); }); }
+        if (o.oneClickUpdate && !us.bg) {
+          clearTimeout(hideT); showResult = true;
+          FC.updater.run().catch(function () {}); drawUpdate();
+        }
+        else if (us.status === 'available' || us.status === 'ready') { showResult = false; FC.updater.run().catch(function () { showResult = true; drawUpdate(); }); }
         else if (us.bg) { showResult = true; drawUpdate(); }   // arka plandaki indirmenin ilerlemesini göster
         else { showResult = true; FC.updater.check(); drawUpdate(); }
       });
@@ -2463,7 +2468,7 @@
     FC.i18n.apply(); FC.look.init();
     if (FC.contact) FC.contact.init({ app: o.app, version: v });
     if (FC.crash && o.crash !== false) FC.crash.init({ app: o.app, version: v });
-    if (FC.updater && o.update !== false && (o.repo || o.manifestUrl)) FC.updater.start({ repo: o.repo, owner: o.owner, app: o.app, version: v, channel: o.channel, setupChannel: o.setupChannel, manifestUrl: o.manifestUrl });
+    if (FC.updater && o.update !== false && (o.repo || o.manifestUrl)) FC.updater.start({ repo: o.repo, owner: o.owner, app: o.app, version: v, channel: o.channel, setupChannel: o.setupChannel, manifestUrl: o.manifestUrl, autoInstall: o.autoInstall });
     var wn = FC.whatsnew && o.whatsnew !== false ? FC.whatsnew.start(Object.assign({}, typeof o.whatsnew === 'object' && o.whatsnew ? o.whatsnew : {}, { version: v })) : false;
     if (FC.announcements && o.announcements) FC.announcements.start({ app: o.app, version: v, onUpdate: function () { FC.updater.run().catch(function () {}); } });
     if (FC.agent && o.agent !== false) FC.agent.start(Object.assign({ app: o.app, version: v }, o.agent || {}));

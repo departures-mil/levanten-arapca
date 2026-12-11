@@ -53,6 +53,41 @@
   }
 
   let stCache = null, stAt = 0, lastMem = null;
+  function showTranslationReview(review, lang) {
+  if (review?.status !== 'review' || !document.body) return;
+  const labels = {
+    tr: ['Çeviriyi kontrol edin', 'sayı veya yüzde', 'birim', 'belge kodu', 'önce/sonra', 'alt/üst sınır', 'iş günü/takvim günü', 'sözlük terimi', 'liste düzeni', 'Kapat'],
+    en: ['Review translation', 'number or percentage', 'unit', 'reference code', 'before/after', 'minimum/maximum', 'working/calendar days', 'glossary term', 'list structure', 'Dismiss'],
+    ar: ['راجع الترجمة', 'رقم أو نسبة', 'وحدة', 'رمز مستند', 'قبل/بعد', 'حد أدنى/أقصى', 'أيام عمل/تقويمية', 'مصطلح', 'تنسيق القائمة', 'إغلاق'],
+  };
+  const keys = ['numbers', 'units', 'codes', 'timing', 'limit', 'dayType', 'terms', 'list'];
+  const t = labels[lang] || labels.tr;
+  const found = review.issues.map((item) => item.kind).filter((kind) => keys.includes(kind));
+  const previous = document.getElementById('fcyz-translation-review');
+  const box = previous || document.createElement('aside');
+  if (!previous) {
+    box.id = 'fcyz-translation-review';
+    box.setAttribute('role', 'status');
+    box.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    Object.assign(box.style, {
+      position: 'fixed', insetInlineEnd: '1rem', bottom: '1rem', zIndex: '10000',
+      maxWidth: 'min(28rem, calc(100vw - 2rem))', padding: '.65rem .85rem',
+      background: 'Canvas', color: 'CanvasText', border: '1px solid #b97800',
+      borderRadius: '.5rem', boxShadow: '0 2px 10px #0003',
+    });
+    const caption = document.createElement('span');
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = t[9];
+    close.style.marginInlineStart = '.5rem';
+    close.addEventListener('click', () => box.remove());
+    box.append(caption, close);
+    document.body.appendChild(box);
+  }
+  const all = [...new Set([...(box.dataset.issues || '').split(',').filter(Boolean), ...found])];
+  box.dataset.issues = all.join(',');
+  box.firstChild.textContent = t[0] + (all.length ? ' · ' + all.map((key) => t[keys.indexOf(key) + 1]).join(', ') : '');
+}
   const FCYZ = {
     available: () => !!B(),
     title: (o) => L[langOf(o)].title,
@@ -74,6 +109,7 @@
       const memory = o.memory && o.memory !== lastMem ? o.memory : undefined;
       const r = await B().cevir({ text, from: from || 'auto', to, memory, ollama: o.ollama, llm: o.llm, domain: o.domain });
       if (memory) lastMem = memory;
+      showTranslationReview(r.review, langOf(o));
       return r;
     },
     card(o) {

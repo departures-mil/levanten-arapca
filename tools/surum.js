@@ -14,7 +14,8 @@ const SEMVER = /^\d+\.\d+\.\d+$/;
 function render() {
   const pkg = JSON.parse(fs.readFileSync(PKG, 'utf8'));
   if (!SEMVER.test(pkg.version)) throw new Error('package.json version X.Y.Z olmalı: ' + pkg.version);
-  const notes = JSON.parse(fs.readFileSync(NOTES, 'utf8'));
+  const history = JSON.parse(fs.readFileSync(NOTES, 'utf8'));
+  const notes = history[pkg.version] || history;
   for (const l of ['tr', 'en', 'ar']) if (typeof notes[l] !== 'string' || !notes[l].trim()) throw new Error('release-notes.json: "' + l + '" eksik');
   return '/* OTOMATİK: node tools/surum.js (kaynak: package.json + release-notes.json). Elle düzenlemeyin. */\n' +
     'window.APP_RELEASE = ' + JSON.stringify({ version: pkg.version, notes: { tr: notes.tr, en: notes.en, ar: notes.ar } }, null, 1) + ';\n';
