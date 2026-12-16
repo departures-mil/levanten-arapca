@@ -40,20 +40,17 @@
   async function sesAl(ar, hiz, yalniz, yerel) {
     var list = yalniz ? [yalniz] : motorlar(), son = null;
     if (yerel) {
-      list = list.filter(function (m) { return m !== 'azure'; });
-      // Azure ile daha önce üretilen dosyalar da çevrimdışı arşivden çalınabilir.
-      if (api) {
-        var kayit = await api.onbellekOku(anahtar('azure', ar, hiz)).catch(function () { return null; });
-        if (kayit) return { veri: kayit.veri, tur: kayit.tur };
-      }
+      // Yerel dosyaları denetleyen IPC çağrıları çevrimiçi paket listesini beklemez.
+      list = api ? (cfg().gercek === false ? [] : ['gercek']).concat('arsiv', 'piper', 'tarayici') : ['tarayici'];
     }
     for (var i = 0; i < list.length; i++) {
       var m = list[i];
       try {
         if (m === 'tarayici') return { tarayici: true };
         if (m === 'gercek') { var g = await api.gercek(H.normal(ar)); if (g) return { veri: g.veri, tur: g.tur, gercek: true }; continue; }
-        var k = anahtar(m, ar, hiz);
+        var k = anahtar(m === 'arsiv' ? 'azure' : m, ar, hiz);
         if (api) { var c = await api.onbellekOku(k); if (c) return { veri: c.veri, tur: c.tur, motor: m }; }
+        if (m === 'arsiv') continue;
         var v = m === 'azure' ? await azureUret(ar, hiz) : await api.piper({ metin: ar, hiz: hiz });
         var tur = m === 'azure' ? 'mp3' : 'wav';
         if (api) api.onbellekYaz(k, v, tur);

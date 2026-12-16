@@ -1,4 +1,9 @@
 {
+  "1.0.10": {
+    "tr": "Bugünkü 10 Dakika, vadesi gelen kartları, son hataları ve iki dinleme sorusunu birleştirir. Dinleme, ilk açılışta da çevrimiçi paket listesini beklemeden mevcut yerel sesi çalar.",
+    "en": "Today's 10 Minutes combines due reviews, recent mistakes, and two listening questions. Listening plays available local audio on first launch without waiting for the online pack list.",
+    "ar": "تجمع «عشر دقائق اليوم» بين المراجعة المستحقة والأخطاء الأخيرة وسؤالَي استماع. يمكن تشغيل الصوت المحلي المتاح منذ بدء التطبيق دون انتظار قائمة الحزم عبر الإنترنت."
+  },
   "1.0.9": {
     "tr": "Ana sayfadaki Bugünkü 10 Dakika, vadesi gelen kartları, son hataları ve iki dinleme sorusunu çevrimdışı bir oturumda birleştirir.",
     "en": "Today's 10 Minutes combines due reviews, recent mistakes, and two listening questions in one offline session from Home.",
