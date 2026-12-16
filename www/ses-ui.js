@@ -37,8 +37,16 @@
     return new Uint8Array(await r.arrayBuffer());
   }
   /* bir metnin sesi: {veri:Uint8Array, tur} ya da {tarayici:true} */
-  async function sesAl(ar, hiz, yalniz) {
+  async function sesAl(ar, hiz, yalniz, yerel) {
     var list = yalniz ? [yalniz] : motorlar(), son = null;
+    if (yerel) {
+      list = list.filter(function (m) { return m !== 'azure'; });
+      // Azure ile daha önce üretilen dosyalar da çevrimdışı arşivden çalınabilir.
+      if (api) {
+        var kayit = await api.onbellekOku(anahtar('azure', ar, hiz)).catch(function () { return null; });
+        if (kayit) return { veri: kayit.veri, tur: kayit.tur };
+      }
+    }
     for (var i = 0; i < list.length; i++) {
       var m = list[i];
       try {
@@ -55,14 +63,14 @@
     if (son) throw son;
     return { tarayici: true };
   }
-  function tarayiciKonus(metin, dil, hiz) {
+  function tarayiciKonus(metin, dil, hiz, yerel) {
     return new Promise(function (res) {
       try {
         var s = window.speechSynthesis; if (!s) return res(false);
         var u = new SpeechSynthesisUtterance(metin); u.lang = dil || 'ar-SY'; u.rate = hiz || 1;
-        var v = s.getVoices().filter(function (x) { return x.lang && x.lang.toLowerCase().indexOf((dil || 'ar').slice(0, 2)) === 0; });
+        var v = s.getVoices().filter(function (x) { return (!yerel || x.localService) && x.lang && x.lang.toLowerCase().indexOf((dil || 'ar').slice(0, 2)) === 0; });
         var tercih = v.filter(function (x) { return /SY|LB|JO/i.test(x.lang); })[0] || v[0];
-        if (tercih) u.voice = tercih; else if (dil && dil.indexOf('ar') !== 0) return res(false);
+        if (tercih) u.voice = tercih; else if (yerel || (dil && dil.indexOf('ar') !== 0)) return res(false);
         u.onend = function () { res(true); }; u.onerror = function () { res(false); };
         s.speak(u);
       } catch (e) { res(false); }
@@ -80,9 +88,9 @@
     try { if (audio) audio.pause(); } catch (e) { }
     var hiz = o.hiz || (cfg().yavas ? 0.7 : 1);
     var s;
-    try { s = await sesAl(ar, hiz); } catch (e) { s = { tarayici: true, hata: e }; }
+    try { s = await sesAl(ar, hiz, null, o.yerel); } catch (e) { s = { tarayici: true, hata: e }; }
     if (no !== iptalNo) return false;
-    if (s.tarayici) { var ok = await tarayiciKonus(ar, 'ar-SY', hiz); if (!ok && !o.sessiz) sesYokUyar(); return ok; }
+    if (s.tarayici) { var ok = await tarayiciKonus(ar, 'ar-SY', hiz, o.yerel); if (!ok && !o.sessiz) sesYokUyar(); return ok; }
     return new Promise(function (res) {
       var url = URL.createObjectURL(new Blob([s.veri], { type: s.tur === 'mp3' ? 'audio/mpeg' : 'audio/wav' }));
       audio = audio || new Audio();

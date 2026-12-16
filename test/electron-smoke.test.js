@@ -77,6 +77,42 @@ test('Electron: Güncelle tek tıkla devam eden denetimi bekler ve yeni sürüm�
   assert.deepStrictEqual(o.jsOut, { checks: 1, installs: 1, status: 'restarting' });
 });
 
+test('Electron: Bugünkü 10 Dakika çevrimdışı tekrar, hata ve dinleme akışını tamamlar', { skip, timeout: 220000 }, () => {
+  const o = calistir({ LA_SHOT_JS: `(async () => {
+    Object.defineProperty(navigator, 'onLine', { value: false });
+    FC.i18n.set('tr');
+    const sesler = [];
+    AC.ses.cal = async (metin, sec) => { sesler.push(sec.yerel); return sesler.length > 1; };
+    const [kart, hata] = AC.D.sozluk;
+    AC.kartEkle(kart.id, true);
+    AC.hataEkle({ ref: hata.id, tur: 'anlam' }, 'yanlış');
+    AC.go('ana');
+    document.querySelector('.la-on-dakika button').click();
+    const bolumler = [], gizli = [];
+    for (let i = 0; i < 4; i++) {
+      bolumler.push(document.querySelector('.la-adim.simdi').textContent);
+      const dinle = document.querySelector('.la-buyuk-ses');
+      if (dinle) {
+        gizli.push(document.querySelector('.la-cevap').hidden);
+        dinle.click();
+        await Promise.resolve();
+        await Promise.resolve();
+      }
+      document.querySelector('.la-secenek').click();
+      document.querySelector('.la-soru-alt .primary').click();
+    }
+    const sonuc = !!document.querySelector('.la-sonuc');
+    document.querySelector('.la-sonuc .primary').click();
+    return { bolumler, gizli, sesler, sonuc, tamam: AC.gunluk().onDakika,
+      ana: document.querySelector('.la-on-dakika p').textContent };
+  })()` });
+  assert.deepStrictEqual(o.jsOut, {
+    bolumler: ['Aralıklı tekrar', 'Son hatalar', 'Dinleme', 'Dinleme'],
+    gizli: [true, true], sesler: [true, true], sonuc: true, tamam: 1,
+    ana: 'Bugünkü oturumu tamamladın.'
+  });
+});
+
 test('Electron: bütün sayfalar ve sekmeler hatasız çizilir, alıştırma çalışır, PDF üretilir, birleştirme', { skip, timeout: 220000 }, () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'la-out-'));
   const jsFile = path.join(out, 'test.js');

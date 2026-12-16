@@ -310,6 +310,7 @@
   SAYFA.ana = function (c) {
     var p = profil(), g = gunluk(), hedef = p.hedef || 50;
     var w = el('div.la-ana');
+    if (FC.host.kind === 'electron') AC.calis.onDakikaKart(w);
     var ust = el('div.la-ana-ust');
     var hk = el('section.card.la-hedef-kart');
     var yuzde = Math.min(100, Math.round((g.xp || 0) / hedef * 100));

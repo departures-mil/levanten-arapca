@@ -76,6 +76,7 @@
 /* ana sayfa */
 .la-ana-ust { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 16px; }
 .la-ana .card { margin: 0; }
+.la-ana .la-on-dakika { margin-bottom: 16px; }
 .la-vurgu { border-color: var(--accent-line); background: var(--accent-soft); margin-bottom: 16px; }
 .la-buyuk-sayi { font-size: 2.6rem; font-weight: 800; line-height: 1.1; color: var(--accent); font-variant-numeric: tabular-nums; }
 .la-halka { --p: 0; width: 120px; height: 120px; border-radius: 50%; display: grid; place-content: center; text-align: center; margin: 8px auto;
