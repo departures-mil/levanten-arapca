@@ -1,9 +1,9 @@
 /* OTOMATİK: node tools/surum.js (kaynak: package.json + release-notes.json). Elle düzenlemeyin. */
 window.APP_RELEASE = {
- "version": "1.0.11",
+ "version": "1.0.12",
  "notes": {
-  "tr": "Bölgesel telaffuzları dinleyin.",
-  "en": "Listen to regional pronunciations.",
-  "ar": "استمع إلى النطق المحلي."
+  "tr": "Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir.",
+  "en": "Choose to install or defer a new update at startup.",
+  "ar": "اختر تثبيت التحديث الجديد أو تأجيله عند بدء التشغيل."
  }
 };
