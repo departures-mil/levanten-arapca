@@ -61,6 +61,8 @@
     'la.cz.ai': ["Yapay zekâ ile ayrıntılı açıkla", "Explain in detail with AI", "اشرح بالتفصيل بالذكاء الاصطناعي"],
     'la.k.fusha': ["Fasih (MSA)", "Standard Arabic (MSA)", "الفصحى"], 'la.k.okunusKolay': ["Kolay okunuş", "Easy reading", "النطق المبسّط"], 'la.k.arabizi': ["Arabizi", "Arabizi", "العربيزي"],
     'la.k.seviye': ["Seviye", "Level", "المستوى"], 'la.k.konu': ["Konu", "Topic", "الموضوع"], 'la.k.not': ["Not", "Note", "ملاحظة"], 'la.k.bolge': ["Bölge farkları", "Regional variants", "الفروق المناطقية"],
+    'la.k.bolgeDinle': ['Bölgeye göre dinle', 'Listen to regional forms', 'استمع إلى الصيغ المناطقية'],
+    'la.k.bolgeSesNot': ['Sözlükteki bölgesel biçimleri seçili sentetik ses okur.', 'The selected synthetic voice reads the regional forms in the dictionary.', 'يقرأ الصوت الاصطناعي المحدد الصيغ المناطقية الواردة في القاموس.'],
     'la.k.ornekler': ["Örnek cümleler", "Example sentences", "جمل أمثلة"], 'la.k.kokAile': ["Aynı kökten kelimeler", "Words from the same root", "كلمات من الجذر نفسه"],
     'la.kendiKelime': ["Kendi kelimeni ekle", "Add your own word", "أضف كلمتك"], 'la.aiSor': ["Sözlükte yok — yapay zekâya sor", "Not in the dictionary — ask the AI", "غير موجود — اسأل الذكاء الاصطناعي"],
     'la.s.kalip': ["Cümle kalıpları", "Sentence patterns", "قوالب الجمل"], 'la.s.atasozu': ["Atasözleri", "Proverbs", "الأمثال"], 'la.s.deyim': ["Deyimler", "Idioms", "التعابير"],

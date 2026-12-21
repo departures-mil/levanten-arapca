@@ -189,6 +189,35 @@
   function geriDugme(f) { return el('button.btn.small.ghost', { type: 'button', html: icon('geri') + esc(t('la.geri')), onclick: f }); }
 
   /* kelime ayrıntı penceresi: anlam, fusha, bölge farkları, örnek cümleler, kök ailesi, tekrar ekle */
+  function bolgeDinle(x, ornekler) {
+    if (!x.bol) return null;
+    var ana = x.ar.split(' / ')[0];
+    var varyantlar = { idlib: [ana] };
+    x.bol.split(';').forEach(function (metin) {
+      var es = /^\s*(halep|şam|sam)\s*:\s*(.+)$/iu.exec(metin);
+      if (!es) return;
+      var bolge = es[1].toLowerCase() === 'halep' ? 'halep' : 'sam';
+      varyantlar[bolge] = es[2].split('/').map(function (v) { return v.trim(); }).filter(Boolean);
+    });
+    if (!varyantlar.halep && !varyantlar.sam) return null;
+    var soz = H.normal(ana);
+    var ornek = ornekler.find(function (c) {
+      return c.ar.split(/\s+/).some(function (w) { return H.normal(w.replace(/[؟?!.،,:;]+$/u, '')) === soz; });
+    });
+    var bolum = el('section', null, [el('h4', { text: t('la.k.bolgeDinle') }), el('p.muted', { text: t('la.k.bolgeSesNot') })]);
+    Object.keys(varyantlar).forEach(function (bolge) {
+      var satir = el('div.la-ornek', null, [el('b', { text: t('la.lehce.' + bolge) })]);
+      varyantlar[bolge].forEach(function (v) {
+        var ifade = !ornek ? v : ornek.ar.split(/(\s+)/).map(function (w) {
+          var temiz = w.replace(/[؟?!.،,:;]+$/u, '');
+          return H.normal(temiz) === soz ? v + w.slice(temiz.length) : w;
+        }).join('');
+        satir.appendChild(arSatir(ifade, { kucuk: true }));
+      });
+      bolum.appendChild(satir);
+    });
+    return bolum;
+  }
   function kelimeAc(x) {
     var body = el('div.la-kelime-detay');
     if (x.em) body.appendChild(el('div.la-emoji-buyuk', { text: x.em }));
@@ -206,6 +235,8 @@
     body.appendChild(tablo);
     var n = H.normal(x.ar.split(' / ')[0]);
     var ornek = D.cumle.concat(D.kalip).filter(function (c) { return n.length >= 2 && (' ' + H.normal(c.ar) + ' ').indexOf(' ' + n) >= 0; }).slice(0, 6);
+    var dinle = bolgeDinle(x, ornek);
+    if (dinle) body.appendChild(dinle);
     if (ornek.length) {
       body.appendChild(el('h4', { text: t('la.k.ornekler') }));
       ornek.forEach(function (c) { body.appendChild(el('div.la-ornek', null, [arSatir(c.ar, { kucuk: true }), anlamSatir(c)])); });
