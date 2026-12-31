@@ -1,4 +1,9 @@
 {
+  "1.0.14": {
+    "tr": "Genel metin çevirisinde bölüm bölüm ilerleme ve yerel modele geçiş.",
+    "en": "Section-by-section general translation with local model fallback.",
+    "ar": "ترجمة النصوص العامة على مراحل مع دعم النموذج المحلي."
+  },
   "1.0.13": {
     "tr": "Yeni sürüm bulunduğunda açılışta güncelleme veya erteleme seçeneği gösterilir.",
     "en": "Choose to install or defer a new update at startup.",

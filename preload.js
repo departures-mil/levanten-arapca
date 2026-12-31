@@ -42,3 +42,9 @@ contextBridge.exposeInMainWorld('electronAPI', {
     ekle: (ip) => ipcRenderer.invoke('lan:ekle', ip)
   }
 });
+contextBridge.exposeInMainWorld('vscodeTranslation', {
+  list: () => ipcRenderer.invoke('sections:list'),
+  key: options => ipcRenderer.invoke('sections:key', options),
+  run: options => ipcRenderer.invoke('sections:run', options),
+  cancel: id => ipcRenderer.invoke('sections:cancel', id)
+});

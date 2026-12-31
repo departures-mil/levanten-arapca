@@ -210,6 +210,7 @@
   }
   /* Çevirmen: Türkçe / İngilizce → İdlib ağzı (yapay zekâ) ; çevrimdışı: sözlük + kalıp eşleşmesi + NLLB (Fasih) */
   function ceviriSayfa(c) {
+    c.appendChild(sectionTranslationPanel(ceviriBellegi, window.vscodeTranslation));
     c.appendChild(el('p.la-aciklama', { text: t('la.ceviriAc') }));
     var yon = el('select', null, [['tr-ar', 'la.cv.trAr'], ['ar-tr', 'la.cv.arTr'], ['en-ar', 'la.cv.enAr'], ['ar-en', 'la.cv.arEn']].map(function (x) { return el('option', { value: x[0], text: t(x[1]) }); }));
     var giris = el('textarea.la-ceviri-giris', { rows: 4, dir: 'auto' });

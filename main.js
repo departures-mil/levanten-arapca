@@ -187,3 +187,6 @@ ipcMain.handle('pdf:yap', async (e, o) => {
 ipcMain.handle('bildir', (e, o) => {
   try { if (Notification.isSupported()) new Notification({ title: String(o && o.baslik || 'Levanten Arapça'), body: String(o && o.metin || ''), icon: path.join(WWW, 'assets', 'icon.png') }).show(); return true; } catch (err) { return false; }
 });
+require('./section-service').install({app, ipcMain, safeStorage:require('electron').safeStorage,
+  trusted:e => win && e.sender === win.webContents && e.senderFrame === win.webContents.mainFrame &&
+    e.senderFrame.url.split('#')[0] === require('url').pathToFileURL(path.join(WWW,'index.html')).href.split('#')[0]});
