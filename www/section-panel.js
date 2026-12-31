@@ -47,11 +47,21 @@ function bindSectionTranslation({panel, direction, input, start, outputs, memory
   panel.append(outputs);
   const examples = control('div','');
   const key = 'levanten.cv-translation.v1';
-  let draft = JSON.parse(localStorage.getItem(key) || 'null');
+  let stored = localStorage.getItem(key);
+  let draft = JSON.parse(stored || 'null');
   let controller;
   let onlineRequest;
   consent.onchange = () => { if (!consent.checked) onlineRequest?.abort(); };
-  function persist() { localStorage.setItem(key, JSON.stringify(draft)); }
+  function persist() {
+    if (localStorage.getItem(key) !== stored) {
+      controller?.abort();
+      throw Error('Taslak başka bir pencerede değişti. Çeviri formunu yeniden açın.');
+    }
+    const next = JSON.stringify({...draft, revision:(draft.revision || 0) + 1});
+    localStorage.setItem(key, next);
+    draft.revision = (draft.revision || 0) + 1;
+    stored = next;
+  }
   function render() {
     outputs.replaceChildren();
     for (const [index,row] of draft.rows.entries()) {
@@ -68,7 +78,10 @@ function bindSectionTranslation({panel, direction, input, start, outputs, memory
     control('p', Array.from(sectionCounts(draft.rows), ([name,count]) => name + ' × ' + count).join(' · '), outputs);
   }
   if (draft) { input.value = draft.text; direction.value = draft.direction; render(); }
-  cancel.onclick = () => controller?.abort();
+  cancel.onclick = () => {
+    controller?.abort();
+    if (draft) { draft.state = 'cancelled'; persist(); }
+  };
   panel.onsubmit = async event => {
     event.preventDefault();
     if (controller || !input.value.trim()) return;
@@ -77,6 +90,8 @@ function bindSectionTranslation({panel, direction, input, start, outputs, memory
       persist();
       render();
     }
+    draft.state = 'running';
+    persist();
     const [from,to] = draft.direction.split('-');
     examples.replaceChildren();
     controller = new AbortController();
@@ -135,11 +150,18 @@ function bindSectionTranslation({panel, direction, input, start, outputs, memory
           render();
         }
       });
+      if (draft.state !== 'cancelled' && (outcome !== 'cancelled' || panel.isConnected)) {
+        draft.state = outcome;
+        persist();
+      }
       if (outcome === 'complete') status.textContent = 'Tamamlandı';
       if (outcome === 'waiting') status.textContent += ' · Devam etmek için Çevir düğmesine basın';
       if (outcome === 'cancelled') status.textContent = 'İptal edildi';
     } catch(error) { status.textContent = error.message; }
     finally { observer.disconnect(); controller=null; start.disabled=input.disabled=direction.disabled=false; }
   };
+  if (draft?.state === 'running') queueMicrotask(() => {
+    if (panel.isConnected && !controller) panel.requestSubmit();
+  });
 
 }

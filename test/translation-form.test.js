@@ -4,7 +4,7 @@ const path = require('node:path');
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-function translator(t, adapter, online = true) {
+function translator(t, adapter, online = true, checkpoint) {
   const dom = new JSDOM('<main></main>', {url:'https://test.invalid', runScripts:'outside-only'});
   const w = dom.window;
   t.after(() => w.close());
@@ -25,6 +25,7 @@ function translator(t, adapter, online = true) {
   };
   w.AbortSignal = AbortSignal;
   w.AbortController = AbortController;
+  if (checkpoint) w.localStorage.setItem('levanten.cv-translation.v1', checkpoint);
   w.AC = {sayfa:{},alt:()=> 'ceviri', sekmeler:()=>el('nav'), t:x=>x, lang:()=> 'tr',
     ayar:()=>({aiOnline:online}), arSatir:text=>el('span',{text}), anlamSatir:x=>el('span',{text:x.tr}),
     D:{sozluk:[],cumle:[],diyalog:[],kalip:[{tr:'Merhaba',en:'Hello',ar:'مرحبا'}],atasozu:[],deyim:[]}};
@@ -34,7 +35,7 @@ function translator(t, adapter, online = true) {
   const find = sel => page.querySelector(sel);
   const start = find('.la-arac .primary');
   assert.equal(page.querySelectorAll('form').length,1);
-  assert.equal(page.querySelectorAll('textarea').length,1);
+  assert.equal(page.querySelectorAll('.la-ceviri-giris').length,1);
   assert.equal(start.form,find('form'));
   return {w, calls, page, find, start, input:find('.la-ceviri-giris'), status:find('[role=status]')};
 }
@@ -91,4 +92,30 @@ test('Ana düğmede çevrimdışı bellek ve NLLB, iptal ve aynı taslaktan deva
   assert.equal(ui.find('.la-ceviri-cikti textarea').value,'مرحبا!');
   assert.match(ui.page.textContent,/synthetic-mt · nllb:cpu · çevrimdışı × 1/);
   assert.ok(ui.page.textContent.includes('la.cv.fasihNot'));
+});
+
+
+test('Yeni pencere revizyonlu işi yalnız kalan satırdan çevrimdışı sürdürür', async t => {
+  const key = 'levanten.cv-translation.v1';
+  const result = {text:'onaylanan', source:'test', complete:true};
+  const before = translator(t, ({text}) => text === 'bir' ? result : new Promise(()=>{}));
+  before.input.value = 'bir\niki';
+  before.start.click();
+  await tick();
+  const edit = before.find('.la-ceviri-cikti textarea');
+  edit.value = 'düzeltme';
+  edit.dispatchEvent(new before.w.Event('input'));
+  const saved = before.w.localStorage.getItem(key);
+  before.w.close();
+
+  const after = translator(t, () => result, true, saved);
+  await tick();
+  assert.deepEqual(after.calls,[['iki','offline']]);
+  const done = JSON.parse(after.w.localStorage.getItem(key));
+  assert.ok(done.revision > JSON.parse(saved).revision);
+  assert.equal(done.rows[0].result.text, 'düzeltme');
+  assert.equal(done.state, 'complete');
+  const paused = translator(t, () => result, true, JSON.stringify({...JSON.parse(saved),state:'cancelled'}));
+  await tick();
+  assert.deepEqual(paused.calls, []);
 });
