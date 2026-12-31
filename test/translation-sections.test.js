@@ -57,6 +57,21 @@ test('VS Code kataloğu her çağrıda okunur ve çevrimdışı istek yalnız be
   const result = await run({mode:'offline'});
   assert.equal(result.complete,true);
   assert.match(result.source,/qwen3.5-9b/);
+  const events = [];
+  t.mock.method(global,'fetch',async (url,options) => {
+    assert.equal(url, remote.url);
+    const body = JSON.parse(options.body);
+    assert.match(body.messages[0].content,/Idlib/);
+    assert.equal(body.messages[1].content,'I study Arabic at a language club.');
+    return {ok:true,json:async()=>({model:'synthetic-serving-model',choices:[{finish_reason:'stop',
+      message:{content:JSON.stringify({ar:'بتعلّم عربي',fusha:'أتعلم العربية',note:'Study example'})}}]})};
+  });
+  const study = await handlers['sections:run']({sender:{send:(channel,payload)=>events.push([channel,payload])}},
+    {id:'study',mode:'online',consent:true,token:item.token,from:'en',to:'ar',text:'I study Arabic at a language club.',study:true});
+  assert.deepEqual(events,[['sections:progress',{requestId:'study',source:'https://example.invalid · synthetic · çevrimiçi'}]]);
+  assert.equal(study.fusha,'أتعلم العربية');
+  assert.equal(study.text,'بتعلّم عربي');
+  assert.match(study.source,/synthetic-serving-model/);
   configure([remote]);
   await assert.rejects(run({mode:'offline'}));
 });

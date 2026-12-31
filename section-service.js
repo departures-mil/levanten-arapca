@@ -26,7 +26,7 @@ function install({app, ipcMain, safeStorage, trusted}) {
   const readKeys = () => fs.existsSync(keyFile) ? JSON.parse(fs.readFileSync(keyFile,'utf8')) : {};
   const bind = (name, callback) => ipcMain.handle('sections:'+name,(event, payload) => {
     if (!trusted(event)) throw Error('Geçersiz pencere');
-    return callback(payload);
+    return callback(payload,event);
   });
   const remote = token => catalog().find(m => !m.local && m.token === token);
   bind('list', () => catalog().filter(m=>!m.local).map(({token,id,origin})=>({token,id,origin})));
@@ -39,7 +39,7 @@ function install({app, ipcMain, safeStorage, trusted}) {
     fs.renameSync(keyFile+'.tmp',keyFile);
   });
   bind('cancel', id => { active.get(id)?.abort(); });
-  bind('run', async ({id,mode,token,account,consent,from,to,text}) => {
+  bind('run', async ({id,mode,token,account,consent,from,to,text,study,language}, event) => {
     const model = mode === 'offline' ? catalog().find(m=>m.local) : consent === true && remote(token);
     if (!model || !['tr-ar','en-ar','ar-tr','ar-en'].includes(from+'-'+to)) throw Error('Uygun VS Code hizmeti bekleniyor');
     const controller = new AbortController();
@@ -50,16 +50,37 @@ function install({app, ipcMain, safeStorage, trusted}) {
         const encrypted = readKeys()[JSON.stringify([model.origin,account])];
         if (encrypted) headers.Authorization = 'Bearer '+safeStorage.decryptString(Buffer.from(encrypted,'base64'));
       }
+      const source = id => [model.origin,id,model.local?'çevrimdışı':'çevrimiçi'].join(' · ');
+      let instruction = 'Translate from '+from+' to '+to+'. Return only the complete translation.';
+      if (study) {
+        const noteLanguage = {tr:'Turkish',en:'English',ar:'Arabic'}[language] || 'Turkish';
+        instruction += to === 'ar'
+          ? ' Give vocalized Syrian Idlib dialect and Modern Standard Arabic. Return only JSON with string fields ar, fusha, note.'
+          : ' Interpret Syrian dialect naturally. Return only JSON with string fields translation, note.';
+        instruction += ' Write the usage note in '+noteLanguage+'.';
+      }
+      event.sender?.send('sections:progress',{requestId:id,source:source(model.id)});
       const response = await fetch(model.url,{method:'POST',headers, redirect:'error',
         signal:AbortSignal.any([controller.signal,AbortSignal.timeout(model.local ? 180000 : 60000)]),
         body:JSON.stringify({model:model.id, messages:[
-          {role:'system',content:'Translate from '+from+' to '+to+'. Return only the complete translation.'},
+          {role:'system',content:instruction},
           {role:'user',content:text}]})});
       if (!response.ok) throw Error('Hizmet yanıtı '+response.status);
       const data = await response.json();
       const choice = data.choices?.[0];
-      return {text:choice?.message?.content, complete:choice?.finish_reason === 'stop',
-        source:[model.origin,data.model || model.id,model.local?'çevrimdışı':'çevrimiçi'].join(' · ')};
+      const content = choice?.message?.content;
+      const result = {text:content, complete:choice?.finish_reason === 'stop', source:source(data.model || model.id)};
+      if (study && result.complete) {
+        const value = JSON.parse(content.trim().replace(/^```(?:json)?\s*|\s*```$/gi,''));
+        result.text = to === 'ar' ? value.ar : value.translation;
+        result.dialect = to === 'ar';
+        if (result.dialect) {
+          if (typeof value.fusha !== 'string' || !value.fusha.trim()) throw Error('Fasih karşılık eksik');
+          result.fusha = value.fusha;
+        }
+        if (typeof value.note === 'string') result.note = value.note;
+      }
+      return result;
     } finally { active.delete(id); }
   });
 }

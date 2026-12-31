@@ -12,6 +12,7 @@
     ['َ', 'ِ', 'ُ', 'ْ', 'ّ', 'ً', '؟', '،', ' ', '⌫']
   ];
   function ekle(inp, s) {
+    if (inp.disabled) return;
     var a = inp.selectionStart != null ? inp.selectionStart : inp.value.length, b = inp.selectionEnd != null ? inp.selectionEnd : a;
     if (s === '⌫') { if (a === b && a > 0) a--; inp.value = inp.value.slice(0, a) + inp.value.slice(b); inp.setSelectionRange(a, a); }
     else { inp.value = inp.value.slice(0, a) + s + inp.value.slice(b); inp.setSelectionRange(a + s.length, a + s.length); }
@@ -210,38 +211,15 @@
   }
   /* Çevirmen: Türkçe / İngilizce → İdlib ağzı (yapay zekâ) ; çevrimdışı: sözlük + kalıp eşleşmesi + NLLB (Fasih) */
   function ceviriSayfa(c) {
-    c.appendChild(sectionTranslationPanel(ceviriBellegi, window.vscodeTranslation));
     c.appendChild(el('p.la-aciklama', { text: t('la.ceviriAc') }));
     var yon = el('select', null, [['tr-ar', 'la.cv.trAr'], ['ar-tr', 'la.cv.arTr'], ['en-ar', 'la.cv.enAr'], ['ar-en', 'la.cv.arEn']].map(function (x) { return el('option', { value: x[0], text: t(x[1]) }); }));
     var giris = el('textarea.la-ceviri-giris', { rows: 4, dir: 'auto' });
     var cikti = el('div.la-ceviri-cikti');
-    var b = el('button.btn.primary', { type: 'button', html: icon('globe') + esc(t('la.cevir')) });
-    c.appendChild(el('div.la-arac', null, [yon, b, klavyeDugme(giris)]));
-    c.appendChild(giris); c.appendChild(cikti);
-    b.addEventListener('click', async function () {
-      var m = giris.value.trim(); if (!m) return;
-      var y = yon.value.split('-'); cikti.innerHTML = '…'; b.disabled = true;
-      try {
-        if (K.konusma.aiVar()) {
-          var s = await K.konusma.iste([{ role: 'user', text: (y[1] === 'ar' ? 'Translate into natural Syrian (Idlib) colloquial Arabic with full harakat. Then give a Modern Standard Arabic version and a transliteration. Reply ONLY JSON {"ar":"...","fusha":"...","not":"<usage note in ' + (K.lang() === 'en' ? 'English' : 'Turkish') + '>"}' : 'Translate this Syrian colloquial Arabic into ' + (y[1] === 'tr' ? 'Turkish' : 'English') + ' naturally; explain dialect words. Reply ONLY JSON {"ceviri":"...","not":"..."}') + '\n\n' + m }], K.konusma.sistem(''), 0.2);
-          var j = K.konusma.jsonAl(s) || {};
-          cikti.innerHTML = '';
-          if (j.ar) { cikti.appendChild(K.arSatir(j.ar, { buyuk: true })); if (j.fusha) cikti.appendChild(el('p', null, [el('b', { text: t('la.k.fusha') + ': ' }), el('span', { lang: 'ar', dir: 'rtl', text: j.fusha })])); }
-          if (j.ceviri) cikti.appendChild(el('p.la-soru-ana', { text: j.ceviri }));
-          if (j.not) cikti.appendChild(el('p.muted', { text: j.not }));
-          if (!j.ar && !j.ceviri) cikti.appendChild(el('p', { text: s }));
-        } else {
-          cikti.innerHTML = '';
-          var es = cevrimdisiBul(m, y[0]);
-          if (es.length) { cikti.appendChild(el('h4', { text: t('la.cv.arsivden') })); es.forEach(function (x) { cikti.appendChild(el('div.la-ornek', null, [K.arSatir(x.ar, { kucuk: true }), K.anlamSatir(x)])); }); }
-          if (window.FCYZ && FCYZ.available()) {
-            try { var r = await FCYZ.translate(m, y[0], y[1], { memory: ceviriBellegi(), domain: 'genel' }); cikti.appendChild(el('h4', { text: t('la.cv.makine') })); cikti.appendChild(el('p', { dir: 'auto', text: r.text })); cikti.appendChild(el('p.muted', { text: t('la.cv.fasihNot') })); } catch (e) { }
-          }
-          if (!cikti.childNodes.length) cikti.appendChild(el('p.muted', { text: t('la.cv.yok') }));
-        }
-      } catch (e) { cikti.textContent = t('la.aiHata', { e: e.message }); }
-      b.disabled = false;
-    });
+    var b = el('button.btn.primary', { type: 'submit', html: icon('globe') + esc(t('la.cevir')) });
+    var form = el('form', null, [el('div.la-arac', null, [yon, b, klavyeDugme(giris)]), giris]);
+    c.appendChild(form);
+    bindSectionTranslation({panel: form, direction: yon, input: giris, start: b, outputs: cikti,
+      memory: ceviriBellegi, bridge: window.vscodeTranslation, archive: cevrimdisiBul});
   }
   /* Çeviri belleği / terim sözlüğü (ortak çekirdek FCYZ.translate memory: [tr, en, ar] üçlüleri): havacılık ve teknik terimler KORUNUR,
      yanına günlük konuşma ve resmi ilişkiler (selamlaşma, nezaket, aile, çarşı, misafirlik, resmî daire, dilekçe, randevu, taziye, tebrik,

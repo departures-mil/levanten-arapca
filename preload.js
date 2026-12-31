@@ -46,5 +46,10 @@ contextBridge.exposeInMainWorld('vscodeTranslation', {
   list: () => ipcRenderer.invoke('sections:list'),
   key: options => ipcRenderer.invoke('sections:key', options),
   run: options => ipcRenderer.invoke('sections:run', options),
+  onProgress: callback => {
+    const listener = (_event, payload) => callback(payload);
+    ipcRenderer.on('sections:progress', listener);
+    return () => ipcRenderer.removeListener('sections:progress', listener);
+  },
   cancel: id => ipcRenderer.invoke('sections:cancel', id)
 });

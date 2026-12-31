@@ -1,21 +1,15 @@
 /* Local CV / study draft. Online consent lasts only while this view is open. */
-function sectionTranslationPanel(memory, bridge) {
-  const panel = document.createElement('details');
+function bindSectionTranslation({panel, direction, input, start, outputs, memory, bridge, archive}) {
   function control(tag, text, parent = panel) {
     const node = document.createElement(tag);
+    if (tag === 'button') node.type = 'button';
     node.textContent = text;
     parent.append(node);
     return node;
   }
-  control('summary', 'Genel metin çevirisi');
-  const direction = control('select', '');
-  for (const pair of ['tr-ar','en-ar','ar-tr','ar-en']) control('option', pair, direction);
-  const input = control('textarea', '');
-  input.placeholder = 'Her bölümü ayrı satıra yazın';
   const label = control('label', 'Çevrimiçi modele göndermeye izin ver ');
   const consent = control('input','',label);
   consent.type = 'checkbox';
-  const start = control('button','Çevir / devam et');
   const cancel = control('button','İptal');
   const status = control('p','');
   status.setAttribute('role','status');
@@ -42,12 +36,16 @@ function sectionTranslationPanel(memory, bridge) {
     const id = crypto.randomUUID();
     const abort = () => bridge.cancel(id);
     signal.addEventListener('abort',abort,{once:true});
+    const unsubscribe = bridge.onProgress(({requestId, source}) => {
+      if (requestId === id && !signal.aborted) report(source);
+    });
     try {
-      report(mode==='offline' ? 'Yerel GGUF · qwen3.5-9b · çevrimdışı' : provider.selectedOptions[0]?.textContent+' · çevrimiçi');
-      return await bridge.run({id,text,from,to,mode,token:provider.value,account:account.value,consent:consent.checked});
-    } finally { signal.removeEventListener('abort',abort); }
+      return await bridge.run({id,text,from,to,mode,token:provider.value,account:account.value,
+        consent:consent.checked,study:true,language:AC.lang()});
+    } finally { unsubscribe(); signal.removeEventListener('abort',abort); }
   }
-  const outputs = control('div','');
+  panel.append(outputs);
+  const examples = control('div','');
   const key = 'levanten.cv-translation.v1';
   let draft = JSON.parse(localStorage.getItem(key) || 'null');
   let controller;
@@ -59,21 +57,28 @@ function sectionTranslationPanel(memory, bridge) {
     for (const [index,row] of draft.rows.entries()) {
       if (!row.result) continue;
       control('p',(index+1) + '. ' + row.result.source,outputs);
+      if (row.result.dialect) outputs.append(AC.arSatir(row.result.text, {buyuk:true}));
+      if (row.result.fusha) control('p', AC.t('la.k.fusha') + ' · ' + row.result.fusha, outputs);
+      if (row.result.note) control('p', row.result.note, outputs);
       const edit = control('textarea','',outputs);
       edit.value = row.result.text;
       edit.oninput = () => { row.result.text = edit.value; persist(); };
+      if (row.result.dialect) edit.onchange = render;
     }
     control('p', Array.from(sectionCounts(draft.rows), ([name,count]) => name + ' × ' + count).join(' · '), outputs);
   }
   if (draft) { input.value = draft.text; direction.value = draft.direction; render(); }
   cancel.onclick = () => controller?.abort();
-  start.onclick = async () => {
+  panel.onsubmit = async event => {
+    event.preventDefault();
     if (controller || !input.value.trim()) return;
     if (!draft || draft.text !== input.value || draft.direction !== direction.value) {
       draft = {text:input.value,direction:direction.value,rows:input.value.split(/\r?\n/).filter(s=>s.trim()).map(input=>({input}))};
       persist();
+      render();
     }
     const [from,to] = draft.direction.split('-');
+    examples.replaceChildren();
     controller = new AbortController();
     const running = controller;
     const observer = new MutationObserver(() => { if (!panel.isConnected) running.abort(); });
@@ -93,12 +98,36 @@ function sectionTranslationPanel(memory, bridge) {
           } finally { onlineRequest = null; }
         },
         local: async (text,signal,report) => {
+          signal.throwIfAborted();
+          const hits = archive(text,from);
+          if (hits.length) {
+            control('h4',AC.t('la.cv.arsivden'),examples);
+            for (const hit of hits) {
+              const example = control('div','',examples);
+              example.append(AC.arSatir(hit.ar,{kucuk:true}),AC.anlamSatir(hit));
+            }
+          }
           const langs = ['tr','en','ar'];
           const match = memory().find(row => row[langs.indexOf(from)] === text.trim());
           if (match) report('Çeviri belleği · çevrimdışı');
           if (match) return {text:match[langs.indexOf(to)],source:'Çeviri belleği · çevrimdışı',complete:true};
-          if (!bridge) throw Error('VS Code yerel model bağlantısı bekleniyor');
-          return translate(text,from,to,'offline',signal,report);
+          try {
+            if (!bridge) throw Error('VS Code yerel model bağlantısı bekleniyor');
+            const result = await translate(text,from,to,'offline',signal,report);
+            if (result.complete && result.text?.trim()) return result;
+            throw Error('Eksik yerel çeviri');
+          } catch (error) {
+            signal.throwIfAborted();
+            const local = window.FCYZ;
+            const pack = local?.available() && await local.status();
+            if (!pack?.packs?.mt?.installed || !pack.packs.runtime?.installed) throw error;
+            signal.throwIfAborted();
+            report(pack.mtModel + ' · çevrimdışı');
+            const result = await local.translate(text,from,to,{memory:memory(),domain:'genel',llm:false,ollama:false});
+            signal.throwIfAborted();
+            return {text:result.text, source:(result.engine?.startsWith('nllb:') ? pack.mtModel + ' · ' + result.engine : result.engine) + ' · çevrimdışı', complete:!!result.engine,
+              note:to === 'ar' && result.engine?.startsWith('nllb:') ? AC.t('la.cv.fasihNot') : ''};
+          }
         },
         save(index,result) {
           draft.rows[index].result = result;
@@ -107,9 +136,10 @@ function sectionTranslationPanel(memory, bridge) {
         }
       });
       if (outcome === 'complete') status.textContent = 'Tamamlandı';
+      if (outcome === 'waiting') status.textContent += ' · Devam etmek için Çevir düğmesine basın';
       if (outcome === 'cancelled') status.textContent = 'İptal edildi';
     } catch(error) { status.textContent = error.message; }
     finally { observer.disconnect(); controller=null; start.disabled=input.disabled=direction.disabled=false; }
   };
-  return panel;
+
 }

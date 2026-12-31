@@ -1,7 +1,7 @@
 {
   "name": "levanten-arapca",
   "productName": "Levanten Arapça",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "Levanten Arapça (İdlib · Suriye) — sözlük, sesli dersler, alıştırmalar, sınavlar, konuşma ve yazma (TR/EN/AR). Windows masaüstü (kurulumlu).",
   "main": "main.js",
   "author": "departures-mil",
@@ -11,7 +11,7 @@
     "start": "electron .",
     "surum": "node tools/surum.js",
     "derle": "node tools/derle.js",
-    "test": "node --test test/harf.test.js test/icerik.test.js test/ogrenme.test.js test/metin.test.js test/translation-sections.test.js test/electron-smoke.test.js",
+    "test": "node --test test/harf.test.js test/icerik.test.js test/ogrenme.test.js test/metin.test.js test/translation-sections.test.js test/translation-form.test.js test/electron-smoke.test.js",
     "test:electron": "node --test test/electron-smoke.test.js",
     "dist": "electron-builder --win nsis --x64 --publish never"
   },
@@ -68,7 +68,7 @@
   },
   "devDependencies": {
     "electron": "^33.4.11",
-    "electron-builder": "^25.1.8"
-  },
-  "dependencies": {}
+    "electron-builder": "^25.1.8",
+    "jsdom": "^26.1.0"
+  }
 }
